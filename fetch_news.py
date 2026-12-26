@@ -7,7 +7,8 @@ FEEDS = {
     "hi": BASE + "IT+jobs+OR+career+OR+AI+hiring+when:7d&hl=hi&gl=IN&ceid=IN:hi",
     "en": BASE + "fresher+hiring+OR+AI+career+India+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
 }
-BLOCKLIST = ["betting", "gambling", "casino", "rummy", "lottery", "scam", "जुगार", "सट्टा"]
+BLOCKLIST = ["betting", "gambling", "casino", "numerology", "horoscope", "astrology", "राशिभविष्य", "राशीभविष्य", "ज्योतिष", "राशी",
+ "rummy", "lottery", "scam", "जुगार", "सट्टा"]
 
 result = {
     "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
