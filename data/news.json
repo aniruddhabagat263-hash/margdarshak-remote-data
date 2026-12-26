@@ -1,161 +1,760 @@
 {
-  "updated_at": "2026-12-26 12:22 UTC",
-  "news": {
-    "mr": [
-      {
-        "title": "‘आयटी’ क्षेत्राला डोनाल्ड डंख! ट्रम्प यांच्या निर्णयामुळे भारतातील लाखो नोकर्‍यांसमोर प्रश्नचिन्ह - Loksatta",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTWxXNWZtV09EWmRxQXRVTl9JUnIxUk1idThkRnA1V1BoUGVacEdfaTYxMDQ1QTdwcG56bWlUMTZYdWNoaTNTZngxLUlaUGdHaDA0WXFnRmlPWlp2UHJoNUVyMjllb2VtOVIzemo4TXVaLTBhVlNwZFQ3ejM0Qjl1ZXAxUGw0bWdvNTdV0gGSAUFVX3lxTE1uOEFmcjByZFJGOVk2VXNUY0pCZTZGenVWcXcwc1RNUEJXRkRiNzBuNlFmRExBMzYtamR0WnkyRGdDOXNUNFhUMmdLbHhDcG5Hd2ZGdHJmVVlGMHhiWVVxUm9UQTltN2FSa3B4UVRQVUg5MldKYW9mRmNTczlFNnNPbk1QTDNPckdGWDdYNjNKbUdB?oc=5",
-        "source": "Loksatta"
-      },
-      {
-        "title": "IT Jobs : भारतातील नोकरदार वर्गासाठी मोठी बातमी! ट्रम्प यांच्या आदेशामुळे ३० लाख आयटी नोकऱ्या धोक्यात - Saam Tv",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbGxtNUpIQmpSRUxsa1lxY05PVlhDSW5yenE3bnhMWW52UGtYRVBHXzVRQS1jM2JULWd3YW5GU0oxRGZUaTliT1lLRld2Y2VyZ1FxOTZtV1FzSzZfcUczczFEWnZHbEpiTEQtbjgxU2JRb0taZXpCRWJjdy1yanpWdWVsaEVuNEZmNDZBRXdMTlEwTFhFTEc3czd0c1ZEN2NWeGVqM095eE16WGdNaWZRTDM0LUJXaHNvV1hKUEJyM2l3TGxLbHBrQW5RMlBkbVd1THQ0TXN30gHjAUFVX3lxTFB5em1tbGEtdHRvN0E2NVd3cnIwVXF5RXNaWGZna19GdXY3aDkxQm9RMWxxZnZZWTdNbV9YVVpYMmh5d3ROMnpBYU4tcWl5T29uN2hDWEIwaTBubEtlM0lGNDJkbzMwNzRxd29jR3hHeWNqZWhyUXFPcVp5TzJIS2ZfZlZjY2FEVUR1TEtsNl9lMTJXTFk2SUlsUUwyRThXRHpwT1pfaTNpVVF3WkFXUEpubk1NVHp2WTNpYnJ2TVZvbFRSbS1TTERLNEplbDV5VnZjNEJmbnBEOFRWcTVKUEZacTB3?oc=5",
-        "source": "Saam Tv"
-      },
-      {
-        "title": "Indian IT Jobs: भारतातील २३ लाख IT नोकऱ्या धोक्यात! काय आहे ट्रम्प यांचा नवा आदेश? - Navarashtra",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR3RUWVFWQXRreldBQzk2Q0hWQ3gwaVJGSFpjSTBheEl5QnhCdzNpWEszYkd5UFRCZlYzejVrVzJac2NITG9sdHBKMTc5dWp5ZW03VzFONWtNMS1zSF9ZMDBNLUctT3R4ZmEzTG00T0Q2VVhtbU51dWpGc2k4V0lEMFA0S1RqQVdVcWJMUWJTVFVRbVFTcXdPdmNzM292SVRmQkR0aG9VNDRJYm9vZVVna1FVSnrSAcIBQVVfeXFMT2lMZ1VEbWkyTlJyV21RZkNHUFNlMjVmQnMwdm8zWWxOQlg1Q09kYVVTUkQ2SWJHbGtzSF82SmVYSnVsaExxWEhYUW5xQ0pBbGJNVVFDWGtKenBPdzBRa2dkMTdQZ1N0MTRjVURKemdhM1d2U1Z3dEVyVWFyLXdoVElaZHBpV3dYV2pTbDg5RHBrek02QmFyQmFDT294SWFwZG94dkhKQWRvNUhtQzhGNUN4UTVxSm1tcEw1aEU3M0hGdVE?oc=5",
-        "source": "Navarashtra"
-      },
-      {
-        "title": "भारतात नोकऱ्या देणं अमेरिकन कंपन्यांना महागात पडणार? डोनाल्ड ट्रम्प प्रशासनाच्या नव्या आदेशानं IT... - TV9 Marathi",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUVN2d01JZE03SFBwZWctRmhESUE1SkVQOGNDbUltY1pxM195RWpoUnA2MVJBdmU0cEozM1VfUHNIaE9FNTk3eG94amdFd1o5QjJ0Zkd4TERZLTZnQWdiVEsybGxzRnZTM3F2R3VkSW96RGdfTEVZZ0Q4eWZVUkl2Tnl6SU1ub1hoNEI5QWphQ1l5OHExajkwX0wyZkxpbW1SQVFLVTB5YmM0QzhPejg0bF9YelFFaTBKaVlCSHdMSndaWnV6SS1jWlMxQXhvODd6dmlUQWpvLVM0QjFZaUdEaGl5NNIB6AFBVV95cUxQX2ZZWGEzRUpZTXhqZXBuUDVpeXVHVEVrZW44bk1KS2VSaTZDNm95ZlIwTlZlcWtRMUNnTmctRHpURWFIdURLVVJvS1FfVkIzcVZZUk41aUNSSFM2bmZwSGttWDJuaXhzQ0hkZG9HblB5MW9xZ1ZYMDlRVm5oaW01cDFaX1paX2J5Qml5dmxzN25hbWoyMFhYWEgxOFZ1ZlFuaE9yZm9aMUlvcmE5OUpIc0FlTWJVRldIVk54SEpRc0tIUUhwNzVYWEx3dXJOSUNJaFRucnpRS2NaT2pqYURnVlZlNTdSaFRx?oc=5",
-        "source": "TV9 Marathi"
-      },
-      {
-        "title": "IT sector 1.35 lakh jobs|चालू वर्षात आयटीत १.३५ लाख रोजगार - Pudhari",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0ZhOTY1bnotV1haTGtmdXg5a2VMV25CbnIyUTFwSGl3OFNyQ0dpbHNxTlBGUW5xdDZtREk4SHNNTE5TRkxJUDBONF9lUFo5bENBdkNYcG52eW1yTHJPUG5Gb0hubHUyaVJOWGtHSXViWnQ1MHhXSHBaamxySUNMNWlLYU5Mdzg4dXM4Q2g1cm1fY2M0MWNUMVBETDFTcklHYmlzRkx2UW1FdWdHQXc?oc=5",
-        "source": "Pudhari"
-      },
-      {
-        "title": "Govt Jobs : भारतीय नौदलात अधिकारी होण्याची संधी, काय आहेत पात्रतेचे निकष? - MumbaiTak",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOXc0MUhqU1NGWGJuVW5vc0NLblFvNUxwTnVZSDhxbW9YempQMFo1REZsYm5BVXRWS3lOTDVlNmpxN1BMNHg1NEl6bTFaZDhSQWFFOVRCSUZ2SGk5RnMzdDZ4aHdvbjVIYjNldmdfZmpxWjBfandXUHlTTURIUEdRVnY1UUozcDJVWld5TzJVaUpid2Jmd3J5UzRFT25vckhJTkQ3bkYtUDJtUDNURGxLX1Y3R1c3emM1TVlzaGJNblBFMU52YVBMdUJsTFVRemVyZ2xkNE9zVWozN2pHWHFfZkZJNTVVUWNqMWN0Y0NiSXjSAfABQVVfeXFMTzl3NDFIalNTRlhiblVub3NDS25RbzVMcE51WUg4cW1vWHpqUDBaNURGbGJuQVV0Vkt5Tkw1ZTZqcTdQTDR4NTRJem0xWmQ4UkFhRTlUQklGdkhpOUZzM3Q2eGh3b241SGIzZXZnX2ZqcVowX2p3V1B5U01ESFBHUVZ2NVFKM3AyVVpXeU8yVWlKYndiZndyeVM0RU9ub3JISU5EN25GLVAybVAzVERsS19WN0dXN3pjNU1Zc2hiTW5QRTFOdmFQTHVCbExVUXplcmdsZDRPc1VqMzdqR1hxX2ZGSTU1VVFjajFjdGNDYkl4?oc=5",
-        "source": "MumbaiTak"
-      },
-      {
-        "title": "Donald Trump : ट्रम्प यांच्या निर्णयामुळे भारतातील 30 लाख नोकऱ्या धोक्यात?; भारतीय आयटी क्षेत्राला मोठा फटका बसण्याची शक्यता - Lokshahi Marathi News",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR29jMTVyZjZHTDNmeEJwZXRGNFFGWi15UWRSdXZVSDUwWVF5Y0R3MHdWUzlBYnFXcnNGM181LVRjcDdocTY2ZnlUWWRRTmpJcmRYM1dYcHBsTkxSZER5WXIwQXVERWFPbVN3TjN1OWpxYVBHYUJMYUJ2Z3pWUXBBZHFRdl9lOUhpTndTaVdSOF9yeHhRMnVhWkpTWGrSAaIBQVVfeXFMTzd2LTE3UFRPMWFzb3A4TjVBMld2WE93emo4amVKMkVKeVZRWmVRV183S2FzOGpWYTJJQWhFXy1CN1g4ZlpmU1NwMEZ4QVA5QUdjUnlvOE14X1Izc0pDOVBqaGkzTmRpYURfcWRvMERqZDA1Mkl2RVYxRHJDTzFWVTB2TGRQeTlsbFpvQUg0eWtYQmMzYlowVXB3R2xkMVpmLUFB?oc=5",
-        "source": "Lokshahi Marathi News"
-      },
-      {
-        "title": "भारतीयांसाठी अमेरिकी कंपन्यांची दारे बंद? परदेशातील नोकऱ्यांचा आढावा घेण्याचे ट्रम्प यांचे आदेश; भारताच्या १०० अब्ज डॉलरच्या GCC क्षेत्रावर लक्ष! - MahaMTB",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaTVaWFRZVk5LV0xNdlg3ZXpwX3laX0tlN284VUtjMWFJQk1FUVlGRFJMTkNuRmc2OEV4Yk1RN2JJc0Nfd0NrdWhWYm5NZ2VOT3RfdWd6Sng1RUR1dVVTZUVXRGQ2ZTR5VXpJSXp1a0IyYlk3MGZ6UnoyNm5hZ0pUaHBSWFJONWN5T3ZOdGd4bExUSVFzOWVUblVST3BKZW5OdHJONkxVQ1RpZkNjelpNWmRhTVQ0U1Q3dE13VHZlbG53UQ?oc=5",
-        "source": "MahaMTB"
-      },
-      {
-        "title": "Anand Mahindra : AIमुळे सॉफ्टवेअर इंजिनिअर्सचं करिअर धोक्यात? आनंद महिंद्रांनी उदाहरणासह सांगितलं… - Dainik Prabhat",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdG94ZDB4TXh5aFZQV3dDZDFmVV9mZkVqY0Q0c2p1TERmelM1WmhTT0FqS0tPd0VKQWtsTkhJREpvcENpc3FrMG5KVGk4RVMxS2ROT2ZmMDd4TXVtdlQ3UnVrWVpRMGM3YzFLSXBkdmQtc29YbmNMUVE3WEJVOHVqRC1EbDlRc0ZU?oc=5",
-        "source": "Dainik Prabhat"
-      },
-      {
-        "title": "Anand Mahindra यांचा AI वर मोठा भर! वाहन उद्योगापासून IT क्षेत्रापर्यंत बदलांसाठी Mahindra Group सज्ज - Navarashtra",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeWo0NFVkeHUwNG1kRzFOcktfRzZONXh5bHh2ZFJ3bnBiY3VPWXhhS25waXVjRE1FWEQtUkI0T1oxdUJuMHFOaThwQXBiRVBtdmMyM2pVV092QkNPQTZkRFVBUU0weldVZ3ZOS1lyZlAyMkxHZ1NBcEVPc0E0V3RjTlFFbW1HN0MwYk8zWTF0TEtPNjlHVjg4aDMxTlpvTWJyMmI3b1puczZxVzlMbXBKanFZeXhYNEZWdGJF0gHIAUFVX3lxTE9wSjJ5d1BKSjVjbUFfWGJ2MnRoOTdqNktIZGVlTkViQ0daYnVOZnU2d1RIUFNFTUU0LUROVGQ1NUxVN2ZMbFFxaFNQclowQUVrQW1Kb2NOdHNJTlVQV3NnZ0hrazRZSTllRmdFTWFMcTdVVV9RYnlMRnZtcmRxU2NWdjFQRkhyX1o2NWhYQjRvWEp6SUhRSGhXbjhYYTZCTlJsUW5FSTJDNG1RQ1hjWGlzQmRoLXFXanpkVUg0RjZ4TGpCXzliaHpX?oc=5",
-        "source": "Navarashtra"
-      }
-    ],
-    "hi": [
-      {
-        "title": "AI से खत्म नहीं होंगी नौकरियां? सरकार ने संसद में बताया IT सेक्टर का हाल, 60 लाख रोजगार का अनुमान - Navbharat Live",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQnU4ZjVSNW5XZC1OOTJxMG5rbXVmWWFCUWFzVEpVdUxpVXpBQUFaRjM1NVduU0RGekdrOVd3Tks0d2hTNlBaeThlUlJJWXZMUGRuUEJlVnVnZ3hMSGZoc2t6Sngtd3RGX0F5eC1ZZXJJVW5OUEJIMDZVbDNlTjBUQTM4VE1pN3d3OURFUGUyY3BJdVI4aW9DRDlQRmowZkhuRm400gGwAUFVX3lxTE02cFFIRUltc2ZCLUxLbXZlZUR1dW8wNFNpVGQyMEJVZjcwcV9rZ1A4WmMyb0ltVGszbUJFLVJWQVQxVzlyb3lFWnVza2JiRVR2dElEc3R6NjItMEtWeG5oZ3VSLTFNT2F0MVBiSEV5eUp4M3JqM2RpUm9SWjRaSW45bG5kN1p3bkc5UlJ0SGpSMmlBVWdTa1E1WFlwLWViREpDNXI2SkZFOWdjNHZ4MW9V?oc=5",
-        "source": "Navbharat Live"
-      },
-      {
-        "title": "एआई छीन रहा युवाओं की पहली नौकरी: 28% कम भर्ती ने बढ़ाई चिंता, फ्रांस-दक्षिण कोरिया के बैंकों का खुलासा - Amar Ujala",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdy1YT2hnaHlwaDFmd2VNV0xJNUZtYTlqUHhhMjd5cEhuMlVtclg2dlB3eU1qMG4wVmpFZVUwSW52ZkwzbGJ6QTIzRlJMU2ljbkhEOTJmSGs3d3p0OUVxbFN4b0dmbnQxc25TTVFiNUJudVVWNUhnM3NFbkFzRHBsTnpqcDVHeHBBcnlxcDhuTDNRbU1jTFFzREhsNXJkZmpUS3lmSXZ4VzFTR0hzTDBZbThMbXZ5b2p2YUMxRkRtVWNXbVZfaGY4eG9ZdHczVV9uVjYwQzhDUGZDQdIB3wFBVV95cUxNZzU0VDBnZnNjLXhza3JwTWV2cGczS25zUkxTcUFVZ0xBM0E4YWpiV3FBTFJScVdSOHZMZDNXWDNCSGUybXhpQ3NnM3RuVlZ6N0lvOHB5ckwtTHVvNTVQYzM2cWtLU21rUk5RQWtWa2dVdGNoZG9IbFBFNjlrWnFIdUpjZWxOSnBOWDQ2VkZTNDMzazIxYWljdkd3bXhwb0t4RkNTNV9HYkwxRHN3aUVZLWtSVUY5bmpKSUZuTkFsejJGSXNsOXZzRTRGLW90Si1yS05lajVWM3p4cTV0bDFN?oc=5",
-        "source": "Amar Ujala"
-      },
-      {
-        "title": "AI Impact on Jobs in India: क्या AI खत्म कर रहा है नौकरियां? सरकार ने संसद में दिया बड़ा जवाब, IT सेक्टर में 1.35 लाख नई भर्तियां - News Watch India",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14dW15dW14elZJQld6VnlhV191YmZyTWdYczFRRE1nY3MzT051WEVQS0dQTWFPOTl4ODduemRwanlfMkVZVFBoVWNVNkk0Z240MG5OYWF6bHNVenVfaGx0ZGpTNXE?oc=5",
-        "source": "News Watch India"
-      },
-      {
-        "title": "क्या आप ऐसी नौकरी के लिए अप्लाई कर रहे जो कभी थी ही नहीं? न्यूयॉर्क में घोस्ट-जॉब की परेशानी - AajTak",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRklxMXQ5VjJsTDF3ajg1dGRlXy1nLTBCRE84LUliLVRPa2FTMFVDUGdYLTFzZHNNT01KVUQ4TGpCN3NQZFdKRncwc1I2emd2Nmx4YWRGdFNXamIxQTBXaW9WMXFZbGw1N1o1SklLWmViM1pRVUtvYkw4dkJWTHFiWHZXSXdXd0wzVjJBNWdnRGtwOXFzT3NPVnJ6ZWE0aW1PZnBSLVN1Q0tiUWR6MndkMjZmOUZtVHpjQkx5N0xmRUNCUdIBxwFBVV95cUxNOUMwRnpnRWNlRkxIQVI3OVN6cTVNaTR3dmJVMDRnVGFJWFQwZmlHcXhkSlJibHBKX21TSE83R0gxT1RFZmxnaEdRVGZGblA1aUJibnpsNzFpVWd3eTNBekJ5cWp4MjU3cEJPNUZ3VEo0LTI4cmtnLWdoMWJtTFVXRkNJNElTZmlnS3BsRXM0eGtfd3JyNktJZ2pmbkN0WHNvRGxOT1FWTFdwcEp4cGtBMTZ4RmV1WXFrUVh3WDEydlltTkZDdFQw?oc=5",
-        "source": "AajTak"
-      },
-      {
-        "title": "एआई से नौकरी जाने का डर युवाओं की नियुक्तियों में सच होने लगा है - Webdunia",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSVoxZU4xTFdmczlleWFSV0pwZVlLajRRT01HdFRhVnZpUkl2VzZNTDgyTHczaHZKU2FCcXprNjBrX3VfbWhHVHkyeDBkejV2T19hdHF3M1hhNUdFN21IOXlCeEJJdTU3U1hSblB3S0R1STJjRWVEaXdSMWsxMnJPbDQ0TDZHVTZ3QjFfaTloaUhsNE1EUTdnMC1jOThlcWs5bVJGRjFhX2x3S2N5cGlPZ3l1ekxMejlyLVA1YlJhUGNyQ2FMWklVRWVZcWVrNlXSAdcBQVVfeXFMUDFoVVE4VHBPY3NfSDcyOE0wejFxd1Rsdk5mcDJHY29FajlRQWoyRmNFcDBpM0sxeHJJRjBzZk8yMFZTeW9JNl9tR3A5QWd1eGxtcEtST2ZpQmZFT1BaelhKZkljSkZwYnFjd3hhcUdPYUVLcGtzYTJtbzVjYUFYNDYxbnV2SDIwV3Uzek05Nl9SbkdtUTNDWUxVbnVyYlFqTkRRc3FzVjh3WFBIR0d3bENOeWN4aXJMQjd1RWpXN2REbjR1cTBYeTQ2eGdicVlIcFJJcUlCdFE?oc=5",
-        "source": "Webdunia"
-      },
-      {
-        "title": "मात्र 500 रुपये फीस और 100000 रुपये तक सैलरी, महारत्न कंपनी SAIL ने निकाली भर्ती; केवल इंटरव्यू से होगा चयन - Jagran",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYkJsLTVic2F6WllTTTBjZlgtYXBZb1FobWxXaTJPU00xUkJ6bklfMEJ2WTIzd0tvcUJkVl9aN1VRTk55akRqVW9PVmNPZEZDa3NjOUoyNmJXdW84Ui1VQnZWbnhoZTdNWTU3WS1kallLRzJoaUw3ajRKc1dtcVNtR2xqdV9xMmwyZ2FOd0wyUE9Odk1MWU1lLXhFeG1MYWYyOTFEQkE0NmtuaFExXzIxRm9HWEV4RlVu?oc=5",
-        "source": "Jagran"
-      },
-      {
-        "title": "AI wave will reshape nearly every knowledge job: Automation Anywhere’s Mihir Shukla - DD News",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVFTMXVPYk9JRUkzbDFZYjZGSkdIeWxOemxBRW5idWVJUVRkNml6a2ZhUmo1UkNrSDEwcjEwZUxoSUJ1OWhQYzVVQWNCR3U5ZEZLbVctTFJ0SS10M0huQWdIQ2Q2SG1Pbl94VXRZdUhRelRqTm5BVXRDdlJiMlhLRVpGaDhNQTlZMnV1Y3BBTVV0eldPQ3ZraVkyV1J4Wm5DaUZYY1U4Tkgxcmc?oc=5",
-        "source": "DD News"
-      },
-      {
-        "title": "OICL AO Recruitment 2026 Notification: ओरिएंटल इंश्योरेंस में इन पदों पर आई नौकरी, 29 दिसंबर से orientalinsurance.org.in पर करें अप्लाई - Jansatta",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMjlQdTlHSzNuLVhxbXB6MG5jMmtWb05FbDZtOFNONk5sODNSS0RKVkRxLTFrR1kxaTNncXRPZm1mLWZ5T09CQ0JpS0g1NlJVQm5aeVllN2VpUXhRWGxrMVZHTWROd0l6dWUxUWZDYzNGOEdZanRzQkFxVllzaEtjd1VGY00zRjREOElzV1AtOVZRMzJ4Ykp6cTh4ZlBsRDRBS1pKZ0hoZ0tqaHdTY0JQN0JqcEdZMzI3WVBHV2ZmWk5IMDlrMWtIaNIBzwFBVV95cUxQWDZRTWUxSU1heWxSOVoxa1lmcXRFU3hROW14dDl1dEdOMGwtNGhpODVoVFNSM25HdmUtZ0NYY0dGM1JlV1JOZVpZQWNBMC1fRFU5MlhJS1c0SEZjbnVMWmhPTkdhajkxdkdXeXZpSWJYWFhNbTZyc1huVDNXUWVVTDRIdDhOVmd4ZjFWeEd3U3p4TU9NUC1ud29ZRUdEdnFkM2VReVNidGY5NXd3VEI0Q2U0all0VGJqbTNZTDl5c3E5eDVrbVYwZ3JiWHVzZW8?oc=5",
-        "source": "Jansatta"
-      },
-      {
-        "title": "'कुंडली से नौकरी!' CV की जगह ग्रह-नक्षत्र देखकर हो रही Hiring? Video देख यूजर्स बोले- 'शुद्ध बेवकूफी' - India TV Hindi",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSmJuZ0l6bVFsRElLR05DZTdDdnNPQkJSUU8zdjk4TnBPX080bHNzRVdVallqamM5OTBSajdRMTVBUFlqcll2NkphcnJFY2ZnQlJZUmx3UUkta015MnFkVlljdXd0bWx0UFMyN3hKX1ZIY1JlZmctWEZUaXQ4SzZHSTlySVNfTWwzV3pIbnNwbGh0OWRGSXBCY2NNdlZZWWpIeUxWaFFWNlJnc3dJR0lDWlB0eUpDQWFGejRYdVdWUl9RZXc2WkRreFJGOWdpUDJFVkZRVm9vdV91a1FZM0VCTmhxLVZIcnJ2b0s3dtIB8gFBVV95cUxPOEF5eXB5V3ZGR05XUHRvMnBURmY4YTFDNHlxRmFFQ0hqbWpNVVhFOEdqTzVzR1hpNVYyNFdCLS1OVndJZW8yQ2R4Y0pLdmNrUU51SHhLQXZodUVGX0FfMGRLSzNHa3hHalF0SXZXdmpuc1htRXNtZWoxWVVxUy1za19VR1dvenY1ZDJUSFFFcWV1V2R4eFNlWm1tTGlFY0Z4MGlOTGlRV3Zab1lOVlJ2aVI0amp0QlhiWklveTBuMnJhOXBmZGlqWkhEUjlaZkJaUnBNeHpCSElDdG8zdVZFOG5kRk95VlJoUW1MX1dYVnZKdw?oc=5",
-        "source": "India TV Hindi"
-      },
-      {
-        "title": "Oracle Layoffs 2026: How Many Indian Jobs Could Be at Risk as 41,000 Global Job Cuts Loom Amid AI Restructuring? - Jagran Josh",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMXhyYndKWmpSU2tLZWF0bTVLMmdZbGY0NTZzOF9QdnQ5WExWOUFZTXp0MzJmZTRPbFBqb3BnUDZfSDR6TTZfY1Z5bGI5NjFXNV9ydU1IdnA3Zm5LaHlBdEsxZUZvRURGYngxOVYyWk1HWVJVVlhPdjg5TzNtdEU1cWdNbkptS2d6U3o5N3pPYWREb2xNdmVtaHhtTnp6YXlnRlJmSVVobDV2N0V4X0gtTUNQRXdVNTQyTEZ3UUNnc0hTMHNlUEF6VF9PMERUMEc1WkQtWUNqV2FMVy1lQW1IQ2NxUU9scHBOSy1aVHRGQVJhS0hxZURDajg1QdIBggJBVV95cUxPRURlMDlMNTNtalZySGdEMnBsekZWOXdXWEpxbHdpRkc4WG1RaG9DNkZqX0x3Y0txRXROTVpGVDdiUk9wSkF6dEpCckJCcUt4MkV6QVdpSGJYQXVHXzJPNmhIYXdKQjNKSHBaVTQ5RzFHRjFhc1ZMbkFVT3FOcWZ5X05BS3hBbEJwd0tRWVdfRWg2QU9aOXRwQjNjNkFjMnA1LUNkekJ0bER1RzhZenNkdllyV0hKZVAxMzd1R3poVDF4M0hfY0tPMWJPel9uSzBQSm5yMHl1Zi0zQTYzSWlFRy00a2pubWFBaUo4b2N4VGRIUmJIMlJLV0hmVUJ2cUs2ZEE?oc=5",
-        "source": "Jagran Josh"
-      }
-    ],
-    "en": [
-      {
-        "title": "India's IT workforce is getting older as fresher hiring loses ground to AI-era demand - rajasthan.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb2JPUzE3eUNrS0tYMU9EWUN1dmloN3p4aE1zVkhhVWJ3Y3VtdFJNMmVSSXVwSWJUbzAwRVkxODRfYlFubmhVdGxtNEdhWjNTd3dFTFJtbHV6aWZVUW9URmVTTGlobHcza1RjTk9SbnI5VFBGa3dPOGNHS1dmZjJvYnRhSzhmWFdlcTdYcEp3MUp4MHpqbkR1V1dzaWk0MWRiVDNlaHZfWV9ad04tYTc4RlBtMVFzSWZzMzlieTgzR2ZYQ2hsdC0xRmZnMTJpcW5EMWs4enROTGM5c3ExeVdEazVITnI4am0wNHJBNTZR0gHzAUFVX3lxTFBDTDdvZllIclRaNldSYXlnQl92X1hhYlhuYTZjSzJoVVFsLXNrZUtBVktELU1aZ0hXTnhCeERhRG1zOGVoY2xvaXV0RDcxX3JaWHhJWkE5bExsVWxKaExxN0pJTUVVOGJPMjdPS3NZZXMwclpkS0JHNlkyZlFDaS1lVHdzNDdoMHgtWW96S2d0MGs0dUJhVEctVGtXbFZMbExJRklQakU0N05nSUZVc2hwX2stUk1HZ3NRVDVuXzVJUDdGeFdiU1oxRjRTNmNSZFl1TlVaQ2wzY1k3S2JCOXpJYUk1djJLYllwVk9sUEZjVWtNaw?oc=5",
-        "source": "rajasthan.economictimes.indiatimes.com"
-      },
-      {
-        "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle - India Today",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0c3MlAyOVlxQ0R4RFBGODVWcGZfdUQzUkVWSWxPQTZBRUNnNXp5dXIyaDlPVGtQWEdrblp5X2tpSVFUaENPWFF2MEdTc1FXODU1OXlxS24yNU1uN1VoWm5ETGlsQzZ2ZU1RdUxGek1Bai1IQ3ZBdVhFOHVoOFhPNGhpMURoV2ZxWDdaTTFzSmRUUG9QT1lHeDREdlE4RG83M2o1TGNla2h5R3hGZ3JnaDc0V05LaUJEYTN1QUdFa1p2SjTSAcgBQVVfeXFMTVg1RC1MRU1aYTBVR2J3R3JzTlMxNzd2RmVjOFBwR3FwRC1peTVPSl8yRF9zSzFod1g2b3p1MG5WQ2V6eV95U1JEbUNkaGdGS2dUNEZzWE90SlRocHFMRjVjVFZ5YlZja2k0NWxuSWFjQ0RudTlNU2taV0tjd3RmaDF0cFZFS0kzNWFiSnltXzVucnE3eFY3Y0xDUGZ1R1JCeXNyOXNXd2drU1U3R3hlNUxpeEdwcGVHSHBsbDJwT3VvR1pNbV81N2s?oc=5",
-        "source": "India Today"
-      },
-      {
-        "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way - Business Standard",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUHU3bmNYeEFjWXloSldyXy1ic0lxa2VEUzFUZlo5ajVYOEF4MGF0NTRyU2tGRlVITXY1N0lWQU5zbEFiSGlRczNsUXN3RHAxUzVBR2YxMXFSejdXVHJzZXRhRUEyOV80em9IN01Laml2S3MzY0JEQXRsX2tJOHpub1FHc2Y1cUlpN0lYWDk4MDZXRmtGb3gxeVdLcjhKc1JOcXl0enoyaTJ2WGJhNG9XTWNSTkw3TlFSazNnVU9sX2trVVVldnhMYmN30gHPAUFVX3lxTE1SRGo3ZkxmZHhVa2c3OFVxR09QSGtocTVuNGllWTFJczQzNVNya2RQMDhxeFltSXhFMTRNMWZkVlEyUXNpcmZzUVQ0VG9ZQXE3eVZVODQ4V2s1aGhJakdXeDI5Wjk0Z3JBRTQtMEVhNC1fYW1qbF9odi1DWWt2dXZNbVBqWDhLdFZXZEtfNmRjOWNSN2RLQUR1WHpKdTJXQlpYOHFFWi0xRFBCOHJtM3BmaXBjdG82ZXlGWXJ2Nk96dGJYcDB0bDlHOGVkMjZKaw?oc=5",
-        "source": "Business Standard"
-      },
-      {
-        "title": "How much will AI shrink Indian IT? - The Ken",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05dFBOalJEVFlJRmhUYkMwMXpVRmlOY29uMUhrbTNUV2duSm9Rb3FwRGllVTRwbVdZSXU1cVZqWm1Lcnl1aVFRU3F6WmJLOExIX3dFbmIybTNSbUo3ZWwxS05vaU9xdEkxSTZsNw?oc=5",
-        "source": "The Ken"
-      },
-      {
-        "title": "India's AI/ML Talent Landscape: Supply, Skills, and Strategic Implications for 2026 - Nasscom",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnhoZHEwdWU2Sm4tdU0xMW8tR19Zajl0dVRtU001cmZsUEJTLUppRW4xNVpkYXRzODYxTDRMY2JsdHE2Sl9iWXZBRDk0dHVEYXYyaGxnbU9hSTNnaDhQNFQ1VmVmYVhmakRzM0JHTXpESDBKNVNOXzJPMS1BMWc3RHA0WjBVWWRNT3oxN1NqTURiaVBhdXNuWnlSbU9kTThMVVRCbGZLNmV3ZHVyaFFzdndYdXUwSVR0VVE?oc=5",
-        "source": "Nasscom"
-      },
-      {
-        "title": "Fewer offers, lower pay, longer bonds: Tech campus hiring falls up to 50% at Indian colleges amid AI shift - Livemint",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSEQtdGRqejJQQ0l5ZGJ6T09yblFWRDNZY1VqUDJuUmFfTW5DOFBUYkFGUFIteUp3UTFrWVhvNkZWcDFqc0NhTURSVy1YQTFWVHJOMUtYX25lU1g5U2gxeTVUanY1dF8zYTM1aDNzV25RMXhZLTV3b3VyUVFLRW81Rl9fdUMtRGg2NU03cFBwVnRrY3d4c0s4TXQtZzRjTUV1RVpjSDRMMlVXNXA5U09RT0NTRl9hSTJXUEZvOXllZTN2NS1fS25OY2xTTTdTaE9aOGlsY2lfRmdmNFFjbGNybEI0WGpxZkVBcHhhSFF30gHzAUFVX3lxTE1sSk1zNUVyY0JUeTdmRG1IZEFQbG5MdVpDQlAxRGJCODRFNXc3WXp4YUZRTmN1RGtyQ2ZCUWhfd25uZDVwbjZyODlaMTlLeE1tY2c4LXJ5SUJqSDRzdG11RzlHenJlLXNBZ2NqV0hLdGVtUDBmVHAwZ3Q4Q2IxLUtPbkFQakxxaGs2eEdKREM2S1NCLXlCRkhmUi1ZenJja19FTDhsNE4zcUt0aUxkQjdRX1ItMlhSSFc4TlhJWktob2Y2QzhFRXJWTnNXUEQ4XzAtcnZ0Zk9sSGRDdGRYN0xrUUtDUWQzaTZsaloxQWJOYlJPOA?oc=5",
-        "source": "Livemint"
-      },
-      {
-        "title": "The climb out of poverty starts with a first job. What if AI takes it? - The Financial Express",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWnlURUlDem9CZXVpNWRXdDlmSVBNZDdBai1JYkM1QVJMR1ZOZDlEMFdtb011eTBTbFBBVE44X0pZTWYzTDkydlh4bkNyVkxXZk5raWY5cGtueExnNTVsVGxjSnE2LTZwaW04U1NGdldQTmRfblZVRDRzaWFHNTBXZ1U3OGFYZWpLNVBab0hXRGxWTV9EZU1jX1h2c1FJNnd5aDhJTTV2Ukd6ZkNqZndmZEhzekVGcTctY2tPVWRWczYzakxESF81RVp6TUdfRUt0a2dB0gHaAUFVX3lxTE9Qc0VDb0xJWE5NeER2MWhDdVlDeG1XdUZ5ZVdHTEpyanJsYXRISjRmUWppZm5yd3l4WS1kX3ZwWENvcnRHZThHQ1RXYlpJRUR3WVktaXFqaDd3ZHNqV19tZ0xiTzhiWHh3cF9UbXdSakNERlNIMmEzZVQ1ekIyeWtXWFJxNk9Xbm9SUnVmcm40RFJWZ21fcm1rem9XNVJqeVQ4WXlqYTRUeDI1ZFlIa1hHM0FEWGpKa1BNYzlDNTNZVnY5R3hqQzh6MHVvQ3F3UE5uTmluV1hRTmZ3?oc=5",
-        "source": "The Financial Express"
-      },
-      {
-        "title": "How AI is affecting engineering placements in Pune colleges - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3JnckIweXFJcDh3bFJ0TjlrYm55WUk5REZ5TjltMjlEX09rZU5JdllST094bk00M3M2d0tqTTJfQ1ExTXRBUFRYMF9xclpRTUl3VmdreW1JMmJSZEdreVdmdXFBX3A5YkFpYTdCUGd6OUNkMHFQdkZGc0VZUnZxdlJSSWtsN0dEMnR0cW5oVDBVTldIc0hsRjVVcTV3YUNoM1NNVmt3cDRsSF9sZ19RcE1SdlN6UdIBvAFBVV95cUxQVmpwVWVlZzhKVVQ2OVdOaHpJOVpHS2JwLXBtZU9VVm50alpEUGpWbFpWN0ItNkVsd1EzX3ZEMFZja1FQMXh5el9XTDMtWjdYYzZfUU1QM0VzaThZc2Uxd2syQVJzWWZfbG0tMnQ2blpYWFAtb3c5RTc0LVJvUW9pUU53VndadHdQN2hQbHNiWUxIb21uWTlWdVZON1BZMkVSTjdwNkdrbEU2dFloOGdoRHg5QlVkOFFvbTkwRw?oc=5",
-        "source": "The Indian Express"
-      },
-      {
-        "title": "Indian Employers Want Specialists, But Freshers Are Losing Out. Here's Why - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWTRVMl9Dc0RFYzNlX1JuNjk3NktjTEZld1VMaDRhQzRMYUt4aWx2ZW5aWUJIQ3NCbnpBeFowSUNtdXRiampwSG1VaG91STBVMlRCZWJoLXdwZVdhQUhOY3FtTk9OT2RodER0MzZDWEJCLWhvNmtSRzZQZHpHaHpBMGJjR2ZmSzRxQXRTb3FuRFFIQzQ1V1N6azkwYmVyQWRVTzRiSGh1NlJ6NWx1R0VjV29uczZnZ9IBvgFBVV95cUxNb3NiR3Y4RHI5OXNBTnd2dV96U1JzYXJOZE5NSnV5amljSi1OZzZtZ0JZYmVnTlVoLXZVeHFieW83MTVfdXF0dnNPNlNYYkE2UEY0dVpBYkFYUFNVc3M4ei04M3dWZmx4RUJMRkxGS1dRcS1hMkYxdTF4cnlsckJaeFdSTzVodFFOYVpjejE2YXBnSnlveTFIY2RYSFpSNTJoYlE5N0hWQ3c4ZjBVelFSMW1HNTNrMFgzWmdNSWRR?oc=5",
-        "source": "NDTV"
-      },
-      {
-        "title": "Chip talent shops: Industry giants Intel, Nvidia, Qualcomm accelerate IIT, NIT hiring - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWUNDX2Z5dzA3cmh6R3d5b2w4eWhFa29sNW5zekpZWFkydDhhc0xYZGxpcjJFOWlqQWZBY0NjbjN6eXY0UmpzclJIWXh3UTJmam56R09oTDk5MzByUlNsRjk3XzhQcXJfeUxNOUVGenZWSGpLNm5sZTJLYmtlSWthY1ozNWVOSVpWWFUwRTJCWVFweDJXdDFQVlp2SGJadTFEYUhhV1FXX01RRkZWU18zUmh0WTJBZTdkczNSSlJVOWNxSEQtYWtMQk1NYzNIM2I4eWU1RWV3ZmhyX21sb2NHaWtB0gHnAUFVX3lxTE10NVh1ek5QS0UzVk93Q3ZWWEVSUnZta09EMk5HRUdQaHhVTzB6QjZvTGc4MTQ2ejJVd1ZiUk5DdkdldzBYSWVDTkpxWC1obU5aU0pJdW5GcGwyZUFPcEFCS2VGMTNhVWhKZHFnVzBvVzhObnRIc0pSeFhjSkR1QThtZUhPR01kdzhLbjJmUjJwaFpwTHhYa1prUmQ1WWZ2LUZUQ1VCZVpRbU9ZNW0wNzZHUG9EblIxSGZYcE1jV2dQZTZ0UUh1WGlBeDRrZGxCa05XdDQ2VDNJbUZocm84cU5SR2dHZEY3OA?oc=5",
-        "source": "The Economic Times"
-      }
-    ]
+  "updated_at": "2026-12-26 18:18 UTC",
+  "paths": {
+    "medical_healthtech": {
+      "mr": [],
+      "hi": [
+        {
+          "title": "Zee Business. . सेहत का Report Card अब मिनटों में! AI Health Screening कैसे करती है मदद? | IMC 2026\n\nIndia Mobile Congress 2026 में हमने CureBay के AI-based health screening tools के बारे में जाना. Smart Vitals की मदद से कुछ ही समय में health vitals की जानकारी मिल सकती है. इसके अलावा, प्लेटफॉर्म पर Oral Care और Lung Care जैसे AI screening tools भी उपलब्ध हैं. वीडियो में जानिए कैसे ये टेक्नोलॉजी हेल्थ स्क्रीनिंग को आसान और लोगों तक ज्यादा सुलभ बनाने में मदद कर सकती है, खासकर ग्रामीण इलाकों में.\n\n(CureBay, CureBay AI, CureBay Smart Vitals, AI health screening, health report in minutes, hemoglobin check, BP check, blood glucose screening, oral screening AI, lung screening AI, AI in healthcare, rural healthcare India, health technology, India Mobile Congress 2026, IMC 2026, health tech Hindi, Zee Business)\n\n#curebay #smartvitals #aihealth #healthscreening #hemoglobin #bloodpressure #bloodglucose #oralhealth #lunghealth #healthtechindia #imc2026 #zeebusiness #zbdigi - Facebook",
+          "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxQWUNOQ1JuSmNJc24tNGJNN2UwV2ZSWVh1NHMtM0V5cUNoc3lMSWtnWFdXVVdSdkgyUi1kU1NXSGVmOWxQbDZsa1E2d2d6dEZndzBEazkyVDhaN3p6NGRDVzFNMlZpaTAtVjFQS1lBemk3UFV2eWVQS05WME9XZmM5cHFpTmVDLTVRWlhpR0NnRmdGNGlLM1lhVVFXbk0wSGhENENqRHdTX2tHaXNNMmZPaE9pMUJxLWdlUmZnR0ZRcUJvTFcwYmZSUTduX3JiVGhwSlhqdzlINkFRaXVncnhZME42TGRDQnZmZ0l0TzZfcW5vWU1HTWhxN21rU3dzalUzTFNZREhFOGNNVV9Ud2lfX09COFhIWkdvRzFEV2plTmphNDhacVU5TjlLc25RbjdXM0FYVU1TUDBBNlZHLUpPLXV0dUUwWl9fWkVSdmpWMnEyaWJvRklZM3l6YXF5UE1RTm52OUlCZzJ6eW53Y2tOanE3dEh4QzMtVGlCV1pBX2hSUDR3ZkNHX2hPSjBpVjJzRlB0ZVVCWkF4U0hFYXFHQU9rbEdnOURad2NBQzEwR1o3M2xrMVBTTDZ5REoyQkVHQ0V2WThTTnJ0eVpYUnpPWVg0UEVwQUFxamxjQ0FIQ0hpc2lnR0lFZzJhZFMySFlEM092UVpmZVM1emxlTl9MZy1oOV9EOHE5cGJlNlZrRkNlNkJpSC1KNjFSeGRGYUR6?oc=5",
+          "source": "Facebook"
+        },
+        {
+          "title": "गांव के मरीजों तक पहुंचेगा AI डॉक्टर! हेल्थटेक स्टार्टअप MediElaj बना रहा है स्मार्ट Health Kiosk नेटवर्क - YourStory.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR0toalIxbWJkek52RERBRHJRX1I4T2FlWlJ4NldCbW9XNE82YUFzTFVXeEZyaEpCdGpMV2R3SEFhU1JDYXlRWk9wRTZDZURWWV9CTzBxb1JnNUNCLUt6THpzYTBHV0VvZmJBeVlXZXJlWWdxZXBPMVdfMDhLa2lSdmYyajJ3VnlUX3Nady04NFRmY0hUSEhJTGQwam0?oc=5",
+          "source": "YourStory.com"
+        },
+        {
+          "title": "GIMS to Launch UP Startup Clinic with ₹1,000 Crore Healthcare Investor Alkemi Growth Capital - tennews.in",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3o3NmZKbF9yakxxdms4WWRUVkdES0x3T1BiYjM3UGtOck4xS0hHSWIzN2dGTlh3dEhrVEcxMWtPZWs5YThXTy1XUmFuV0xfdWw1VWJSVDZ0V1FfSlYxNWFtcnpwejUyczZNLWl2WFo3RHpVS3hqQzNlQ2MyUHJQRWZMaXN3SmlsQ0V5UHh6TDhwVTVxZVE3dXhocDdUT3IyMFMzVDRlUW1McXhKME5lTEkwTk4ta1VIX2pz?oc=5",
+          "source": "tennews.in"
+        },
+        {
+          "title": "छोटे शहरों में बेहतर कैंसर ट्रीटमेंट में मदद करेगा AI: मेडिकल रिपोर्ट पढ़कर इलाज के विकल्प सुझाएगा, डॉक्टरो... - Dainik Bhaskar",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUxDM0VDeFFCQzBSNXFLY3hUbFgzUEJ2VmdKbWJncWdjSU9neXJKQkoxZHdwRFo3LVBoN1ZQeF84NjZCcklpRGRoVml4M21ZWW84UGFDRDV1UncxTmxHV1dDd29xTTZEVXFsWlpqbjNYczN6UUJNX0l1bktvQloyMWtRQmFpcUE2RzJySjl5TnBhZ2hlUDRRazVvTkxhT2VFSVROeVRUMXJibDc5ZXJDUVFJdkI2ZTRwT2djVNIBwgFBVV95cUxQOVVuNUM3Qjgyd3BjWWFiZUc1OGxRdjd5V0ktN241LU9hNXdhdFkzRTNmck9CRVRLYjRCdFVFS01rU2pRc3VHMG5pdm52dnlnS003TjRhcE5pWmgwRXJrZy14d0gtLXVzR3hnSXlfcWw2UGpsNlV5SHlnU1Fud1JhYTEtUUpwVEJXMFdlQXF5dHBic1dZb1Iwa3R5by1laGY3cnBEbzc5RzV5bjhaNDJ4dWNnUWsyMHplTjFjTGZSNFl3Zw?oc=5",
+          "source": "Dainik Bhaskar"
+        },
+        {
+          "title": "Zee Business. . Medical Emergency में AI करेगा मदद! जानिए क्या है ICEcard App? | IMC 2026\n\nIndia Mobile Congress 2026 में हमें मिला ICEcard App, जो आपकी Digital Health & Emergency ID बनाने में मदद करता है. इस ऐप में आप अपनी Medical History, Blood Group, Allergies और Emergency Contacts जैसी जरूरी जानकारी स्टोर कर सकते हैं.\nAI-based Face Recognition की मदद से इमरजेंसी में आपकी पहचान करने और आपकी ओर से साझा की गई जरूरी जानकारी तक पहुंचने में मदद मिल सकती है. ऐप में Emergency Contacts को Notify करने और Nearby Emergency Services से जुड़ी सुविधाएं भी हैं.\nदेखिए ICEcard App कैसे काम करता है और मेडिकल इमरजेंसी में यह कैसे मददगार हो सकता है.\n\n(ICEcard app,ICEcard app India,medical emergency app,AI face recognition,AI in healthcare,digital health ID,emergency health app,medical history app,emergency contacts app,health tech India,India Mobile Congress 2026,IMC 2026,AI technology,emergency services,ICEcard Hindi,Zee Business,ZB Digi,new startups in India,department of communications,Jyotiraditya  - Facebook",
+          "link": "https://news.google.com/rss/articles/CBMizANBVV95cUxQTnNVZnVQZm1GcTJGc2twdFBxVUwwcDg0T2ZjaUdXNnBsNjJfVWV6aFc4RVc2em4tX05rTFZZVWVPckdfM0tSOU1OMW9kOWxhMkVaamtRdE92V0tkLWtLT3R3c29FOXB5S0k0YzhnUmQyRGhoLWNBU3ZBTFZTYkFlQmlFTUpwbm92N01fYUdtVE9xRUg5OU5PMDRsbDk5LVktd0lXVmZMNURQeWRjMGRCTlhsb3FkWGNnYmJ1elUyT0hjTi1vRnI5NHY2aVdOTlFKck9FVGcwWS1xb25fbXlUd3c3YThaTVRvTEROV0xUU0Q3UGRJZ1lrdFJMN1lxTjFwdGhmZ0lJZ0lnQ3ZERnJRZ0ZCZmtmRWVnZXVqb0dSYnRVLUxYMlFxUzdQdnI5WEtZRXFlX0FGQTVEZ3RDYXhmbDhxTk95UG92Vm56dU1iN0prNmFkWlI0XzlGbHhDU0VMUGFmYThUSWNyakFLUVp6V25kWGtrV0liSTM5aVVIRktnNTJ5NkJpajBEQUFVSjN5c1V5VXQ5cFM4dlhYYk8yYUpUZHNobDNNM29xUG11VVRfdlUzOEZCQ3BuS3FsVEpQS0JZX2E3eldtZmUt?oc=5",
+          "source": "Facebook"
+        }
+      ],
+      "en": [
+        {
+          "title": "India HealthTech Funding Falls 87% as Hospital Deals Jump 6x - eHealth Magazine",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkdKdnNEWHlPajg5V24zazhfSE9RMzZvZUNoaFhaVVVzOWFZazhNV3p4ZXphRzBacjRsb3g5SHN0aDEzdVM5V2dFQ1piUnFoeEYzYTBNWFNlTEp6MlNFNGROSTRwNUxlOFhIdzkwR2d5WkFSQ3hoTndrWDQ2M0wzYzY2T3p2RzQ?oc=5",
+          "source": "eHealth Magazine"
+        },
+        {
+          "title": "Healthcare AI In India Moves Towards Commercially Viable Models - BW Healthcare World",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN1NJT2RDZ0dsWEhrbFVCX3BQdENheHFkanRqaDlFNTAzUC1wWDUxSU5fd1k5WU5rLVZuVVFiTDUyR3lEbV9pTWgtZUNfMlZodUJMUmxCeEkwcXdGSVNVbEM4OEZZcjRPMTl1Zl9CdU5pVFhIVkVwbE9sV2VNZVBGRHRldHVkZmlBRXVNY0VXZERBN3Z1a25WbnVQRGVkMVRudHJUdDdtQlVGc2MzRlo3WHV3?oc=5",
+          "source": "BW Healthcare World"
+        },
+        {
+          "title": "Investing beyond capital: Building healthcare businesses with clinical excellence at the core - Express Healthcare",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTW85aGZaQWMyYnI2WmRkMXFUZFloaXN0UUctSE5ZclZWQlI1ZFp2ODh5c19iZFV2enFEbC12M043eERjeFZsQndEWDduZTFfekZ5NV9aQXVrTW8taTgwWkxEbl9XN0Mxc0RJM2M5RmI3eEMtRVZQQ2w0MUxDdEJqczJIcUNTejhNTFRZeEIwSWVSNG9sb3RCVmZuVXJtSTVsVllHTkc2UDM3OEN4NzZWeG8wdnFDZi1Zcm5aRWQybTU3WF9oNGxGUWpjY2U2N1A4dlRyMTJ6UnlIQmV4?oc=5",
+          "source": "Express Healthcare"
+        },
+        {
+          "title": "Will step up tech-led healthcare expansion via Fortis: IHH Healthcare - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcXRsQ0lCNElmTzQ3eEtxdmYwd3UybDJrRU9lWVpxdXhhZXhpUFRBQ3RPX3dqaFVFbmZwWEZNbUtoTUc1TV9rTm5vbkVtUXJMNU5JVmJneVoxNFpJZXphSVFRc3E2X2xaX1lxVGxmSURwRk4yRjBvTkFCbWpXVkRLME1xanNOZHJFZ2tVTDdkaFBuWW80cFB1NEx5MTRPTngwa2UyYTAzbUNleTBNSXdKb0RNWDRCODktRm1Meks1MFNPUzF0UDFnRlFvdmNuZUnSAdQBQVVfeXFMT1ZoTUI3X283eWxRQ3pZYW1DZUpIT2czZ0NZMjN3OFJ3QmtkLU5NVEktTUUyVXR0UW9WRXYzY280SThnZzlPZW9nQ3gxbnJ5V2dxS0hDTGJ3czFhRGxhMU96Wk5raEtpX2t6V2lSWGo2bnBJQlZ4TnYxSjR5MW5GN2w0UTMtemp3ZjIyX2FQemQ2MlhOYU12ZEJzaXZ5dVpBS1FQczFLcy12Ykd4Um1QTXFCWUlnOUF5WkpyMWVvb0NoWldGVEp0MzJYaUd4ZkQtX3JyWXE?oc=5",
+          "source": "Business Standard"
+        },
+        {
+          "title": "Pharma dominates Indian healthcare M&A as hospitals & healthtech lead PE activity - Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUY2YUs3QnozQk1HbzR3UWhaYmtCRjZ0T0tpRFh2dHRZdFVsTmhSc3RxVzhhZS1SVkJDQU9jQVNxNWVCdU1wM1c2ckcxc3prY0gxSVpSa1FNMnNSR0JfdHZuel9zdU90OFdQTDEwcDd2ZmhHQ1NwQ2t5N0ROVFprcEZlbVpxNjNzd2hmMEJGSEVKQUE3bG51ckZ2OUcxVkFIaFNZQi1kbkV6cjIwQkdyMHZzNml3YzFodE1wSnRVTdIBxgFBVV95cUxPdDFMTjNrX0h3VXl6azB5NUJGU1JESHp2aVl2bkNVUlNCTXd4NTBfbVdlLWJ4TTZ4MWhrTndieGVKcTI1YzFHUzlWUzZhTUhMMW8xTDhVdDV2QXJmWHU5enJNREV0N0h6YkpKTGdmd2NyMm5mUEIwbWJjWS1QOUI1aWJCQ2pNLThyazZ1R2d4eE00SGQ3MHhMd3VpYmM3Vm4tbS1YcEwzeEkwUV92QW83aGU4Qms0bnl0MlpMU05NdF9DWVVoWmc?oc=5",
+          "source": "Indian Pharma Post"
+        }
+      ]
+    },
+    "auto_robotics_space": {
+      "mr": [],
+      "hi": [
+        {
+          "title": "India’s first human Space mission \"Gaganyaan\" programme has entered its final phase: Dr. Jitendra Singh - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12ZHREY2tQcGRVOTEwbmZ6aWxBZnU3Q3dGVnpscE5JNDlENW9OdmZmUWwtWjA0VF9odWxlaWtkR0haVGJCaDRpOHoxWHhCMWVEVWF3V0RQdUtFV0R0UnVpQjc0bVB0MFVxUnFpRnBLOUo?oc=5",
+          "source": "Press Information Bureau"
+        },
+        {
+          "title": "ISRO: इंसान नहीं, ‘व्योममित्र’ करेगा अंतरिक्ष की सैर, गगनयान के लिए इसरो ने तैयार एआई रोबोट! - Amar Ujala",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcUZ3S2hTRzRIREpqUElCMk12TlR5UTIxWFVqNXNNR3lLdmR1V2pEWUtLb1NsemRob2FJbmtyeTdKS2dCeFFZQ291S0M5SHBpdXZleGxENV9aTmF0Vk1zNXJ4SzI5MFJMZ3RhQzJhMlZwWThuSUlyOHVhdmhiZllrNFg3UjJxaC1OblFMei1lM3FXcy01SU1xWWM3dXJDZHFad19Cb3phdEZwa2ZpZ2NPaTd3RzY4TElGeU9DREhKWUdYUDhKdEM5UVpOeFRucVBJMjRXckgxeU9kczFDNHJRbzJNakVRbDFY?oc=5",
+          "source": "Amar Ujala"
+        },
+        {
+          "title": "गगनयान से लेकर पीएसएलवी, एसएलएलवी तक, साल 2026 में इसरो का प्लान जान लीजिए - Navbharat Times",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbnp1NklubllfeGYzSmJqN3FNV1EwMlRlZms5dVJuZWRwd3l4d2hlc2VOQk5yalEwV3hlVlNKSHE4UmxvNXhfTVF1ZFplTlA4TUs0b25pcm5LX1hRS0V2bHZ1SkV0VEROVUpxbzRkY0RUVjNLdVRmWUFfb3ZXSzlObGhua2ZqcW41ZGIyeUdBX1BZZC1QWm5sQ201Nl92MWVsamhXQXhCYmF2cmtTMGt6OFZoUkNZQldPa0dXak9Fa3hoT0NRUXdZZGlNZllMUmVnR3VKQTN30gHbAUFVX3lxTE1EZjRKMEZkVlh2Q1EwNEk2UzhPd0JQd3JoX3I3elZ5eXlOaGVmMG5TVXlmOXhQVmFUMy1SSXgzVDFlaXRXdlBva0ZsdG4teV8wZGlnQ1N5c1d0Wnk1SGFKMmNVTUlmQXc4TDFvQS03cmo2OTFPU3ZRV3JxcVZVLVlqaVVrWmlvNENydGZWbnd3MVBTU0szRUlmQk8xUTFma0RpVHVWWVJGRE1tc2JzTGVKcGE5VERmTVdnLVJydGs5dHA5THY5cnRheVFuRUVqZmt1TTlobVlxOXNidw?oc=5",
+          "source": "Navbharat Times"
+        }
+      ],
+      "en": [
+        {
+          "title": "ISRO’s talent exodus: Why the movement of scientists can strengthen India’s expanding space economy - ET Government",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjV5Z2w5ZmRLVkgyNEVmeUU5cUhvWUpiLTlQVGZUSHo1RFppZExGTTFoaXJLX09vSnVBaXkzRFVEOEZ2c2czX21weXdiQkdWdGtGSW04TkJLd3lwOFdJRjV6b2ZXVml0aGFrWGg2c0wtVDZYaWloMTJyM2ZnVTdwazl5eGZpOGpZTVBpbGsxSXZSTlZPbHVlX1FkazVKSlNrMmVTX2JFajBaODIzMUZuT1d3am96YW41ak5zdzQ0QlBsZzAwMld5LUFB0gHPAUFVX3lxTE43SF80czlGRkU2TnVxTnV5SFRrdkVkLWJsQ01fS1JCMTByNEctVEc5TmZ6SUp0cjMycWhhdmJQeXE3cTNlMFF5SVNEVEE3MV9kazNWOGE4YWVuVVM2VGMxVTZscjNTa0I5cndNY0JaRFJZOHdmT2Y2VjVCNUJFXzZfSFdKOHJsbGJKek80RFBkQmtfajZNendhakM2TXpaSnc3RElIZ2J2UEZMaXZ3N2NidFRlbVMxUXNrWHBuY2NxRnBKOV9LNkZoMDlRZ21XRQ?oc=5",
+          "source": "ET Government"
+        },
+        {
+          "title": "This robot can pull a car. It was built for far riskier jobs. 🤖 Inside ARTPARK's garage at IISc, Bengaluru, two startups are building machines most of us have only seen in videos. 🦿 Strider Robotics: the one that walks A four-legged robot that can carry 40 kg, clim - LinkedIn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0tPVjlCWWZZcEI4MWljcUdjZXFTSUxaWEszenJsWVNtVzJINzdCem45aW1DT2FKVHFuS0FBN1RVSEU0STdSdGljVzJ3eXRBMmVKQVk5QW8tWVd1NjZrcl9qYXcwZkdNb3RmWkxTMUcyQ2tMcFRoRXFLVUM4VTNpS0wwbW5ZRFlaSzEydHhmck5MQUoyM1Z5RksyUFVCLUZu?oc=5",
+          "source": "LinkedIn"
+        },
+        {
+          "title": "Gaganyaan, PSLV, SSLV private debut: Isro's big plans for 2026 revealed - India Today",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNel80ZjE3OXdNcjNBN19VWW1EMGRvWFpGR2p2S0dXdmloYWlMUlhxQy1tRkNxUmNRaWNjS2tEdXlka0JMX2pucjI2T2Q2bWQtZUs0ZUZNUVdqNzJ6ZlQyRjlJQndkc0FVeFFnT0Rya0FrU3JjUzJQVjVaZVBfRTd2ZjRaMFVMY24wSFM5d2NOei16SGVZbXR5Uk5uR180djRhb01BaFk5SkNxamtwMGFNMW9wNk9zdlpTVkI1RkNuTW0tSTZhMGsydkF0akpMdHFFMkdfWjJrRkR5T1FOVDl2RUZ1UHJTRVc0XzBuLTM0dkdzM1RwVlEtay1JRy1sYlhmYkU3dGllMlZoS2pRX051ZVVpM3owSzhxOXRKdWloVlF1SnVzR0RScFM2NTVETUIzV1BuemM4X3ljeWpXaHdBcE9wRjVSZ9IBywJBVV95cUxQdjFDY09GQ0k3OUktaVFHTWo2TDd1bWwxQTlwY0RIY2pwSzlOQ2dmTERTeVVZeDlrYXBVUnRjUjFVdzBIbGlmazk2QzlLWnlUS1plQjdBOHpNZmFSd1B1aUZGLTl2dmxjYmNIekZsRjVJbWpsTE5JS0lmWXlzUldsVnVUMmVIRUlXNlhFWWY4TDlfdmxnbmNYRWwwQ1RhbHFRcFU2NmQxdlBlRjlHQW1hN3ByRDc4eWo2WjdzekdOUkVMdEFIek0xR2JOVzNBOTd1aEcwUzhBZ1hJaXgzdnMtR1FPc09TOF91UzY3QmJocmlpcURGYzA3S3FTakhzNnk1cklCYjhhd25DcVJCS2NaUnFxRE4ybklOMmxrSXgxdTYxbTNCdW5Mc2d2MXBxVk5yYkw2RTBqOFVIZTE4eHdzY0NEekJzeUpiODV3?oc=5",
+          "source": "India Today"
+        },
+        {
+          "title": "The boardroom blind spot: Why India's cyber breaches demand a new governance paradigm - ET Government",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYjctWmc2NHA2Rm1lSnpHbjZVd1RXUU5JMlZLZV9QRzBMRHphd0VWYmJuTUNNNUF2RU5WSDB6SjV4aUFDczhvNVp3RlVSM1E5TWZtUDZwblZSNWZRR2RFN3c1bWlwNHI1bXdkeERQNzhxMG52MXFEWDYzc3pjN1M3N2VrSGY5NUVqTjg0bVFFTElIM1doN0xHU1RkREVCeVdpdUp0MXNScVdaanE3R0JodWdxejRmYndZSTlhVkltTWc3c3I10gHKAUFVX3lxTFA0UGNtZDlvc3A4ZGZPbjZiaVFjWDg4Q2VKNmhka0FLc3JHaU50cFZkTDFRLWVMLW5qVklmc2hlcnBhdk1jNHdqSWZmM2p0SlVicmtZaUtlSnN3QmpwbDduXzJYNTlNeG9ZSnlJMjJ3ZzNrZmZBT1k4VVNhd3FzRTlBMmlEaVMwa3pUSGczZS15UWNGLXdEeGhrM3A0REV3YlItNy0xR1puUW14OWxlYzBfTkR6bEdDUHdnbzM1S3IyNDNrQVlLM3VINlE?oc=5",
+          "source": "ET Government"
+        },
+        {
+          "title": "Amrita Vishwa Vidyapeetham’s Team Quantum Realm Secures Second Position in ISRO’s IRoC-U Challenge 2026 - Amrita Vishwa Vidyapeetham",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUW1TR212WDgyZTNia3FxSjBrZ2N0M0RzN3BCeHVLbHJBdWwxcmRHOEpiZWEzcm02Sm0taGJjOU5mVzJoeWFnZmNBOTN1aWVhdVJ5MDlJMFVMNG5NcC1zSHJoR2NwOEdMRFNuQUQ1bHRrd1k4RXhiNWt4U1dkelVoMTNUbFQxdnJ3MkNFWlFWajBlTmVSYWZhWlNPRmtPWnFScDBiTEk1MzhFOHNuSTd6YnV0bXRoR3J4aTlMWkhwLTAydEhYMXlmUHNB?oc=5",
+          "source": "Amrita Vishwa Vidyapeetham"
+        }
+      ]
+    },
+    "ai_cloud_cyber": {
+      "mr": [],
+      "hi": [
+        {
+          "title": "AI से Cyber Security तक स्किलिंग पर जोर, FutureSkills PRIME से जुड़े 34 लाख से ज्यादा युवा - DD News",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV3ZaQ0tMUnZNeWNROXVmbVpMYkZiMzdCZXoxWjlFbnA0SE51RUFDLWRSdEY1R2wycWY2dE5VS0U1NDhBTGIzbmdkQzlKaW1sZ3d4RFQ4SC13Q2FrM2JxNlRhbW85ei1jRU1OYjN1SVkxd29IR3Q1VlJsamEwVFBlWWlaYnh0QWY5cTUwTVJZUmpkM2dRaFdMUFFVZFQ3TE9vczZXTjZvNGVmYWJ1cDBhdzRrQ1hKMTlVb3lzS3VoeUpiY2puS1dwNkNZNElyWW5zSUo1VEVR?oc=5",
+          "source": "DD News"
+        },
+        {
+          "title": "इंडिया मोबाइल कांग्रेस 2026 का आगाज : 6G और AI पर रहेगा खास फोकस - samachar4media.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakJzc0hiMzhOZ1hxcWlCdkNCWjhCd0dSXzJxcDBQVmFIUzVXNHlhUldOSk91cEQxM2hTZ2F5RUtBLXgtS3hvTkU1V05WX2lmT1NNRnRGM3QzV1lkNmExbmlxVGFuMk5zck1QWE5RNHVNZzRWdkVoaGhCYVBfYnFUbEpWZmlmU0RlR184bVhwMklKS3dfWVFMNzd2cTBpTEQ3ZXh1cWFxUkpVNHM4OWFiWFNabw?oc=5",
+          "source": "samachar4media.com"
+        },
+        {
+          "title": "Why Is Bengaluru Called the Silicon Valley of India? - Jagran Josh",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWXZQWFRBMDVpYkJmNlFoV1haT0lrbWlVU2tLQzRVb0lUT01PY1JyMDhMMkZpZkZGTVRjZnRpVzI0S3JuQXY3Yy10SjdJa095ai1YeG00ajhBOExuem1ycFQ3MDd1SE5Va0ZSMW1iQVFEWnVmZ0FDbjdWdnZVQ3N2S2RxckNuYklQek9VSVh6THQ4QnpnSTFvaEd2TFRoS2xOdElmd3Y5V3cwdVpsVEhrSHVSS2hlbjNIakpnM1hGN2xBSEI3LW9JQnFscTZaZU1reGfSAbQBQVVfeXFMTUlDTFhlcTJzbmU3NnFVSWVEX0FzVGhQLUZMZTdLNjlOZWRxOFpoWlFUMWh5dVc4cnNfTDV1ekpfSU1ySXFUR3VlQWZJcW1pd1JfeUFpenRJQkNOVXVSdjVlSUFhdmd3cTRMcFNlQXdhelVhVTlPaHJJZ1dGLUN0bzlhMFRkZ2pYVXA5TjFrNG83bTNfWXI4QXNiQVNrTGJTTGlSMS1IRC0zUmV4NjNTYXBCQ2w5?oc=5",
+          "source": "Jagran Josh"
+        },
+        {
+          "title": "शिक्षा का उद्देश्य केवल डिग्री प्राप्त करना नहीं, बल्कि रोजगार क्षमता भी विकसित करना है: शांतनु रूज - Entrepreneur India",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObUI1dzF4TjN4Q1BvOFUtZ21BMmc0cnVBOE4zWW9wTS0yRHNielJYSDZUQmxyU01WXzZLb1doTy1YNGstdTk4R3NZR3FMMVgxemwzaUJZMGhZb3VXalJ1NmplUlY2RmxpU05rM2phTFlqQkQ3SGFQY2dEVGZGT3NYbVVFWXk5MEYxM195eTB3TVA1SElrVTZPRWlmc3N5RUpPN1E5OHhyc3lLc2lvaFM5dVBlZW1xOWdDZW1jbzZpWUlUYXBZcF9BbmQ2SXpnVVhzUThBaHdsNHFldFhyVGNIZ2dCYzJ4TGc?oc=5",
+          "source": "Entrepreneur India"
+        },
+        {
+          "title": "NIELIT Launches CYBER KUSHTI 2026: National Cybersecurity & AI Hackathon scores judgment rather than detection speed - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93OWZCbmZqS3hOenJOTEsyTGNKcU5vT2NFSE81WDJ3X0VsYmY5b05WT1lyal9VWHRrOTVpako4N2IybTZVQnlpcEViVTd4SnVSQWpxNGloWlBtdTdjZ3VjbWR0RzNSVzZvcy1vSnRPZnk?oc=5",
+          "source": "Press Information Bureau"
+        }
+      ],
+      "en": [
+        {
+          "title": "Tech ETF Areas That Benefit From Rising Cybersecurity Demand - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWx4LW0yUVJhUVI3ckIyNVdzRGFHUDNUN29COWZyMXRxTHcxSGpwWHRvU181NUhMMm1aZGlwTlU2NjlfbDdWclpRaWxGd196a3o3dFpubnRGM2s1QmwwWDVLMlpXNjhweU1CdmdGR0k3TXRucG91TXZ3dEt4ZkVVVlN1S3JkdDFFZFByLVI2NnRDZURhZjdDbGVBWmkteEFTSnhfRDdmdUQyNUZLVE10S0VRUXQyV1U?oc=5",
+          "source": "TradingView"
+        },
+        {
+          "title": "AI Policy, Cloud Shifts, Nearshoring: The Week in Tech - Mexico Business News",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONnVjRmdGa3YzblNJekcyM1poU0FKU01qS1ZlM2x0cFpVZW05dFktTlc2Y0w2cmVJRy01QVd4TWRVRDhKM0ZlcjZHQTZJaldnT1plTDNKYVQ2Q1JRVWczdzM1dF84SzV1ci00NkVWVnFZMi1JN0pDdWhDU0plNW10enkwaXc5VEl5Ymc?oc=5",
+          "source": "Mexico Business News"
+        },
+        {
+          "title": "Ingram Micro India expands Bengaluru facility to tap AI, cloud, cyber opportunities - electronics.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObldFc25lTU1hTXBVNkJUT29BRnFoLW01elIyWVZrdHM4U2w3N1c4c3BxRG9IcnN0VFRQY3JGaVBHcVJHUHlaYkpBU3BWQi1xNWNYZTc5NHRDcFdIdmFfWHpxRGxvdnlKcnUxcWktbWpHczQ4X19qZUNtak9aV0JaMjdGSFdyMWQtNTMxdGtBS3lhLV90cHBZVW9CZlF2NWRzb3UyZFRmUUtVTFZkOUJuRkt4SEU5ZDZjdmd0aGo2enNiN1JKRE1VblN2YlNGSXF6ZGROS3o4V3Q1WWtVVmJzNXVJMWRUZ1NhU3lOSVpyeEVxQXI0ZUdV0gH8AUFVX3lxTFAzRFBLVjlHMnJ1ZHJ6d2JkTGt5enVickFPYWZNdmlfRl9OUVlPcURfTkF4bklMclpNc1ZqMFJjN1RZbFBfQURUNkNjYUZoV1ZqMkJadUtIVnJYQUc5MElFNmt4Z0l6MVRfMUVQbkduRTU4VWRWVFNQTWM5Z1NWNHVPQlktLVNheHR1Ty1peWRzUmxrdXlkOUJmeHUtanVjTEVZdHRwYnByanFObkJpQ1ZBSjZjYUlmRzQwNU1LRTgtY3NsS0VzM2FUdXoyUkIzdFNXU2NURXhqWUdVRkFCZENvR2FRQ0o3R0wwZFlBVWtuWi1GVGRDMVA1NmprQg?oc=5",
+          "source": "electronics.economictimes.indiatimes.com"
+        },
+        {
+          "title": "CMC breaks ground on $131M Hanoi R&D complex - TNGlobal",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVpRbGlPSW5iT1h2bUs5VEJOeXVRTENaeUJMbHJkd1hKYTF2anBHUElGZ08xblJxS2I3NFg0OEM0dTlDb2tRZkNNVlJza1BPUmk1a19tYUZsMV8yb2V5X2dJdzczVlNCQmFBNWF2RVgtWkU5Ni1vMGNWVko1NUtYLQ?oc=5",
+          "source": "TNGlobal"
+        },
+        {
+          "title": "Thematic momentum broadens beyond AI - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzE2YWVOVzFVa3VDbk9qaGpPQW9EZUphMlpxRzR3RDhlZlBFQVlUTUxUWXhZeHY5Zkw1MS1aNVpqU3ZWLU9fYjl1SkF0eWMwejR3SFd3dUNURzdCNzdnbWQyQmFMV29sVmE1dGQzSE5tT0kzOHBrUGlvaWNtWFhxMzR4dXhJbTBlZnFheWs5UmdydFpNTmJ1dVFB?oc=5",
+          "source": "Bloomberg.com"
+        }
+      ]
+    },
+    "art_gaming_design": {
+      "mr": [],
+      "hi": [
+        {
+          "title": "Arena Animation ने रचनात्मक शिक्षा व कौशल विकास के 30 वर्ष पूरे किए - Entrepreneur India",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNzU0U3puNC1PNk5sVGEyYkVZRjFFcl9hMGZJVjdwa0F1TzJyaUlmbXdYY2dlb1JfRWtnZWxFcHJXNlNFWS1WZXotcUp3LXc3ZGpjSG9IUTVBNnFyV1Y4SHlHaHRyVFhMdmFRVDZWaC1tX1ZmN0RCbWVpRWViU2xHb3ZFZTBTcHYzSTcza3VxOHkwRDNWLUc3WGl0ZTl6dGhtUUk5cEc4b3N0RXdhdzVCa0tmYVpIUWFyYU9oaGYxN1RNUE9BY3FNWXpB?oc=5",
+          "source": "Entrepreneur India"
+        },
+        {
+          "title": "ऑरेंज इकोनॉमी के नए रास्ते: बजट 2026-27 - orfonline.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGxRbEg1dTgxQWRvSVNmdm15dE9qVS1xSzVfNzUzcmF0TmxYWDY5Ml9iLXN6NEVMQm1mOE5RejdrUlZkaEYySkVzcG9iSUl4SDRCVFNHWXpMVGZGVkV6aElMUEV6cVNsTjBHQThEUkZLS05GbGhBWlQ2cUU0VkhkTUVydU5RSzVIVDRkM3ZHeUZyeEozZDVQZUkzN2prdmh5aHVIRmZWM3lUM28?oc=5",
+          "source": "orfonline.org"
+        },
+        {
+          "title": "युवाओं के लिए बड़ा मौका: एनीमेशन-VFX-गेमिंग में राज्य स्तर पर ट्रेनिंग, चार जिलों में खुलेंगे स्टूडियो - ETV Bharat",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVGUwQ2RUejlZVTVCTjFPTHJZMHJlUFlmcVVhZVBHWU9ZLW1jWHBMVWRKTklOa3lFSWFLYkhONFNCX0swbFF1a1c2Zy1qZW5jZDMzUXlFbWVkWHV2MjV3Ukp1RDJ2MnlfcFk5YUxBWFRYdHVsNWQ2b21QVUFXZklWRGhGZlYtdkJCd215LVFweXlKbHotMUhVeWlWMUZqRml1akZqT1JPZm1Sc19IdUFORno1QkROLTIxek9kcDJKWnFmMjNzOFQ3MGE4dWhRZDRGdUVzY0lZYjAwdWdqdUFnVWt2TlhFQ2JsRDNBS2ZDd0haSmdrNTNKcVZYQXV5bS02Si1RS3liNmFDSHNXY1ZRR1JTUFZjU0FRUmFENFB2RnnSAaYCQVVfeXFMT0Z1VGxaOVMtZjgzYVcxTk5uTHhmTGVZM3ljalBNMlc3UkZLdEdNczlNQ3d3S0wtMllhMXU5MlpMaTJNdWJTLVB6TW1SNjI3bEIweng2QlBTdU1Oa2I3RWFVVVVWZmFBRzdValJRUVMxR3ZfSGwwY05ibTU2RVpxSmhjZl9OUWNLdzlsVW1KbkEyWmpvWUtxY3NCVWVFY3B0UF9CazJmTFpQUHd5aVAxWWRpVHVxbXhUeTFHYmxqZk9lb1ZYbXFlV3J4dFhpVFFhVndMUnMtY01tc1hLekxCcmhpMk03d0hVUmJCVVg0S1ZWZ3JCN0tKU0tyOU11eU5xMzNqc2dHeXc1dnh3azhnV25JTURIZnhCNWc2NnlSbUl2T1VvNmJn?oc=5",
+          "source": "ETV Bharat"
+        }
+      ],
+      "en": [
+        {
+          "title": "AWN Jobs Roundup, December 23: 65 Animation and VFX Openings Worldwide - Animation World Network",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSEJWWnFKcndrcWRnVE5EX0ZCNGZuZ1pfM0ljMUFRQlREZWdZZTE2QlB0eXA0T2w4ajllcHhHS1M2NEJqS041NXhKeFZaTGwzUGpMeExPN3d2SXpnRkQxcFpOa0k0UjNEZE1JeHFDZWlqSnR6bWlFLWVGQWQwMVRtc3dnZEZxT1ZFWTJkQXd0cjdtTE0yQzQzZQ?oc=5",
+          "source": "Animation World Network"
+        },
+        {
+          "title": "Year-ender: AVGC-XR education in 2026: From classrooms to studios, building India’s creative talent pipeline - Animation Xpress",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQzFndHI3d0NtLUdseXp2U192UGQ0bGJ2emxZRzg5aWhGaVlmMTZmMG9YT0xLMk1Rb2tzSTRzbW1mNGx3Z09LS2QydXFCYlBZRG04bFdxcGF6RS1DbGZ3UXFlNWRib1NONlF3YWtZZWwzQVhCeTRzOGc4YnVCSERHV2xUbmNpb3E4enhrMU5WM2pscFlrUThDZTFQcHMzQ0pHTGJrREcwWmU1NzdZLU9GRVgyY1FuZXhuNzY5VmV2NDBLN3AtdXhLZGJyaV9RVU1lZmR3d21KcVFQWjF1RmJVUEFEbw?oc=5",
+          "source": "Animation Xpress"
+        },
+        {
+          "title": "5 Reasons Why B Tech CSE Graphics & Animation Is a Smart Choice After 12th - Shoolini University",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXN0ejZfcjFLMFYwMkJ6UG1qMS12elhGRFlWYTFlTUNrR0phN2ZkdlBlcFpjTzVSc1Q4TEZqTEZwcEkxWDdxWTBwNWM2VUFhdXMwck9FR09tbjZwdkNEeXpGbHoyMkRidy0yUGtLTFFQNk1rZVJqS1A4c1ZsZzFSVldlblV2TnpKbEFIdHpJMVY2TDk2RDhXU0EtSDhmM0NpdHluSVR3LTI2d1FmOFHSAbYBQVVfeXFMTWRRa3NydXR3bk1ZUS1OWjVxNlFaaG9uWjhuaEMyVlprSXVnQTgwTkVOWWZkZFFubnRMMk80Yl9GQ29SVDBOcHY0RnhnLWF6QlBhenFiUk9IaDBLbTJ3amJEQm4wazZSUGJYVUdGVjVlM1ZxaElhVmFIbWtycmhqQXNteVZaaFRyX2xtN2UzSl8xNlA5bGZfTXhVeHlvNXpSOGJtOGRlN3FkaFhNMHRFaV9NX0J1S2c?oc=5",
+          "source": "Shoolini University"
+        },
+        {
+          "title": "Best Colleges for B.Des in Animation: College List, Fees and Career Scope - Shiksha.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdC1QS3VYMnpJSFBwQ2pfVGpyaUc2RE83Q1FrNmo5cHFtQnlFUzJoZXlVVFFxTEhuZkNBQWNSdy1JT3RWTnVSWnN4TS1lNTJaWENFV0JkQlJSdDhzRkQ1bk1YQVZlaTVGVEdxVmVDWndQODhRdnNPMVVLSnhfNUYyUUNQcVVoal9obVdnallreHJKWDZL?oc=5",
+          "source": "Shiksha.com"
+        },
+        {
+          "title": "Top 10 Creative Career Options for Students: Courses, Skills and Salary - College Mentor",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOREM3S2tNVEUtUERXYnpwTlRhNWFnUUtuZnRmVDc4WE5sWWdpd3RFLXNJYVd4dHBXUEhfcm1JLWJOb0ZuYlExQ1U5WDU3RThNYjYtdnZ6NVhGNHhyQzJxLWNTSWI1U1E5LVpQS1ZsMEJlUUFCQnJYdFJoTENTVlJxdA?oc=5",
+          "source": "College Mentor"
+        }
+      ]
+    },
+    "business_fintech": {
+      "mr": [],
+      "hi": [
+        {
+          "title": "Building a Business-Ready India - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT25DaXdRVUdLd0NUanlUazQ5aWdvWml3ZjBQbFR1T0Z6OWxPaHFseWRaMWo5S085NjRmdHBNZU9USjJCdHhLejZHZ0ZNWEdGLUhsU2ZNVlZzeklBM0hfNGxVX0Ntb0VrZ0t5LWJLazN2aXU5bGludkxtVkxtTGpyeTlVMVA3eFE?oc=5",
+          "source": "Press Information Bureau"
+        },
+        {
+          "title": "Zee Business. . पहले मार्केट जाते थे, फिर Amazon और Flipkart से ऑर्डर करते थे… लेकिन अब 10 मिनट Delivery का दौर है. भारत में Quick Commerce तेजी से बढ़ रहा है और रोजमर्रा का सामान खरीदने का तरीका बदल रहा है. जानिए कैसे Blinkit, Zepto और Instamart ने Shopping को पूरी तरह बदल दिया है.\n#EcommerceIndia #QuickDelivery #Blinkit #Zepto #DigitalIndia #BusinessUpdate - Facebook",
+          "link": "https://news.google.com/rss/articles/CBMizAVBVV95cUxNaTJDUVE1WnJfVWttV1dNeG92UGdEcGRvSE4zVW9jQ0JsaktvV0hxSmVfaGMzZTZWdzdPb0tKTjlGT21faFlRR0dVZjNJWFE5NzlxVFJTN1NLaUJIWF9mdmx2UFpHQXZUcl9iOXRuYmdlQk9UbXU4Vm16R3BlTHU3TWtsQzRSMXhmNEdRSjhvREdSLXYwYTFaYlg5aS1Ubkw0RjJBSjhJUl9mUmVPMGJyUnlMZ0hsbWRlMkxBbnZXX0g2QV9LNUwtNXhrU0hsVE4zdTJtZFoyS3FTWnI3dGl6Y2NpWFNSbEhuOTg2aTE2TFlHTS0xME43YjgzZjF4Q3VWLWRKSTRXc0ZLZkNPTFNyZmNDMExlYWlKZzVFem82U0pTU2t6a1ZCSzhKOGlwWUxpNnZScUpRUHdrUWFfbjJEVEZyUDRqdENwd2d2ejZtSlp5Y0tkVzU4a2FoQ2drYlJPc3BFcXFFcVFhVFFCV3NxRmtEclhhOGR5UHl2THZqcFh5enNVOTlacS1TVVRsbnpEX1pOUUdldmprSnROU1BnQVRsQmM3dkpycHZPSnZieVhJbmZlV1hJM3Y5REduMUlPN1VrSEtlNjU5dVo2R1I2dG9EZlFVT05uRTczSm9kNTZ2QWx5QWpYNkhjX250UlJZQU1lQV9XazFPSFRRSUp5bmZqRW9EMng4dVpGZ2trcmkxUmVvWmY0T3FKLXg3OU12MzV1UVBFQ3QxZW9iU3F0ZUhXbWt3blViRXQxMHJvcG9LNGxRZHVwYVl3eDF2Z2NEVS0tLVJJRTYtbEVnbUhJUWVJU3NTWEJacTZoOWRTR3ZhTGxTS3ZUa3hSZW1NdVpXdkhUVlBKelBpU2pSTktYZnlJNjl6OW1sUXRwUEROdURCSXBJUGY0VDZTUUE3WElseHJacllnaXJ0SGVESC1ZeEpuWExmUFdkLVNSbA?oc=5",
+          "source": "Facebook"
+        },
+        {
+          "title": "Which Country is the Largest Source of FDI in India in 2026? - Jagran Josh",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZW9LcU1NVkJNV1psMjNZVktXanZGb3A3NHNONG1nRXF6ZjN1MkEtV3BZZTI1d2lXX3RuMFVjWlhCV1l3MFJ1c3pGVHFscDBhb2JBaDE3dTRSZl9iRTdqN25sbkFJemgySUpOSlFkMVRJZzhSLUVBLTBIUjU4ck9GYmhjQTdiVW9hNC1LMmpzd0NYZw?oc=5",
+          "source": "Jagran Josh"
+        },
+        {
+          "title": "Ashish Vijayvergiya, Vice President at Flipkart and chief of staff to CEO Kalyan Krishnamurthy, is reportedly preparing to launch a new venture within the e-commerce giant, according to a report by Moneycontrol. The report said Vijayvergiya is in early discussio - Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlZTlSbUVyNllwZm84STh2SGc0N29wUEUzTHd3WEgxV1ZlcDBrWjlyMnJLRWFlTmdibi01QkZ4WEY1UU1FZDZ2dUVqMjJ2R2xOZ0E?oc=5",
+          "source": "Instagram"
+        },
+        {
+          "title": "Fintech unicorn CRED CEO Kunal Shah, in a recent post on X, said that 10 million Indian customers probably contribute to nearly 75% of GMV across eCommerce, food delivery, and quick commerce. Shah's post sparked a conversation among industry leader - Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jejg4TnpDekpNNEpQdVkwdThBTW1WTTJxU3ZLbURWajd4LTE4OFY2cXUycVVnTk9mQlpwN05qdHZad0R2c1V1d0RGQ081SnlKMlE?oc=5",
+          "source": "Instagram"
+        }
+      ],
+      "en": [
+        {
+          "title": "“The Masters of Digital Monetisation Top 100 in India” - Indian Startup Times",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLVhuZ1JzSDFiLW9FbVlhdU01ckwyVE5HaWkwQXFMSDVsNHA2eHkxZlhSZ0ZPdm5ZZTdjMDBqNEl2QkQwUDAwLVBWdVYyQk5rbi1XMzZ2ZHh5bjU3TF9ZZXhqdTBOMjJvcHBvTF8zMzE5MTFRREQtWDQ2dGdtSEFMQzZDRUdBb0hmNUVWZld1LW9XclotRkQyUA?oc=5",
+          "source": "Indian Startup Times"
+        },
+        {
+          "title": "Indian Startup IPO Tracker 2026 - Inc42",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnS183TEQzMHI1QjlKSDhLSmhWSWhMLTBYanJITEFPYU9wSEJDYTZTMXhMUDAtV1hQYnZETzBCLWJGYTV4aVhUcDUyQ2xDbU5BMnBfWVNSN0YxNVhmakQ1U0tNLXgzOUxhbkJN?oc=5",
+          "source": "Inc42"
+        },
+        {
+          "title": "India cements status as main Asian FinTech hub securing over a third of all deals in Q1 - FinTech Global",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUDF2S0sxVjNLTVFrcXVfcTlVS0Uxb2RXTnVybWJKYTFBUktmSlZnblV0VTY0bklKNjhXQ2hER096UWx6enI5d1lLSmJUQThPSUhGbWVnR1BMZDBRRHY0bWxyOWhyTTd1Y0k3MEU2ZVgwVndGSHhIRDhuMFdGc3NfYVlUb093SmFETFNzbmR5QTloNlJsaXpGSV9vWkR6Z1FkUm9ac3poVS1UbC16ckIyMTVVajdTRURvQ1B4MWJEWQ?oc=5",
+          "source": "FinTech Global"
+        },
+        {
+          "title": "Databricks names former Google Cloud executive Sandeep Cashyap to lead India digital natives business - BMI",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPblFZQkdRbnlRQVBrSmZBbXlFd2NRTVpWZ1VVcWQ2WUZ4TG1CNFRmeUVsU0pRd2NySUhKTjBDRUdMd25Nc214c0pLVTFYNVh3VzdIWVJXMHpueW93aGRnaS1TRTBmbm12WlgyYzdrdWp3T3BVakJQNzN6clBxbE03OVB6WS01WkpSWG5SRzhEYjk1aGI3V2UyY3JacndIVEhkbDNTWmg5Sll0UlFzWjBkQ05Na2lpcndma3BWUGJsWkwyalFmNmJZLUZxSFVPSUhjLTd4NUVXRlNrc2s0d0JEb3pjLVUtNnBQX3ZEM0xOZnBrSk81Y0xj0gH3AUFVX3lxTE9uUVlCR1FueVFBUGtKZkFteUV3Y1FNWlZnVVVxZDZZRnhMbUI0VGZ5RWxTSlF3Y3JJSEpOMENFR0x3bk1zbXhzSktVMVg1WHdXN0hZUlcwem55b3doZGdpLVNFMGZubXZaWDJjN2t1andPcFVqQlA3M3pyUHFsTTc5UHpZLTVaSlJYblJHOERiOTVoYjdXZTJjclpyd0hUSGRsM1NaaDlKWXRSUXNaMGRDTk1raWlyd2ZrcFZQYmxaTDJqUWY2YlktRnFIVU9JSGMtN3g1RVdGU2tzazR3QkRvemMtVS02cFBfdkQzTE5mcGtKTzVjTGM?oc=5",
+          "source": "BMI"
+        },
+        {
+          "title": "The Shift Toward Scalable Infrastructure in India’s Startup Ecosystem - Nasscom",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1BNZnVNclhMeHlDSGIxMGJpWjNDTUdfdzczb2Y4Vmpnby1PbncxWUt2QzlkeldNVVJNZjd0NzlYVUktTm9kejc2R2RMRkg4ZTdMTmVKZDAtSHFUeC1NY2d6czhVckNVZFVDeFNJNklxTUNkQTBEdTVVWVlOZUFRNGpnLXR2Uko1dVNIdExWVkFkSF9aMkliT3R3dFZYQlN4NjVuQXF4ZmY2cnkySXlWV1Y5U2w?oc=5",
+          "source": "Nasscom"
+        }
+      ]
+    },
+    "env_sustainability_law": {
+      "mr": [
+        {
+          "title": "धावत्या रेल्वेगाड्यांच्या वाऱ्यापासून आता तयार होणार वीज! भारतीय रेल्वेचा अनोखा प्रयोग; रुळांच्या मध्ये बसव... - Lokmat.com",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTlVSNzBMMUhvWEZoSk1PWlpONXJZMVNNZnhSZWZTejRtdkRoU2FaczVqS1BfeTFTWUctR2UzQjVRX2JRTHE1Ul8wMk5uWGpWOXV3c09sY1ZaQTFxLXprOGlpcElkcV80VXVDWk9uRFBwRklkNXNUUmJCTGlGeUxhbkJWQzJKUWJZeEdxeVM5d3ZxZEFUQmxQdkU2dGJDNldqdzJMVzdyRmtXV3ZySUpXVmpGRWpZTkJUMGpDQ0VyTWh6aHRCQjJHRDMtUTRmUHZUeWdoMXBlX1R2aWRsYXJma2pNOV9yQ1BUdkVndGQyTTMwYktxbVZ6ZjBCZTloemt4c0tVclZIeEszbDRTTGfSAZMCQVVfeXFMTUUtVkJ0QXNTRExiSVRwU1kxS2ZTb3FIOHBaN05xdE9Vc0NNelJ2ZlplQlJzUHU1anpEMmQzM3hZMEVHeFZhY1VKMWxEaHF4SXRBYkctcVlnYS0wVmJzWl9jMUZfR1FSY0hNOE1SRjJ0WHZ3elhQSGJzXzNoVTJpQWZrN0xjUXdjZEpkT0RZeFVXZy1fQ09lbUFjdmROSXlFaEhCQ2FHOFdRRlJHZ1hxaGpmbndMX0lpemZ2QUdMb2xyMV90eVdjM2t5N2cwbWNibERKQkxPOV8yR3hBaUliMURNQlhROEJGTnFWeG1CNTRIVFN4ZktHZ3FrWVhpTGE3dDZkek1RaEVpXzZzWk9GVG5RTUU?oc=5",
+          "source": "Lokmat.com"
+        }
+      ],
+      "hi": [
+        {
+          "title": "PIB Backgrounder - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVTFuS3lNUXFDWnU2b3pmd25iRjlYUC1BSnRzbGlLemRxdHJPLWh0cDRjR0JiZFR4VC0ySmNzVjhNdlowZzhzckdUdmJBcnRYSkstaDZha0MtSV92MzlLenNyemoxN0pnQlpGMDZyd1RoUlQ2THUwV1lodFpCdnZKVHpR?oc=5",
+          "source": "Press Information Bureau"
+        },
+        {
+          "title": "Year Ender 2026: AI से लेकर ग्रीन एनर्जी तक, इस साल इन करियर ट्रेंड्स पर रहा युवाओं का फोकस - Navbharat Live",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaml2elY3MGdzSHdrQk5ITkxHWE40bGlldTh6S0pPWlZRd2Roa0ZWWW5sbjZBMXNoV1ZpMlNGRHhocUxKNnNXbXJJcjBtb2k2YUExMENWMHBUdWs4QklvMXZlempKWW1leEhlZWRweGZoTTNyVVAyRDl2eTJwM0d1NHJ30gGPAUFVX3lxTE8wMDNWYmpKOFF6Z3ctazZZUFZJTTFyamtqcjVNTlhTS1RBS2VTNjBmM1ptT1BOdFJVOGM3cWtHR1M1Q1EtcU5rUFNNUkh6WEdpX2dscFRzNFM0RXpnSFFVeWkzR2tnd3RibV9BZ2Y4NkR4RlhvUGJWcGUxdE81S2JSWFdCNnZqb2ZzNS1MZm1v?oc=5",
+          "source": "Navbharat Live"
+        },
+        {
+          "title": "प्रधानमंत्री ने नॉर्वे के प्रधानमंत्री के साथ द्विपक्षीय वार्ता की - PM India",
+          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPeGx4UWlLdWJJdlI3cEo2WkQ4N1BHUzhnWGt3R3lDay1vMjdFRkcxa3ZndWlaWWY2VHRqc2JqU0ZvazRGSGc4QUtpaWl1RXRISEFyOFdQVTNINjdhQWh0NDBsZmxDOGVoTkVmT1lIYmRWcFFNOHpMSm15eEpKMkFPT2xPeFljb3lzcTdyNk82SGNoU1BhY3lJeTlMWkxvMjZ6ZXNnVFVmNmdLYmdZcGdQcTZ3UlZhVEJSR1FkdXE1dkVjemZaYS1rWFdmajVEZ1ZLWVFDYnEyeDVjbzRqT1hzU0lHdW5fcVNxNkVaSmtJN1llbnFSaF9GNUJianptaDVfU1o2OTJOT1pJMEVUVVB6V3kzcXhLRzJkQm9OMzRPb0dDNkItNG5jZnY4OEpVYUkxeTgzcDlQdTNXa21pZ2JlNWtweXczSTBFVi02V2ZPdWZhaVVMQm9KSGtR?oc=5",
+          "source": "PM India"
+        },
+        {
+          "title": "PIB Backgrounder - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0hEdDVXVlpDdHNVbzFfWVZ1WkFkWkRELVpSR2tCb2tSak50d3d4dnpwRXNuNEd3SUtPUHlXOS1vZjltS21oM0dtZ3ZrVmxJUk1DMjBDVFpkV05BY3g3dzdPc3U4cTFELUJhOVVmOTRUQnpKZHI0S2tFcWhwTHo2dmRHNlhWZ0NsU1lF?oc=5",
+          "source": "Press Information Bureau"
+        },
+        {
+          "title": "Zee Business. . पानी से बनेगी बिजली! दुनिया का पहला 100% Hydrogen Engine तैयार | Future Energy Revolution\n\nSpain has successfully tested the world's first large-scale 100% hydrogen engine connected to the national power grid. Could hydrogen replace coal, oil, and natural gas in the future? Discover how green hydrogen works, its benefits, and why experts call it the fuel of the future.\n#HydrogenEngine #GreenHydrogen #CleanEnergy - Facebook",
+          "link": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxOei1NUXM2OWVVY1owYjl1dmJ2TlZHMjlaLTdUcHVYeG50SmNqMEx2LXo4YnUwVUdEVVREN2dqaFJvT0ZDLWZjTnJjRkhLeElGWUhRUk9NeEQ1b24wQkpqMG5oRTdhSjFoWjM2XzQwNmlYRVN2WXFjT0lSWFNva1hubDNfUEtOYUVFVEx1RGFKWmY5Qm5aTkNhbXRGWS1ueGhHNF92bWJiVzNjQ3c0cm90LVhvcUNVNUFGckNqUGNRZzIzdV9sWHhWSjlWNlBXeVgzUVloN281ZVl5dUlsa25pdXZqMXlRZFpoUkhGdVVoMXRfWmI3STk2THpWWUdFc0VROHNXd2xaSGItM1FGZlcxUkszY2Y2U2J1VFNjYVdNblNINzloUUJUaWdoc0R2WV9lRnZUdWJOUElWbXdxdHhhaVM0TnlwekxUYUJoNVk1dlg3LUFBc0V4M2JZTDRJVEVBZmN5bVFxdFlZV2p1c2I3bG9yM2gtOHZTV3RVYlVNa1VhWXhaZ0pXWFFLUWxLbkNGblBOekhpWHhCNXQzVnhxZVJyOUVFRlV1LVc0bmRfQ2lmSDNka1RQMS1zdVU3b09tMGdpLUpFeHkxc0VmM2ZiOGhydjFrd01Jb25fMGQ2aUJ6ZU9Hc1FvYXVObk1pbGF2UnV5UENfU09RUFBQRW53WW1nTm5VT1lFem5URkMxTjNha2tqdkJQbmhNWjNZNlBZRkxVZExIQ0ZPYzd5MGRLd2dRNm00SkdvM1VoSkhHd0plUQ?oc=5",
+          "source": "Facebook"
+        }
+      ],
+      "en": [
+        {
+          "title": "YEAR END REVIEW, 2026- Ministry of Power - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RdVQzdzlpT3c5elFSVmFqLUlFTVh5UFREUUZxTjhqbXU4WjhISHF6di1QWUFoVGxyd1lnMHdKNWtFbGtSdVZ4dnFoUGVoSDlZa1dmQ24tU1NjR0liQkxfaEZCaE1uT2xYTy10SHU2Uk1NTEVvYkpUSmZn?oc=5",
+          "source": "Press Information Bureau"
+        },
+        {
+          "title": "Roadmap of India-Netherlands Strategic Partnership [2026-2030] - Ministry of External Affairs",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EZnZmU0p3d0tfeURaNkJoanc3OHBVeWtCc1lCMHMtX1Z1YVpXcnlqOWJrQ3ZPUWZHUzVtNGhRTlJ2cTYxclJteFpBN19MYWczQnRHQzhZSmRtYmRJaGtuUWdn?oc=5",
+          "source": "Ministry of External Affairs"
+        },
+        {
+          "title": "India's AI Data Centre Expansion: Balancing Growth with Sustainability - orfonline.org",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWRibzVEaWZOYWl6ekNiWjJIZ085TDhHS0VJa0JTREVLZl9KSHJYajV0dTBPdEY0SE42ZnAwYXRaMF9VVUI4M25vZGpWS2pmb3k3SkVZc0FsX0FtVnVCYnVSbTNlSXk0aU9kVUFYUHlSRVdCcjlKWjJlWThVSldqY2V1QlcyOU5aS3hfWHMzb2tKbldIZTl6c2ppbHdnVExBZkk0YUJDTW8xVXhH?oc=5",
+          "source": "orfonline.org"
+        },
+        {
+          "title": "BRICS New Delhi Declaration: Building for Resilience, Innovation, Cooperation and Sustainability (September 12, 2026) - PM India",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSDMwN0h2N2c0R091NjlnMmVOWG1ZbmpDYkFpTm0wRlUxSXh5QVlQUDJIYkR3NVdKaXB5aWxvM3N2ZE5qQ1RIQlBkQi0zWU1mQzNlMG15aEd1ZEdjUEhWbHZXTk9CUXRzVE5vYVdLcFZsRHo0NzRFeFhIQTA2azJ2TXRYN0FKNUJDMmZzeTRDQ3JMUkpOeXp2TUJZSlZGU0Y5cnUyUDZNSXliR1FtalhORUY4cV9Wd3hqNnJSYjFqcWZ2X0lpN0U1YlB0WjZ6T2p1Rnp4bXRSbkdBMHhuTU5mcEJESUR0WWZzTy1J?oc=5",
+          "source": "PM India"
+        },
+        {
+          "title": "GTR Best Deals 2026: The winners - Global Trade Review (GTR)",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSElxeHRMV0kxamxrRXlsU09QUzVsN2pOYkhqSUx5RVlwMENEa09ZUWN0dGpYM1pWN083OFZadWtSb01UQV9lcDF1OWNTWHpwYUpNZDlmd3Z0eFduclJCLU5GMXhuVGlOR1FaN3U2MlhvNjI5d0pSZHVSM1pkODFWQ0dTY1ZWV19QYWo0?oc=5",
+          "source": "Global Trade Review (GTR)"
+        }
+      ]
+    },
+    "aviation_marine": {
+      "mr": [],
+      "hi": [
+        {
+          "title": "Japan Navy Chief Admiral Saito Akira Visits India to Boost Ties - Utkarsh Classes",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMjBkV1djREgtOUxwTGVneWkxQmgwaFNOYnRxOXFKWVA2RUlobjc4SWlFTXhrS3RiTmMwWV9xUVJfckJURGJHcUNrek8zbmZxRnJrc2FqOGQtTHVaRDB6aVBUZG1yT0dCSWNsQy1KTUdmbkRKaGtmU2RhOEFucmNIY0xtd0pwRzhmM01JSzR4MjlmTUM4ZFlQbVZaVEZZakc0YzFQbkx2ck5RazRmR3poV0ZSZ21JRWFab2tEUGEzYWVGYWVxUWFvN2V4NA?oc=5",
+          "source": "Utkarsh Classes"
+        },
+        {
+          "title": "भारत में हाई सैलरी वाली नौकरियां 2027 (Highest Salary Jobs In India 2027)- योग्यता, क्षेत्र, प्रतिमाह वेतन - Careers360",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdG9GYXpYUVNVUGVzN3VDb25Od1JPUVJlQWZxWVYzbFNjbXB3VExLbk5waFJ4ZFhDOGlpcllES1gySS1iYXZvYjRKZWd4SmFuLWo0Y0k1LUtVanpfd0pIbEFWVlY5WFZ4ZFpaekJCLVNZQVZmZkNOUkdEOU4tOVZtbmRpUWJrN2RRX0RKbjR3?oc=5",
+          "source": "Careers360"
+        }
+      ],
+      "en": [
+        {
+          "title": "Close call: FAA probes Trump's Marine One helicopter operational lapse: WSJ report - ANI News",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa1FsSEVJR3ViNUpCV05TaWZESUhuVDl4bHZ6Wk04X21md3NrVmlUNjVGeHprNTJOU2wzcXNva0xxSVdzNFVOczAyMzFTZHN5REtGaGVQVGNSUW1lV2ZjWTVrYXNhUF9kM3BkR2NmRXRvUGRnclBTeGxuSE8xenZVMHJwNkZiWE9lVmsxbHdrUnRWUzZLRmR1Ylp1ZUZmR285QW5pLTBHckNrS1BOS2kyMzYxNXprd0dSaDVPWm9PQ0FOTElOVXRJVEtUTQ?oc=5",
+          "source": "ANI News"
+        },
+        {
+          "title": "Commercial plane takes off as Trump’s helicopter nears airport; FAA investigates - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOREl2QzhZOTJMWjU3NHBDay01UjVmT3RJcTZxdVhSTzZYZ3NQOFRGT045YlVFVVFUeVBnRjRJbWlmbWUzMkhqU19uVWo2c3FXNURjaGduZ3d5THdKOXR1MTFteklDR0IwM1VheFBza1dCUWg3cG1WZXlwb2puQmtuV3BVZlFLTzFReW9Qa3ZrNHFuOXVnQzAtZXM1QWUxOWdrc0hYbU5GZTRMSFpUSlozdmpodzJBMVVaVXpZeFJuMWZoR1JOQUJEWGVxVmlERzlpNXk3VDdkZkdTRGg2X3pwNE13Z9IB6AFBVV95cUxNaEMwWFlYWUFxVy1KQmZ0VEdUbGYwdUxoc20yVlcyY3lJbHduRDlPY0Z5R1FVZkVRenRiUmFjVHpKM3V4LUI4VVl4RnBzckpDZjVVdkpwWWZCdDZqbk0zRHVWVVFRaXFhTlRxcUxncko5QU00QVNQdWxaUE80R0ZfMnBoRWQ5WS1abEhEdHBKMjBRMEJfd2Y0TjFCM1YyTkZ5OHpFNkNNeVJZWk50bEtnQWVJZmdtLUZkY1F1Mkc4dU5GMUFLci1uODVoeDZzMVpNSlRqdC1HM1RvTFFXWExoSWFFM3BEVEha?oc=5",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Why were commercial planes not halted as Trump's Marine One flew by? Big ‘safety’ question after mid-air scare | World News - Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRkpQVGRVdVlKV0FzRTI5YWd4QmZNZ3IweDZucGRYSUE3ZVR4T2pHbEExWDN3bjV4dmtrbEl5ZDZndy1FVmZaei0wVmlGX29Zcjc0MXJGWk9Mc1ZfVjFvdU1pTlVGN3NOeW02aVRYZlVBcTFKX1JOanFvMURrVDVIZ21pbjBsRW1xM2l4a0RsRGRWbFVNOUJ2RUQ2LTRvRjlsdjJuSUZGXzJOblZrSkxGWlEwWDdjVGRlRjlZYlZFaFJDU1BqN2ZKY0dQaW83cW9oc1hnWVRSS3FUaDRfYS1pbnI1bVpHUERnREpZblBzR29ZMFpWazM3UUN5WG13QVhyRjktRzFULUJEUdIBjwJBVV95cUxNZTRKcC1yUXc1UmxiLXdIakpHT2U4TnpyTExiTGV6MUl6cTRSU0hlemgyOGdlWE5BU01ra2Ffc2hRNVotSUdpXy1zck1WQ205MjRudFFQaW1yal9xSnJLajN0dmpfYmItOVdKRDRCR2gyUG9vNTlFVkNET0VWR2dpVVJWZlA1TEdOM2oyRGxEekNoLVVtcmlaVUFMaGVkYnNaMWYtbEZpc1JDeU5hWG9nQXowUFpDUDlsQVN4ZEwzM1pBSTJobkgwZng4YTNOb19wTk1zbU5KTzVINmU4TGVpRVE3LUNWUXYtUEVCX2NpeFpBREM5YWRPS3ozeFl5SnZTSVBvbXZBWndiRFRnM1Rn?oc=5",
+          "source": "Hindustan Times"
+        },
+        {
+          "title": "Best Courses After 12th Computer Science for High-Paying Careers - Shiksha.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUEJOdGk4YVV3blhObnZpVFNaN1RMTlZsb2ZGYkJmbkZIZndMdkpSX1ZmaTBueDdMWUpRNEV4RG1mVnVPSDU0N3NHcDMtUElKZGxtOVVvdkY1bEE1R01PMkladXg2ZWZSb0trOTBBdmh1bDNLT3ZQSzRSMWZnekRHSmxsTk9PVFhGbEtjRmZCdnFfa1IxN3RtRXFlNnJSN2h3ZXpDNlU1VFoydkdjemUwUWdaamFkZGNxa19SOU5hdS0?oc=5",
+          "source": "Shiksha.com"
+        },
+        {
+          "title": "Meteor, Astra, R-37M: How Indian Air Force Plans To Edge Out China & Pakistan In Air-To-Air Missile Tech - EurAsian Times",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRRFViVkhaOW1PNEZTLTUxVXgtUDV1NGYxa0lvQ29yOHVsVTVhZ1ZLdlJSa3Bzem9jOXpxeFJKc0lfX3VsbWZjSHZUOE5NeGN2QmtUVHpsbDh4MGpJTEtWYzBiT09INWhGLXBBOG1XWW1STUVkOUFhQnF30gF6QVVfeXFMUFFEVWJWSFo5bU80RlMtNTFVeC1QNXU0ZjFrSW9Db3I4dWxVNWFnVkt2UlJrcHN6b2M5enF4UkpzSV9fdWxtZmNIdlQ4Tk14Y3ZCa1RUemxsOHgwaklMS1ZjMGJPT0g1aEYtcEE4bVdZbVJNRWQ5QWFCcXc?oc=5",
+          "source": "EurAsian Times"
+        }
+      ]
+    },
+    "transport_metro": {
+      "mr": [],
+      "hi": [
+        {
+          "title": "India’s Infrastructure Transformation: From Connectivity to Capacity - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0xGcGxxMFYzWU5qVDluREdGYVVVV1Q2dk84cnpEMWQ1RExaUDR3bWtWbnpBd29WanNHQW04aFA4ZGhLTFVaWG96bndNTmRuVHhmV2MtWUt3S2d6U2xZcjVaQmowRW85a2ZDcFlPRXRBTlNjZGdQS0tJTEdoSFVET1dIM1RTRThOaDdLRVcwdnc0aDVXTHZIODVR?oc=5",
+          "source": "Press Information Bureau"
+        },
+        {
+          "title": "What is Open and Closed in Delhi Today, October 11? Check Metro, Traffic and Train Updates - Jagran Josh",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUEszOXZsU3ZFT2FUbnVWOUJTZnRucXNIR21KWTU3YzRUbDBDOTJFaUkyUGJ3UHllejlHeUpQY2pSeUw0aGlDaTN3RngtQmdOQURGcFQyNE9hYmhPbDlEWWJNSGU3b25OemVkNS1wQXJaSHJzaXBMc3NvQmE0MjNFWERzb1dTcnpkQnJQN3NYX2E1NkVLQ2dnS0I3a3dSdFRrUmY4eUVmcHJNYjdISlY5UHl30gG4AUFVX3lxTE5USmIycktvaHBWWVBlZU14NXpBNGQ0M2p4MWgzVEhBODBwZlNkbklzbnpCN3pDV3ZKbS12Tko0OHNWYm1aZUZoZFo2NWtXUDlYRHM5Tmo3eUNsdUVEcG5zRW03dGMyenUwXzRNVFpNZi1iTk1Sc3lhdUt6bUliMFpqdHpNaTY0MmR2N1J5dkhHejFjOUJSVWlIX1BmWHFrbG9UaHg0bHpmc0tleHNoM1pGaEhheExjUVY?oc=5",
+          "source": "Jagran Josh"
+        },
+        {
+          "title": "When Was the First Metro Train Launched in India? - Jagran Josh",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM1RiT09acnJPcmtwUjdrZ1J0LURDY1M5cWtBN3FXbXVjdG4wcWY5UWFkTE1oU1RFbFlBbWstdXpBa2VSdFgxalF1dkFXakVvTmVvenMtU3BDT2JJdGxWWng3T3RmMjlKeUxnajhKYXRfSTduOEViRW9qdWRWb0tUVHUwY1Y4UHRXVExKejZtMWdUT2VrM0Z1N21IQ3puZmEyd3U4dGFEbVdqUQ?oc=5",
+          "source": "Jagran Josh"
+        }
+      ],
+      "en": [
+        {
+          "title": "Kolkata Metro: From India’s First Metro to a Multi-Corridor Urban Transport Network - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02NXNoSnV5ZzgyR0N6ODE1aXk2SHpfTmdBaDI3dC1yUkxncnZvWDFZVzBxQ25FU2lnQm05YTN6ek1XUXhyaXQ5bzNRdmRDU3ZLZGt2cU9xWlVid2M5TEY5Ny01WURxSXE0bHJPNXNFTWpJNWVzcHIxMnRkVQ?oc=5",
+          "source": "Press Information Bureau"
+        },
+        {
+          "title": "Railways Passenger Numbers to Reach 8 bn This Fiscal - Construction World",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONllDUkRDa2puMjRRUXNMQW1yMWR3a0tDUTh5SUZ1VWZKQVBNRk9kZGJJMVVObVNDQWpDQ3g1NXNENmt3a2VpRE1iYWNwSWhHdVRibVdBT2lHSVFGcnNIQ0ZlVzJpblVuU2xWaG1MTFBSbENBTmlYbmhPMU9yYnRtLUxsbGNFODE5RUV6U2pIY29OOURVV2RVZlREYUtUOFVReGoyWV9lYy16VmRMT1pNYkg1Mk9HZ1hlRzRLUC1aTGdRU1R5T3hDTkt3WUJScDI3QTJPQkhmZnBFVFh3dWtOVEppU0Y3cm1jOTI2NQ?oc=5",
+          "source": "Construction World"
+        },
+        {
+          "title": "New Mobility Model: Namo Bharat RRTS enhances connectivity in the NCR - Indian Infrastructure Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPajVTbmRtaEcyWFNrdFUxSnFreFpCNzgzNzhxbW1jZ2JjaUdCYWFEbENpNzRRVGhDVmdnbTN5RHBRNDRfV2JWTWNVUVJpNUdtaHMtSFhqUHVPTkp0X0t4QXgweFpRQXVrd0hBQVNBelR2LXB0aG1TU0tUOXk1MjRVYnI1Z0RWem9ZV191MnFwZk1sb1pzTklOR09jTFdVYzZEUXFkMXhKUEFHOGV6bVhpZTJzYw?oc=5",
+          "source": "Indian Infrastructure Magazine"
+        },
+        {
+          "title": "19th Urban Mobility India Conference and Exhibition concludes in Bhubaneswar with participation of around 1,500 delegates and experts - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ydGMtd1p5VFRZSGhKS3k1QkgxZW9sREpKWW5keW5YWTRmRzV5SjFrdk91ZURrck53Zk5RNTFwOUV3NWpQWFF0SHpYUjFXNjhiRnREUGFCc0R1dWxia2VZVDdFQlJlZ3pQ?oc=5",
+          "source": "Press Information Bureau"
+        },
+        {
+          "title": "Can’t stop metro & trains, act as situation unfolds: Supreme Court to govt - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT29mYmZhcS1qR041Y2xsbERYUFdEdERRSXU5LVQ2Q2ZJT0FqUEY2Z1pYOFNuSGJRTE56RU1ORUwwWVExLUdBVjNabGtydzdlVlZ1Z182b2QzbHVfbVFVbWxQQU1yVWEyWXFySzlHQS1WWkNYUlBHS3V2dU95V0xRUEFuNkNJLTJqWW1UdjVzUEJORG90ZzVnNkpITTlNakV5ajJNc0Rnal9Pam1hc2ZUYlVWbGJ4Q216MHBsVUNPVUszOW9MeWYtMGlCQ2lKbnAxWjRV0gHYAUFVX3lxTFBIcDZzSFhHQ0xMVXZCeHVxZDBnWEFOeTJqaE1XOE5SN3RoUUItQk85bXE0cGJ4T2QwRHdjZFVVWlloVzNmcDZVWk43anRTc1h1aDhYUmJ3WUVxRXM5Y0ZMTThZandPQmJKTWtNUF81dHZkejE4N09HTEJidDcwM3BoRWR6MkR3MmJfS1Z5ODBqMkc1Vm1KQzFyQkd0ZEJPSmZ5NnpjQUs4ZzlGUGtDQmhyUVhpdlJlTnI0UnI1dG9Hc3VpaFBTdVkxc3FrOXNNeUxLZUxRR0x3MQ?oc=5",
+          "source": "The Times of India"
+        }
+      ]
+    },
+    "construction_smartcity": {
+      "mr": [],
+      "hi": [],
+      "en": [
+        {
+          "title": "Artificial intelligence driven transformation of 3D concrete printing in architecture: a systematic review - Frontiers",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHlwWFBJS1JzcXJ1Sy1HSGppMDZlUVNFUGNQaGZzNU1JczJFa1g2VDZ4cW5DcTNVZmRCQkUyeGc2UlNmSmhJb1k1TkZIWFFYTXlDeWFrcmFDck5pamxRTVV0TWI3Si1rN1VfeFdGV3F3R3ZDa3lCT2xwaFNlV3F1TWR4SEJUN0FfU2lDUDRlNURkYXU0R1hGZEdkdw?oc=5",
+          "source": "Frontiers"
+        },
+        {
+          "title": "CEPT Students Examine Namchi Smart City Projects - Construction World",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDVXWEh2RnExOXF2SWlaQ2xTcUZKaHQ1azVDQ21mY3lydlJnbmRRc255Qm9VWmoxZTBBY1lHV29GZzVxQzh4dVMtV2hhaXp2MjNBX09DeV9NRUFNbTYySFRCTGtuU2N5RC02a0Y3TjV6ano3UkNiRnhkZXEtYXR1M3Rtc0wxbHltblRaMG1UUjlyRm92RHBZMDVQVTJFcVNseVFvX0RsNktwOTduVktieUtFTmt3UWZRSEVfMTFUZno3amJHZ1NVSDZwWQ?oc=5",
+          "source": "Construction World"
+        },
+        {
+          "title": "Nestoria Group launches Dholera's first 3D construction - ANI News",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOW1FcHBxck5KMExJbzFIVnFpN2FWeDVVNTFldEdUNHpJRVROaTZrWWEyTEU0Y1FGWGhsazdobVYxNjVfVXNHNGN4RXdIaXNaLXhQX3ZVejFSQnJ5VDFqVEVlMEc2d01Gc0J6ZmktODFsNi1vZk5mbzZFdERRTUZuWUxmTi1iWHR6LXNBbFlnUjY5b3pCR29CYmNLam1CenJMN3FtTGhYY2l6Zw?oc=5",
+          "source": "ANI News"
+        },
+        {
+          "title": "Varanasi Smart City 3D digital twin project wins Indian urban development award - GIM International",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOHBibEg0eVR0QzhGTWNqWkxad24wblAweEpJaTNZYVFpM0Vvc09Wd0otLWxxc2lJZzU2TFVWd0ZTdGg4VW1hRW1md3pERWdROXB2c3RoWkRUVUJYY2dLLXVLMmgxSEtVRFdUdHZzU0JqeHcxck9ycE5HWHB2X0RTVHpYcF9GQmNQRzVpazNGMzdZbS1nOXdMcm5hY0V6MmxjYW5Iam1PcGwweUdwa1JnLWV0WGU5eVR3aXc?oc=5",
+          "source": "GIM International"
+        },
+        {
+          "title": "India needs to accelerate construction pace to meet urbanisation demand: Housing minister - ET Realty",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSFZ4R1hrOTliVEc3WnVlbW9scjBWVHFISHVHVTBIRkp6bnV5dDBVdkNuNTJFY2F4ZjBWR1M0QmF4anAzTGEzR1hleWJfSVRqQXJ3UVE4QlBPM0YtckZkSjc4WThDWnYyb0J0dmx2WFZVNW1CWFl0RDR5MlUtUUxVOFNLN2RGZi1MMURrQlZHUHFuVlJ3QjhZcjc5NmVYajBCYjZheGhVaC1HVUFZSkpOR05ISWhZUV9RVXhhZGJYOENudGt3N2Q1dXd1UGExazdJRDl4dzFKbWx3cjFhTWpZNUtlNA?oc=5",
+          "source": "ET Realty"
+        }
+      ]
+    },
+    "edtech_psychology_media": {
+      "mr": [],
+      "hi": [],
+      "en": []
+    },
+    "sports_esports": {
+      "mr": [
+        {
+          "title": "India Sports Infrastructure : हे ऐकलंत का? क्रीडा क्षेत्रावरील केंद्र सरकारचा खर्च दशकात 2.8 पट वाढला; तरी भारतीय खेळाडूंच्या पदकांची टंचाई! - Navarashtra",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXQtdFpJZVpmUE9ZUXdjMDVOc3ZLRmdtLWJneGQ0NDU1Y0dKYTVHcFdfLWpZd2gwVEpBVkFxa3dQUVlpaXVDU0JubnlSdFA4X2duYXRGa18wS2haMThseExtNXFuZWNWaWs4WlZFX1RQeWU1bXRrMU1MLUk2QnJfdVZVYW0ycnR4N1ZsNzVlaFVlLWlVNjM3cDVR0gGnAUFVX3lxTE1sR2FQbkkxeW03ZWtCYUJCdnNwZi1tY0RvYTlQeDh3MFhBMklZcnZuSTI5N3ZjcUpZZkpMdjFfa1lSTzd1QndkTXpFdkhyTzlrVms4T3VuSXF3enJLQ2w2RE40c3ZSTHdyR194RTh1MGZlRFdLdnVZU2l2Y0ttVVhFM3Vkd0ljTmFDSXVfaUFheExaNS1CMUpvd01WdVdNbUN4SDFDWnJv?oc=5",
+          "source": "Navarashtra"
+        },
+        {
+          "title": "Honda 2 New Premium Cars Launch: नवीन वर्षात लाँच होणार Honda च्या दोन नव्या प्रीमियम कार! जाणून घ्या ही खास माहिती! - Navarashtra",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDE5ZDJ4ZkQ2QXRHTHpoS0NzWTFZV2h0YjBkVlZqZHRRMmphWkRJa2JNd0tYSEtfeHB0Wi1YRnY2c3c0YVRRbFlVbGhUblU3NzNGcE9iRGxpS25pMEJJbWhlZ3ZFdUhnZVZnSm5ReDFUSVdIOGNMOTBRdU1KbEZhZ0xva3FlNUF4NEFUVER1dmVJOUYxb0dWNnExVnNfWFNRNG5wQjhoVndoalk2T3prOHJZNNIBwAFBVV95cUxOT2FjdmtfSENZdEtkSlVJYXJWSDhTYVdJbXo2Q2I0dktIb05SejJGZGdoaW41R0h3emZqVGVBMlRNMExoZVJRXzZZcVhhcXN2NmJoVWFzTlA0STBicVpFRHo1R1FMNGlsSnNJdXAzY01BVmpaaWVZQnN2dEw2M3ViX2dKbFRVNHF6WHNUbmM5cm5MWWEtZG83VkxxUHVDWnIyWFZseFRDOG9ac1l3V0g1c2s1ZWdJbDAtbE4tbmNjZ1A?oc=5",
+          "source": "Navarashtra"
+        },
+        {
+          "title": "बेळगावात क्रिकेटला झळाळी! ५ ते ६ कोटींचे फ्लडलाइट्स; स्पोर्ट्स सेंटरही! - BelgaumLive",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUklMT29QdmVYcDlEZ2NhOXlBMmZBbDRRN1RsWnpTZTFBWkpvcGxqUHAxaUJmM2ZYSkZYNzFRTEVxa0dhWnFiSzFfcG5yblJpbEpOUXg4amxPcmFYM3R1M2pQVGJXeTRQUTZxcEk5RU0xOUw3RURGSGNGREpPaVh4cXprYmgzSktEMjNZNUdmQ3Q0VC03TFpncEp3OU8?oc=5",
+          "source": "BelgaumLive"
+        },
+        {
+          "title": "क्रिकेटप्रेमींसाठी सर्वात मोठी आनंदाची बातमी… या ठिकाणी फुकटात पाहा भारत विरुद्ध न्यूझीलंड... - TV9 Marathi",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWHlMNS1lMm05ZkNDR3dGZHZ4b2t4ODNnTmUyMVFWZUxrampuREcxQ1BOcmtfa3U3YWtuN1ktVEF6bDJqcHV2bnp2b1FyR2hscE1CQXZsTjRCNU1FeG1saDVscXBESHdGX2dYNmRMUGRGa0IzV1B3V0JJV0pWWlpBOVc0NGFpZlJjaXQxYXQ1ZWNHX3BlY2haSUFmb1hQTEhybFBiOW5OT2xua3RkRG9nYl9wVld4Wm9OazNaRWQ0WnFCN0p0TS1UVkpnWdIB0AFBVV95cUxNMnlTMEJUdjBROUpUZHJObzA4TW03WWxPNlp6RFA4VkZqOExZSjdPRGpQc2ZDU2J4Y0xXY1RZR1hZQ1lQY0JLQTRWZFNyellQZGhqeXB1eHlaSlhuNTJOZEo0MlVHZFpjUTRLeFk3VGxxVndxMWxqcUF6aUZuWXVIaHdwWXlUaDlIVWF6bDdJNlJFMW8tUFRxVTMtbF94eGxBbW1FMHdraUV2SjFnT0NlVWtLbkJVaDdxNUJUYWNHeDE0WWxIekx6SFNqXzVYd2Mw?oc=5",
+          "source": "TV9 Marathi"
+        },
+        {
+          "title": "Year End 2026 : 2026 मध्ये भारतात लाँच झाल्या या १० भन्नाट बाईक्स! फीचर्सपासून किंमतीपर्यंत जाणून घ्या सर्वकाही - Navarashtra",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbkRfS3ZHa3NPdzFIOEhPcWRsTUcxY1czdHZEUzQ1d08yb0tIVE15dTRNb3B3bTB2Zm1Sa1dpWl82Z0ZqMGRRSnZPRUF5U1RKa0QxYVpzS2dOWkpuNGVTSDFlSGxwZFhLb1BEOU1LYnR0YzVvR3FPZG5tYjJQZXhMSE1DVklidFNuY3A4cl9xX2MzZXo3ai1ISm02aFNkZU5FUlpNV9IBpAFBVV95cUxPbkRfS3ZHa3NPdzFIOEhPcWRsTUcxY1czdHZEUzQ1d08yb0tIVE15dTRNb3B3bTB2Zm1Sa1dpWl82Z0ZqMGRRSnZPRUF5U1RKa0QxYVpzS2dOWkpuNGVTSDFlSGxwZFhLb1BEOU1LYnR0YzVvR3FPZG5tYjJQZXhMSE1DVklidFNuY3A4cl9xX2MzZXo3ai1ISm02aFNkZU5FUlpNVw?oc=5",
+          "source": "Navarashtra"
+        }
+      ],
+      "hi": [
+        {
+          "title": "भारत में लॉन्च हुई नई Triumph Trident 800 नेकेड स्पोर्ट्स बाइक, कीमत 10.95 लाख रुपये - ETV Bharat",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOek1RLXhFYTJpNEpoV1hhNFVIVTNVRXp0MVk1TjhiWnBvYXRPckxzQmxPSUtfR3l1Y3FndVJ5cEdobDlsZ2VlYWdzdjlhcDh0SmF6TlpXUzBBSTlFblIzNlJjXzg1cU9kMENIV3Bsa2RRRkNQN1NSUjVBUXV4WEIyU3JRMzdTWDh0eFpEMlVFY3JZWGc0S0xpWDc1M3E5b0MxMXh1bm1wTW9Xdl82X0RVRUVmdHppbldKX0NfbmExdG1wX1NKZG9kTtIBzgFBVV95cUxOU1RTWG5wOFF6Y1ktbmMwdEJmbmJIZkp3cmFZeURTOHMtNmFJa3hVVG9rdS1VbWlVNWs2Qzc4bE9RYXgyNFN5R0VBWWlJN05BQlFQQjlQNEJNdHpvMy10dnpsMGlrVWZ6SEcwSnFWdU9UQmktWkNhcFc1WDNkZmRCeEFNMktlcl8wbXFPVW9xQWpwSTRIODNHZVo1OFlIb09MTzVPbnBGWVJ0YXFkZjNJZWV3VmRkbWo2NnBDSzZ4N1RPNGJCRHdzZE50SExwUQ?oc=5",
+          "source": "ETV Bharat"
+        },
+        {
+          "title": "NDTV Indian of the Year 2026: भारतीय महिला हॉकी टीम बनी 'स्पोर्ट्स टीम ऑफ द ईयर' - NDTV India",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUZPR3J2MzZkZVg4WnFraDQxcWRFU1FDTk9DRFpRUWxqVFVhNk1TdThRSHNpT0Jic1ZmNnQxRF85bTVsV0U2cktzWkFVMUpMcmpVY2t4TGVUb1N0WndDN005dXRkRWFfWHBmalEtYUNDT09MTXRFbjRDbTJLckhOUDdWNnFKNVVBVTNjZTZhVXlFNXVkZDRYRXZPU0dLUzk0UkU3LUFaV2dFNFM2SUY4NkhNSkQ1aklDTFZxTGhQbjRrSGwyR0k0?oc=5",
+          "source": "NDTV India"
+        },
+        {
+          "title": "Vivo ने लॉन्च की पहली स्मार्टवॉच Vivo GT 2, 25 दिन की बैटरी और 100 से ज्यादा स्पोर्ट्स मोड, जानें कीमत - AajTak",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazE4RFc3QTJnRUlYUGRTRTFHei1pWURMTHhINXZxcDE3VlVZNVlvVGo2UUFOemFWR0ZSYUxHVzczaE1IYlF2SXFlU05nbnFudXVRaTYteWx1bUNOVDV1SHNSS1FUVWttcEZId0VwcldabjRTMk1fdjJYMlNZYkdCcVVqeXI0WWNpQi1KZHlGZVlSQTFvRDE3ZEloNTBlTG5tak1HNnNDdmRwanVlU3dfc2c3RDZiTkV4ZFRvX2tGWXB0Z9IBxwFBVV95cUxOVkFYRm4wRWVBOGpQclJfT0JUdTFWVU9nSzZGTEVWZVhkVGtXZFB2TGI3Z2FOckJTRGNwNlFYT2FwOVd3dHFYd29GTk53Z0toZV9Canlwang3OGVnb0F5SXJ0M3Bka2tCWHdEWFFXT3ZXdXNUQkRySU9VRnFfSGYyMEh5Ym5oTXZmVkpGWHZMb2JFTURDalNnNjEwckJDWlZjQXAwell3aGFHaXBJdzlKZVhaQVg3cllibkxfYWRGU2R5WUZiUEhv?oc=5",
+          "source": "AajTak"
+        },
+        {
+          "title": "Video | NDTV Indian of the Year 2026: निषाद कुमार बने 'स्पोर्ट्स स्टार ऑफ द ईयर' - ndtv.in",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFlfRm1scVc5cGhHTWd5ZUNSWS1EYkxUZnBjblNrcHlKdFhKLWRrT3g4MjFjZDlKbDFfdmg0Z2V3VEZUcGVHdHZSd2ZNSzZBZXVZWmNxSHBNU2JVWWpQcl9fZFNTejk3WGYyRUJLd2l2VUlzVVN3ZTJqNEVvZDZvQkRxdXROM1lrVGVYc2NrSTR4eldBZHFoYTFvUWRUZHNWV3FvbA?oc=5",
+          "source": "ndtv.in"
+        },
+        {
+          "title": "2400 mAh बैटरी और 20W साउंड आउटपुट वाला नया स्पीकर लॉन्च, स्पोर्ट्स कार जैसा है डिजाइन - Jagran",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVTQ1bWxaTkN6WWVja0ZKTVRxbEpZRlBmS2FnM3lhYWhoaVdISE53dDNGanAtWklDZklxUHUySWxKWUJDcTFrb0RhdnhMUnUtZE5fakpCVlFrYUFGeF9iT3N6U0NvMl9PWVI3UTZjRFVFWkdVQVZHY1JubElBRkJwc29pWkZfZDRweDFtY3JfY2I3OThackk1VU4zbjN2UFc4U1Bra0Z0YTlNTGtVRS03bXlvSlViMGdXel9DaFdwa3NHTEFGb0RKVUVXUTk2a1RDWG9la0x5X0U4S3c?oc=5",
+          "source": "Jagran"
+        }
+      ],
+      "en": [
+        {
+          "title": "Krit School of Sports Management Successfully Hosted ‘Khel, Khiladi aur Karobar’ – Decoding The Game Behind the Game. - TheWire.in",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaDdfalBXeElpbE8zR29Hbm12WDczSjVyXzBvRXdBeVdjQkRkdGdwSUZLTC1vbWRCdm1NdVVRQ3otaE1vNWR6aDRQdEFHbEdISVNub00wUUZWWmVPc0FJTnZ5bm1WV011OGNzUFZtRW9YTmdZSlU1ZDJORXpseHR2eTF0c2tyTS1nSlprY3lHdDV1Wm45dzh4U00wQm1WSzlWQlhuc0J3b0psRlVDWENleW10bG56cHQ5NTh4a2w5bnVsZGJveWFLOHdxVktTSkxLZzBNMnFfX0NtRTBrNURyQURvZDfSAeoBQVVfeXFMUGhzRGJ2UkhGSTFGOWloSlVsa21mOUxpMmNxNXN3Q3hQRWZVR1ZCQzUwZld0WFh6X1ZHV0x5aUVKODNiQU9NdzFIRmlrMUMxVXJxZm0ycEJPZ18wWVhhdnkzLXZNSWxuVEQxMS1kNTY4THdYaGNaQzNtdnNHdGRweWpsbENuNlFjMkJQQlZ2Q0xQX1pFeVg1WFZGeWxmVTQ5SzNaYmtWT09ZRWNUMWRxaEtqVWE1MFFCcFczOHZMXzFUUFRZM0pSUmJwU005b1NzVU1Xb0VVampMLW5Nd3BNemVZcnFHNElzMHZn?oc=5",
+          "source": "TheWire.in"
+        },
+        {
+          "title": "Yuzvendra Chahal launches SprintX Playmaker Accelerator for sports startups - Telangana Today",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWU3T3M3a1VVYTlodEFnUFlrUlM0Wk1XYXhHVGhHWnNrdFNJcHFDQlhnWUI0TVAyTy1lVW41TnNYb3ZlZE5kRmRsbFoycXNOTkU1Y1VySjBVWFFDU1l0VHVSUnBQeDUwbUhSMGRUcllYSmxFdWUyUjZ5M1Fkb2gwOXJwNFQ2Yy1XVExnR2ZNLTdLam80Rm42ZWI5UWF0by13bERtSQ?oc=5",
+          "source": "Telangana Today"
+        },
+        {
+          "title": "eGaming regulator takes charge, focuses on eSports registrations - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVmtBbl9MS0UzSmZkVk8ycWIyMEpNbURzY3dBcFNqX0hWa1NqanctQXF1Mi00OTZwVDczMF9zQ3paQU9YQll1MHF5NzZCZHltcHNobzNITjY2dEE5Sy1jMEZnMXdCV3AxQ2JKc2JZSXl4Q2xqYk9PdXV6cXp5NXFZZnF1WTZhek9NM1h0QmdRZlRBdXRGTWxJVnFnRjdud3NJNXFVS04xeHRWaHI3N2ZHRWp1MUFBSlR6VGdlS215NTlvc1AwUS1qXzdzQ1l3d9IB0wFBVV95cUxPVGhrM3pSazRBOEFwLTJNemxkTHNMblRSVTdHYXlkelJYUG5XcGc1dGpBWjVNeGFXU0E2WW1nbjR2OW1ERmtwYTBKZTh0VnNEbkZPRHFKMUFZYkNKMDlKckdPRWxraHp1T3ZwXzFXWTB3RWlNajhONWVXS0IyMVVhRHNmdjI2X2txSm40WEE1aUVwV3pIUmE2UFh5TlYwNnFwVGRQMFRQSTZyaHdLVG1fVG9jVlhPRU4xNGVJWk16YV9SVWFmX21mZWxfczZlZkpoYU9V?oc=5",
+          "source": "The Economic Times"
+        },
+        {
+          "title": "Union Budget 2026: What tech and gaming industries expect from FM Nirmala Sitharaman’s 9th budget - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRnp2SHVWUmJzSV9NOGN4QWpSNlMza3BNQ1YwN3NQSU5kRkI2TUhzcjMxaG1KU0x4bEI5UVBkU0pOSW9kWHNnVHNsY1ZoV1VmZ1E1cHFPRGRTR29wSXExamUtc05ZX2EtMzNMd3NMNXFQQ1h0MTJSUGpzTFFOODZKQUYyN0hXVk1Rel9SRlpxXzJfc2NEVTdMZnBIUXlWVi1xcGYtamw1d3N5S2JQQ2o2Y2FTMTU3RkhLRkZjUENIcWJPNkFybmN6LW04akhDTlhxdExiSmdyYjBDSkt3RXd1RldUM3c3M0lMWUNBX3BIX3oxSVI1TU9SRXExbERGV2ctN240ejItSjlKa2VXMEHSAZMCQVVfeXFMUFg0Ni1qZ3JVWWd6cUlxRHZzWTFWb3JNdEJvTWRrMG9hQ2ZlNmlpU1BteWRVTU85azAwaklYc1N4Y0VoR2NTd09sWVNSdEM1VVFMbXBXcHE5R3hmdXJkS1g4WlhCNTl3QUVLbmJybkJwOWh0MmZSejVubk4wLVJad25MZmZzR21zQXVoY3NObjFHUm1BRUFQODRSQ091czdJclByam81ODRYeTBTZlB6YS1PSi1vZERsUlJlalBUT0ZVeTR3UHhCNGJFMnFEYzExa1lRLWJQa3VKNGc4RC1IMEpxdlh1cmNyX0U4YldDYk5vSzhCeVAwMkdZNTZycDZXQno2a0lUcGM2SW5OMzMzQTN0T3c?oc=5",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Digital Gaming and Sports Ecosystem - Invest India",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdlE0RFlPbVFTSUxwZUFyRXRXSFFGNk9pd05uZ3FUNnpQWHg3ajkwR1hYWU45LWxpdnQtVlVBcTNFbVFteTh1LW9vcTFEQ0NHSklQYnhvZERDQy0zT3l5MFBhR1VEMG9rdWYwY3NEblNRcVdFR2t3TGtXRW04Z0hFaTZVWmxKRGZyUm1V?oc=5",
+          "source": "Invest India"
+        }
+      ]
+    },
+    "skill_solar_ev": {
+      "mr": [],
+      "hi": [
+        {
+          "title": "PIB Backgrounder - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OTG5idW9aZlBSaGZlaTBDcGRHdEhsdFJTWHdaS2lHNjF6VnFiT2dlN2NOQm94WnBpUzYxeDhDZ3V4Y3hpeHhGdmRhUzl3Ql9EWHN0UVQtejRfd3NwRVA5bkg0SGhKQTVuRlUzMFFBVnZyWUxfbWVWVA?oc=5",
+          "source": "Press Information Bureau"
+        }
+      ],
+      "en": [
+        {
+          "title": "Career Paths after B.Tech. (Electrical Engineering) - LPU",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9naUtYUVRlN2xBcVNoVFNlT0Z2VUozT3EwejMzWGkxcUVyOGxNQ1JoNmlVQU95MlJHeGJWdGRGQzY5NmJsN1JxTVVFOEFjbnNWczQ5bF9rVGItYnZ5ajVkZHhZbUZjS216YXZsZjhielNseF9FZUVBZTd5OVFCUQ?oc=5",
+          "source": "LPU"
+        },
+        {
+          "title": "India’s clean energy paradox: High renewable capacity, low share in final energy use - ET Government",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVHIyLXo3VmJvSGktWnkxSm1uWHR2ODJxaEgySGFDeW1JX2IwTGkzLWpCY0pFRDFZVks2S3BIbW9jcl9pWG1fVVpxZm1ZMlhJa2dLRnFRLVpVbEswX1N4QnhmeEFaakVXWkp5V25mZjNFZUZkRUYya2JoeEpqaGpkN0Z6c1JGUmtzSjBzMDV1MjVCWUMtMGdaS05sbElGS2VYdk0wVWhmN2FVTEhMei1UU2Iwbm50aUYxTG85RXR2cEVLcF9hVmppWS10alhRSDQyeW95UFJxYl9rVURh0gHiAUFVX3lxTFB3M3dTVnJGbnRFRjlkbnpnZjRCbkg3S3lYd1RKSVcwQmJnRUlxXzhRdzRKVC1GQW5VOFdtTm1iaVhSWnl3a1diRlBDM1RHQ283VXg1R0RIVFlvTmJ5eklNN0hOTVZWYllzRlZ0VDUzdjFSNTVnbGFXNGRSVElNTml4Rk9oMlphVWJTRzQ3MGFJSnJ3V1lLVlFZYlJFdWk4TGppaHNuY1pzbW5JQ210cG5jb1BLcy1kWm5CTmhzWmZDdVpacGltMFlyRnpYZDFqSllpUU5hcHhNa3hldG1rajUxUFE?oc=5",
+          "source": "ET Government"
+        },
+        {
+          "title": "Ministry of Minority Affairs Organises ‘Samavesh Se VIKAS’ to Review PM VIKAS Implementation and Strengthen Stakeholder Engagement - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByLUViYXo2Y3ozNjFxek9RQ1lfY3huZk9ubjhYeWlLTWV1VU03Mnd5ZTF3YVNnMlZldVUtQnJWS3N5QldXYmEtYldIa1oxd3hVSjFmV2IydkJ5ODA5SlJDVTY3ZmR2eTRW?oc=5",
+          "source": "Press Information Bureau"
+        },
+        {
+          "title": "China E-Mobility Weekly Digest: The Catch in Chinese EVs’ Mobility Solutions to the Global South - The China-Global South Project",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeHZGTjRqY1M5TGRFb3V5SjBqMl9PZ3VNWkwtZUkyNWZ5LXRSUHoydDJDSnBTeHB5dlZnbEcyZ3lYczJFZTVWWWpVaC1RTXZoMVphYXNMNkZORHFORl93Y19ERWlQZHN5SFBqMGpySDM2bjc0OU5ZalFLejdCNFFPMTd0YXdweURUcVhPRlA0SVpIU25ZMXBkNy1obEZ6eTdR?oc=5",
+          "source": "The China-Global South Project"
+        },
+        {
+          "title": "MNRE Expands Renewable Energy Skilling Training For BESS, Manufacturing & Transmission - Saur Energy",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ29uNng1MW1raHVZWW5fcnBWSVlWaG4tV2hHd0F2MzNkb3pnU0NUTGt3N2ZYY3c2SzJHVnNCQ1BEdG9WUVd0Q01SZXpUS3B3cnN4LUZpY1VUT0NQbjVwY2Y5c25nOHFOcDBMX293bHQwdHoxMXhaRjFBQXU1Nnl0c09vM1hqTEZXVTZRUkJ2cEZoRHlvWEx5dDRhMEp1VzdsOVllSUoyUUZDYVpwYV9SQTZqQWJmdDRZV01Ma1Rjc1RkTzQ1dFdYTHZpSGNFRTF5aUNZ?oc=5",
+          "source": "Saur Energy"
+        }
+      ]
+    },
+    "defence_emergency": {
+      "mr": [
+        {
+          "title": "पुणे : NDA च्या दीक्षांत संचलनानंतर छात्रांचा जल्लोष; चेहऱ्यावर यशाचा आनंद अन् देशसेवेचा अभिमान! पुणे : खडकवासला येथे NDA च्या दीक्षांत संचलनानंतर छात्रांचा जल्लोष; चेहऱ्यावर यशाचा आ - Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PcjlfYmFkWDZnaUN2Skk3MmUyRFRfNTRYaEtnVThkTkpkS2w0ZkN3TnVJUEItNTY1OEphazM0X2R2OUFKM3c4T09sSk9uODlvc1JEeUR3?oc=5",
+          "source": "Instagram"
+        },
+        {
+          "title": "युद्धाचं भविष्य बदलतंय! भारताची क्वांटम झेप, AI ड्रोन आणि जगातील नवी संरक्षण शस्त्रास्त्रं - orfonline.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFozV05XV3JJNUdyb1NMZ29ZM0M0TnVseEdqZ09kTVVCZ3VTYXZabDZPcVp2eE9vdWxfVGptenFTWm0zRDhEcGVSR25udHZmVVM3NkdXbllQcjZtVXBFRkZVUDZKM2hyeVdrYlRJQ1NIZnJrdFU2Y2pxaW5CTVdVenJvVzY5MWF5WDQyRnN2YjItanNyMzE4YTBkeFFZRU96LW1nZkpRVkFDOVNrM1E?oc=5",
+          "source": "orfonline.org"
+        },
+        {
+          "title": "(खडकवासला) पुणे : NDA च्या 151 व्या तुकडीचा दिमाखदार दीक्षांत संचलन सोहळा! पुण्यातील खडकवासला येथील राष्ट्रीय संरक्षण प्रबोधिनीच्या (NDA) १५१व्या तुकडीचा दीक्षांत संचलन सोहळा (Passing - Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sZWNxVGwzZGYwSnI1SnlQZkJzOU1YdndtMlRXZU9yQ1dDeHRsMk0xWks2MEtsd0RSRW5VWHVJR3BhLU1jeDBWcHpCelZUMU1zQ09CYUZB?oc=5",
+          "source": "Instagram"
+        },
+        {
+          "title": "सुरांमधून देशभक्तीचा जागर! संरक्षणमंत्री राजनाथ सिंह यांच्यासमोर वायुदलाच्या जवानांचे सुरेल सादरीकरण संरक्षणमंत्री राजनाथ सिंह यांच्या उपस्थितीत भारतीय वायुदलाच्या प्रतिभावान - Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91SHhyWUtuLUVMQ2JsdE53SVpqNFFoXy1WNlhTYUdfZFEtaG11OXc1Z2tfQzdPcExaeFlNeGFvRjFSR3FuNlBZTGpCRnk4bVd5N0l6SXdR?oc=5",
+          "source": "Instagram"
+        },
+        {
+          "title": "आर्मी, एअरफोर्स आणि नेव्ही..तिन्ही दलांचे जवान वेगळ्या पद्धतीने सॅल्यूट का करतात? लाखो लोकांना माहित नाही - NDTV Marathi",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVRRbXN0TzY2ZFNnTFk4S2pFbVFFNy1tNGxlUWZZTDRKTDlxY3pELU5ielB5MVNnNVE4cDc4Ulk0bTV2UEFRRTFUY1pYaXFWcGFKWUJnUm1nVDJoSnZsWHJCVjlNRERUeEFpRUJvdW83cUstNGx4ZlFadXlTYTZBOU1YdTdjall1SDQyclJaNGtXdFlTVG1LVm9rRG5raEs1cEtVT1hqQjB4S2JSRG82RXNOVWNURm85Yks4SnRvc3dwWklHbGpfOHBYQ1FXZFRyaXM5TllRUDRyY2tuNXRkNFBjMUlKX3ZpV25ZblUtZw?oc=5",
+          "source": "NDTV Marathi"
+        }
+      ],
+      "hi": [
+        {
+          "title": "India's Defence Strength Powering National Security through Self-Reliance - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
+          "source": "Press Information Bureau"
+        },
+        {
+          "title": "सेना, नौसेना और वायुसेना की बढ़ेगी ताकत: AI और डिजिटल तकनीक से बदलेगा लॉजिस्टिक्स सिस्टम; थिएटर कमांड पर फोकस - Jansatta",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVEFVRlUwN0Nsb1dsMkhSSUpaVHgwSUFqV1l0NkFQRjdPLXFUSXVOaXhxV0NNcHREMjR2OUUzYVZwSDVTVEEwekp1MlFNVHF3eU1zOVBNVFFQa213VEVnX1dxYWhJdDI4R05jb0hHWjN3cHFzbHYwSUQ3d3NjRGpZNzJvNkFvMmctcFBwV1ZGWVF6eG1RVEJWTHQ5THJKbTdoSVppaTYzb0dsYjBVZUxNdmlJRTVrN2R3QXBWSlU0dEtCRGVpd0tXTmhtQ00xeEhpVFlBUnVHNV9PYTZ6TW8zSkthQUUwLURDRmgtcUlDMjVTamxmcFo1eF9FUXhjWlQ4T2IxOV9B0gGMAkFVX3lxTE9jNU1yYWF5RWo1dHUtWmNSWFgxQTVDaXFFUy0xQXUxampnNW5oZF9IT0ZKY0pzT1RBX3N1dE1iZU1UOFZZNHVaejVWeklOZ3QxR3NkbHlNR2k2a0kxT0VTYmk3LU1OME9tV0h2YnpEMG5hUEI0QThIVUh5TDFVN3hJTHRVaE9mdEtVSm9GT19BSDAxNmczcmlKb1NVZFFYYnBnRW1YaERYZWo0YTRmdkMybnU3RkZkYmFrUnU2S3lZQVQ1VG9LMENjU3lXUDJzejVTUUhRLTRHZ3NvSmZXSXViZGtJTzJWTTljZmVJSWF3M3I2U0p6NkZCVFVlR1k5bHdkVTlueG5tbm5hb3c?oc=5",
+          "source": "Jansatta"
+        },
+        {
+          "title": "Indian Armed Forces में बढ़ेगा AI का इस्तेमाल, HQ IDS और Sarvam के बीच हुआ MoU - Business Remedies",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QNGdkbFdqYktaV2MwS2RXdEpYb0xDSHV0VEFhWmxVeXQ1cFRneGNXMWhOVFk2TmNyYW1vNEptLTZGXzZBcEd0cUpxU2RCM05MaU9vLWtNYU92WmVvZXdpTHFPV21XM1AtTHdnbkZQOHF0YlRBX0dlMjJCWGFEYkE?oc=5",
+          "source": "Business Remedies"
+        },
+        {
+          "title": "Rajnath Singh Chairs Defence Consultative Committee Meeting in Jaisalmer; Focus on Military Modernisation, Advanced Technologies and Self-Reliance - thepublicworld.com",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uN3pZY0xTVm03QlBLcXRvUWoycnJmX3JFN0NCTlRaWTZFY1BIcEtCazdmR0s0U3kyNUxpSGFZb0lCeTYzMUxVVFhPb0htR1I3UmRoNA?oc=5",
+          "source": "thepublicworld.com"
+        },
+        {
+          "title": "DAC clears Rs 52,000 crore defence acquisitions to strengthen Army, Navy and Air Force - DD News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObEU0LTF6TFRJWVVsTzJhVzhRajBRb2VHUExNNldxckJGVzltWXpqalVWdlpuczVqMzR2VjhzamRBWEIxQzY4YTRjd2hmLV9PS0ZqZ25GR0I0SFNjbkpIOXg1X0FNYm1aazIwbEZ2c3hSZ1I3T2VKcE9rTnUwWVFta0lQYWM2cEt5bjRMcW1odDB0MWV1a1pUTEtfWGxuS2xlOGd2ZG0xdThHdDhwTnFZ?oc=5",
+          "source": "DD News"
+        }
+      ],
+      "en": [
+        {
+          "title": "Rajnath Singh releases ‘Defence Forces Vision 2047’ roadmap for future-ready Indian military - DD News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkFKcldPV0MwQ2xEcC1OdGI1cjlxNVg1eXZ5OUpkSXlaNXJXbnVwYlBoMngtbzJScTNVZVFFZ1NybEZLSDBnZTFTSVd0Um1RR0VpZkRoTGZraGhmbGNsTHctdGhRdmZqLUI2ZW9URnVRY0Y0Y3N6SVQycGpkZEZOV1BsSHd2bDVkeVpjaXZrXzFrMlJQZnp1TmQzdHNHZEVxWkNwMFNfUzhoWjlGenZvc21seEpKSUE?oc=5",
+          "source": "DD News"
+        },
+        {
+          "title": "BEL bags ₹440 crore Indian Navy contract to supply two indigenous Shakti electronic warfare systems for warships - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWjdmUWwwMks4dWJ6VGYweklHak9TZHdBOUE3blRBeUpia09jZk55em9QR2RLcmhpSTdySWpwNExRdkNrVU82RFptSlZvZlVwalB2YnNYbURQVUlZa1lSS0VWUDFramlOcVpTanljenJ6RkVHQWswRmhqR3NfMVhnVFhnSEh5SDJqbkt0WUlmeW5RV1JFTHd3dUVxV0gzTUtCMHRzaHM2cDJJelBVQXFzdHByQWFKNDRSRVRyWGF4OWhMb1lEbjJEeHVUWGt2SGZRLUR0QnZRYnQ0MzV1ZXljOWpaMjZGVE5MOGhQSHdaRzdsRnRlN1BXRzFCQdIBgAJBVV95cUxQblE5WElJSzRVSUtYbU9MOEtEM2tUV0NDU0JGd0JCM1V5RUNINVpLZ3FCZFRDRHdMSDRWS2N3ZDQwUWpuZ3luTzhvcnBOUnkxUHVJY2VEMUYwVEsxd0RCaHVuS1BwN2hHTlp2anc5S1JLZDd4b25lMTZ3ZlRCOFV1S1dYXzg0dGNzYnZyb3E5T1RTSWg2eGV3czdNSEpCSk0tWHFfU01nd05nZ1BQZ2hVVjdGd3Qzb1E2V0kxb0Vwc2NfWFItRjREbFVDWGU5ejZ1eU8tdlIzZ05PY0xBa2ZBUFFVS014cHI1YUJiV085ZnJkaERabnVHNGxIWmt4Sk5h?oc=5",
+          "source": "Livemint"
+        },
+        {
+          "title": "Sarvam and Ministry of Defence sign AI MoU - Sarvam AI",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pX1dSdm5JYkxXNXVRamxPaW50aXdfQnc4MnZRU0ZNSjRTd25BNVJ6SlFoMGcwY2FLYWZ1TDhxaGJXWm91M1NiYVhVMlJyNDNYS0pIRnh6aUE?oc=5",
+          "source": "Sarvam AI"
+        },
+        {
+          "title": "The Defence Cable | Issue 6 - orfonline.org",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkYUYwMjRJNlFmcXBWOWlBYTFHUkpsR3lvTmFITWQyb0ZQeERjbDk5Z252ZEZscDZlNEFIdWNqMjdpV3JnQzRyM1M3bXJ5RGFZV1o4OWRRTjJoU0NZSFA5T1VpN0JYVlJIcXpadA?oc=5",
+          "source": "orfonline.org"
+        },
+        {
+          "title": "India's armed forces turn to startups to build battlefield tech at speed - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZC00Y25sRkVxZHQzY0pIb282b1loVVpHRnA1UENGWGtvRlZKaW5kZkpleC1WNVcxX1hXakZoMFdRMmpGLTZ6ZVd6ZkxUelc1eEYzMnNyaTVyTWZ0YVVHamlNM0JPa2ZQYWVUdktxTWFKeWxBMUp5cWZXLVpkUXAwYks1ZllLd2JoSmluTEdGbWNHX0JLNzVNUm9ISlVUVldXN1g3Z2xmRnJlR00tV3l4RVA4U0RKNUZvWnFRZzlHYnBuMGt5RXBreU53MElOa2RLTHhpQjNTR1Zpd1R6VDdzWHB0ZlRQUXFvY3pobGo2ZFdXUHJORHVpX01XRm1ZT2JaMFHSAYcCQVVfeXFMT3R4SnFOdVJia0JiajdpcGpkcHVXNUdOMHc5dzFVUFJUd2JzOXFENDVCX2xtR0d1MGVUMXh3TEJaQTNHbmh2QTgxb2NkMEMzWWtXMVAwdm9JTGlFNm1PZm9WU0RPVFpMZnlNY0VnaC1pTzRKUUVJUF9nTG9nTloxQTBrTGlYMHYyUUY4cEtOV21xek5tbnA0Ni1WRjd5dGpCS3k5bE4xdmxKbk5ycTU3UzNzT3NBMGxxQW40U2VKenZPakhVbjZXa25YOFZEWFFYT1RNd0R1SHFzaXhtVUxYYnZIdlhpc2ZVR2ZHNmgxc0hJSWpmX0IzZzdtRndCNWFNSHdwU2ZlbU0?oc=5",
+          "source": "Business Standard"
+        }
+      ]
+    },
+    "agritech_vet": {
+      "mr": [],
+      "hi": [],
+      "en": [
+        {
+          "title": "Agritech in Asia 2026: Digitising the Hard Yards - Digital in Asia",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WeXdHOFFwQkZNWnRvNVBkTFVtQkVHUUcwR2xQZXJ6YUJYZTVacGxRazhIMm5sQ0VTWkxjQTFONzVtU3h5SHZpQ3Mzb0VmelJlXzJoR0RMNTE?oc=5",
+          "source": "Digital in Asia"
+        },
+        {
+          "title": "Young Minds Trained in AI, Drones and Smart Farming - Arunachal24",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qMklWWUVzODhadFhFbmxwX1RVLXVVRmM3QngtZjFMRmxkWmxTY3hsUG92U0lGdDB0djkxV2dtLXk3alk3cC1kSlI1ZWN2Tl9TNHZaNmdLSXNITk5hRDFBbDM1eG4wNTN4LVRQU29iRndLakN3d2RfcmpCeTIteFk?oc=5",
+          "source": "Arunachal24"
+        },
+        {
+          "title": "This agritech startup bets on hydrogen-powered lightweight drones to boost Indian agriculture - YourStory.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbjhCc1E1YVhhaG1kSGhpOTBIYURkOEtIVF84bFJ5UDVocmV5OU85RGl6eU5sS3Y5TVA5SFJZbUdQRXZUbFlHc18zdHFCS25ueGgtelNvLXhzVjZMNkV4V1RVVkJtOWVFbGVPalhqV0VOWm82Y2ljQXFaYUN0MW5nQ21pbHgxdGltQXFRcllOVWZUak9IS21jMHJkNy10dw?oc=5",
+          "source": "YourStory.com"
+        },
+        {
+          "title": "7 Farmer-Led Innovations Making Indian Agriculture Smarter, Greener & More Profitable - The Better India",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZWU3V2dibmNjNm5zeHlZbV8xaXFydjlIY1N3UGpwQVZLeWV2bTB1UEZBYzljVW14a0w0QVM0QkxEOXNwaUFfTkdIOGh2YnVmcVZ5eUVnbGpfbm9LYk9kSWR6VDY1LWNXSS1STU5tUXF4ZE9PWlF4QmRCWnZuYi1rNUtqc3ZpRkthNGgtWnJOaExjd1hiQVJHbE5ZejhXT05yVWVyU2lsVjJlTmpTUFBWZ0NKRHJFQXVDSTl3b0ZFNnQ5dmZVMHo4b3FHN2IzX1IydXNLU9IB1AFBVV95cUxNZWU3V2dibmNjNm5zeHlZbV8xaXFydjlIY1N3UGpwQVZLeWV2bTB1UEZBYzljVW14a0w0QVM0QkxEOXNwaUFfTkdIOGh2YnVmcVZ5eUVnbGpfbm9LYk9kSWR6VDY1LWNXSS1STU5tUXF4ZE9PWlF4QmRCWnZuYi1rNUtqc3ZpRkthNGgtWnJOaExjd1hiQVJHbE5ZejhXT05yVWVyU2lsVjJlTmpTUFBWZ0NKRHJFQXVDSTl3b0ZFNnQ5dmZVMHo4b3FHN2IzX1IydXNLUw?oc=5",
+          "source": "The Better India"
+        },
+        {
+          "title": "Odisha government to pilot agriculture-tech smart farm initiative in four districts - The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYXdlVzgwNzNWVHRZLWttcUt3MmFwVVU0MVpHWUxmU2lpWHNIYWVkbVBxVXFlbVdQSHhia3pVNk9ab1NKcFhEX2FaSnFhaldSTC1QcW9ReTVxZjNMVzBlZzNkOUtscnRUbXotX1BzTkVvQ2hmNi1Qd3N1QS11SXcxZWhDMmJLS0lQc1RaYUlIQVVJSkxqYTViQXNXakxLUkwtV3NiSTRnMEhXWmZCWHROempLQ1FhM0NqemZVSVY0d0daQi1Tbl83Vk1TNWlZZk9qcU9CRHNDR0RsQdIB5wFBVV95cUxOR2Y0TTUyNmx0YUJIdHFrZlBtNE5DY0RtQmdYSzc4UmIxMmU1US1XZmhEbHZfS25ZNlIwUTQwMlEtVTAycjROZFk4ejBVSlZzX211M2wzVS1xUUxueTJvLWdoRDdUeW1yN1hoT0dhUW1CeHdEWTVYLWhXUlJ0SHh6M2ZWaDhOam82QjdsaHlpaDcwZ1RXUHhpUGtSd050U0o3ejJvckpoX2ZfN042YzRWUGFDY2pFLTNqODBkMkRVMTQ3R3dYb1lNM2FWM29NeTl2dVFKZzNIWktqYkRXLVZkQ1RRYWc2NW8?oc=5",
+          "source": "The New Indian Express"
+        }
+      ]
+    },
+    "fashion_fitness": {
+      "mr": [],
+      "hi": [
+        {
+          "title": "गूगल ट्रेंड्स: अब पहाड़-समुद्र नहीं, इस सीक्रेट ट्रेंड के दीवाने हुए लोग, गूगल पर क्या सर्च कर रहे भारतीय? - Amar Ujala",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZDJZY193VnEtUDdMUGd0b294NHZJWFZkbGZYeV9EYXE2c2dSU0hxZEpHdUpVVUF2eGlXaVJPeFVjX0U2bU5ZNG5JQ0xRdkZPeHBDU2ZJMngxTEN3a1R3Yks5Zld4RDRudTQ3c2d0WURrZHFCSFlpWnVRc1gzdzZUR3YtSExXb0VCOWJxbFFnWEhXZzdtWEZrR1dUXzF2VHlYUXE0aE9iZGU4THl4OHhDUUFjZ2FNWm9Zd0ZyYUZObEVNNnFQU2U2aXZ3OWRNWXJqVTliaFNkMlJZQTZsZWdkV2FFVTJlLXRSUjFiT25scG1hRklZbnNJR2dhbWFNZw?oc=5",
+          "source": "Amar Ujala"
+        }
+      ],
+      "en": [
+        {
+          "title": "Activ8 Pilates & Rehab Studio Wins Big at TOI Fashion & Beauty Awards 2026, Recognised as Spa & Wellness Business of the Year - The Tribune",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOclJzcmJVdDRLVUdUclBCZGw5aEZBVXVnWWpvU3FHd0VBaHU4dnVuUWM3eDIydjUxNFBUeXExU1BZQUJOWE96UkcyV0ZibkFHNlRIbnZCN0Foc1FHeUhackJiVURBXzA0QzhfX253UzZDVUtCeTRGOV9FbVhFZlpSbGdIWGdzQmphV2VTQ0U1QUk1YWdrY1VQZXByNTVaWkpmYmlKZ0ZKRWhPOTY0MUhPV1hwdF9PRF8tbmU4R2VTdTdSQnRSZHdhZ1NVUUg2RE92cVBhRDNnTjdzWWYzVi1OMjUxR2V6VG45M3BuX01rSVNianRL0gH4AUFVX3lxTE9DZHplYWZqeWxLUlZjRWVwcVNHS0lmRHNrdlhTdWtoZjN1c1p6WDFsRU1ScklmTm5uMFVvbzNEWllWdGluWGtfd0JJZHpwcHE3QU45RHo3ZVZKQ3ptLXdBTnhrMnEtbjFpc3BTam9oc2pDOE0wTnM3WkppUFNnX2tfbzFFREdfOUtBN05KUFlRaVNkR05icWFPcWVYN1M5cVpyYlBvVjI0WjdWMHBWTHo4LS1ZZlpFYkpKMXhZMVRiN290b2haVmRzS003Q1BHSW5WZHNLMThDN0NwUXpUUTBFbEt4TkpCWlB1Q1VjNDk0eFpjcTRrb0lJ?oc=5",
+          "source": "The Tribune"
+        },
+        {
+          "title": "Activewear Market to Reach USD 650.97 bn by 2032 Expanding at a 6.59% CAGR - Apparel Views",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd1RzbnpCU1h6TGoxcDJ0VHNvaFZ2ZkdUZy1uWHE0MC01cVVRcHdYM1VwWkNNd3lVY1pDY3NEbkttTmRINGhmUldNN1FkZzRZSm9MR2xPSnQzaFBrVUtzcEIzZ2FkSDM3WEZKLXZWOTZTZTFDSHg2aUNweVpNMUhaTi14a1VGanBrby14WWdsQjdRdHdaYWZwMjIwVnRCejRjRnRJ?oc=5",
+          "source": "Apparel Views"
+        },
+        {
+          "title": "Wearing Wellness: Fashion’s New Value Proposition - Fibre2Fashion",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVkpTN0RNUGxaS3VCRWNrMzY5MkpidE5EY0x0TGg0NUR6RHBEaVBOZ00yVzVlN3RfYW0wSy0wcDlYZ2JkTW9uTTY2YlhIOVZHUml4LTNGd2drMk1EaGswc3hyQ1lpYXh3alEwOWdvaHlnTFUwN1VBTWh1aTczSnBSOG1keGZJSFBxTGVHMEhRS1YwN0wzOXBWMWhQbEdVUExCRnk0?oc=5",
+          "source": "Fibre2Fashion"
+        },
+        {
+          "title": "Technogym CEO Nerio Alessandri on India’s wellness boom & the future of longevity - Luxebook India",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc1NsVEJSVTdGZ2RjVlB1bXFrcHFCb3NXNVAtcGJoWU5fX1hna1dtUlVnUnVLVWYwMkEwdEtjVG5NN0l0Zkp5SXU1akZTR2ZUWE5WNGF4d3kzTFR1dk82ZjNLaTNqYUFSRzF2V0FEYXhUQ3cxLUprLTc5cFJYc21NM01NSWVCSExKZDZibWtPTTZ6alFqMHNhWVRUeHdwQVpq?oc=5",
+          "source": "Luxebook India"
+        },
+        {
+          "title": "Why luxury fashion is investing in fitness - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZnJET0NaR19VZHBTal92b1BTYm1sMTBYWmYzZFk1T1pkZVNQTEw4amRlVVE2WXNLcWF2R2t3WVhnckx5eVVhY05qY2FZMTZ2emhYZDdfVG5Dc0UtTEhQT283QVZUMUtCRWlhUUQzRG5yRGhVOWtRQ0RXcTVVTldMZXlNYVZVcTRXR256RmJTaTdiV3g2d0E4NERTMHB5X1ZRbGt3aW5hS2N1elJlbWd4OG5WY2oyOWYzZ1JZVGlGQdIBxAFBVV95cUxOOVk1NnRwYVJPa0JCNmRuSFFwbUJ2NkhTZ1JRd2JCTWJsVzN5RnZCTFYyQ2lZQThNWlZGOGtpbHRVYWV6TExpbXdMNEJsZ0x6QkdCSDZxTGNFVXVNV2l1TUEtTV9iUXdoczF1cnZJb0trdnNveXVpQWNMbTJRd0FRNERVRUpLRXVYXzlYV0VhNUJhMkViRjlGNS1aZC1xV0l1cWg0enJiYXhtZ0xOTW5rUGJSTEpNRkZ4QnMyUlhCMlF5QUg0?oc=5",
+          "source": "The Times of India"
+        }
+      ]
+    },
+    "foodtech_culinary": {
+      "mr": [],
+      "hi": [],
+      "en": [
+        {
+          "title": "Why Are Cloud Kitchens Becoming a Major Trend in India’s Food Industry? - IMARC Group",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGhOLWlLNkFtLWV5QVp6Q1lJOUU4S3ZDNzJfUTAySW51MGk0SEpEZ1lnVzVWbURnWGkyd1RhX2dWaUhXM01TSjhNNHBSSS1XbFREYmh4RE55MDNpRFVxdFdLSU0wa3BYT1EwaVRHQVlTOEJGTHJkelY3cEVDdUo5c3RCMXotdDFVUG5NRmVkNXNhNWNZ?oc=5",
+          "source": "IMARC Group"
+        },
+        {
+          "title": "From Five-Star Kitchens to Food-Tech Platforms: Chef Vijay on How India’s Food Industry is Changing - Local Samosa",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2hJVjU4cExMM2FBVHBmcVpTOXdMeFJwU0gyNjVoNUUtNThZeE9VMUp5aTdEUGRJenJhbUtfejUtMDEwT3ZhWUg0a0JpMDNaMzdrZ3B5RnEwWC1oUFZiQXlsR3pqMTRabjBzSGMxRTZsTG1leFpoMDF5ZmFhV283dEhZVVRFTHBxV2xOYTF5ajBGN2RjTk9BNHgtTWZlRFV2N3lXRzln0gGmAUFVX3lxTE1LaElWNThwTEwzYUFUcGZxWlM5d0x4UnBTSDI2NWg1RS01OFl4T1UxSnlpN0RQZEl6cmFtS196NS0wMTBPdmFZSDRrQmkwM1ozN2tncHlGcTBYLWhQVmJBeWxHemoxNFpuMHNIYzFFNmxMbWV4WmgwMXlmYWFXbzd0SFlVVEVMcHFXbE5hMXlqMEY3ZGNOT0E0eC1NZmVEVXY3eVdHOWc?oc=5",
+          "source": "Local Samosa"
+        },
+        {
+          "title": "Craev Foods secures ₹10 crore to scale bakery R&D and production - food.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeWNqR3d5TEdQbmdaaEdGZldYTEstcmttRzk0WFltZEwzRWF0RGtJM0M0cDN4X0FsODVlWmN3WllrZ241Qmtfa181VEo5MzBkMFYwQ0pCRWxqaDhfS215OVVJSTQ1cndEbklEZ05RUWQ3WDB5WG1vdjlKdmlkSzJ6N0tQMjJSRVNxQlQ3b3RqRktuSnpmOEh2MGxQRDhkMWFmMkU1b1NjNXY4bGZMSHFWWW1PQmttUF9qN2NsajJUOHhhVk5PbHNNZzh5cVNUZTh3TjNiWFY1QQ?oc=5",
+          "source": "food.economictimes.indiatimes.com"
+        },
+        {
+          "title": "Chennai sees a rise in meal providers with subscription plans - The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaTlHczRxQXJ6OThCQm1GV2pLLXU4Z1hybjVFSUhteDhab3lkbUc2djNRX3RvZjJPY0dpR0piQ2dWY2JjSnA2RHJuSnN3bXlRZDRqYkZnR180c2JET2ZJRm5mYkdtS18wTU53bnFFVGVoX1BIVGZ0OFFaYlFheU9SX3RwVWlPb1gzQmFWdjMyMlUzNG1DU29ERWd6b0xuQ2p6cDhGSDEwTDJHM2RBdTBwY2dVMzJlbnJlZklYOWJn0gHLAUFVX3lxTFBUUmNrNjdUMkhCYzhIUGo1WXVmd2VNV0tNWW1jeXk4a0djamt6cnNNanFwZkxJRFZJY3ZudTJxZ1VndFRwYjJYN2NSWTY4NFk5dW9JRkFKRlRzRTZzLWJRdEwyQ2lBLWE2TEdjeVdMWGpQblpDSi0xN3o0RVZsTnAtY21qR1FEMENxRTM1QVg5SURRSm9LUlRrQVdzVFpVZnpNZlUwbE0wZXRKT1NpS2dmTVJoYnlId0I2b0hQWFJ1NGIxcmFQb0plNWRR?oc=5",
+          "source": "The New Indian Express"
+        },
+        {
+          "title": "Bengaluru's coding couple turned their problem into a business. They quit IT, invested Rs 15 lakh in a foo - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQZWxBMk1UOUc5TmF4aGlhdWRyV1RRV2FlTG1JTmQ0dU1ad3FMcE5RejVoWEZRb3podWlYX2NneFREOTAzS1BKRktFT0s5VFJ1M05ld1FmUHpGM1hQQ3NDVXdsVTBQbXp5a290Q2tDdWt1Q3F4bXI4MjJKVnJGbWpEMFl5cUY3ZDdtRVRGRXExVUdGbUctUW9GZEliX0N5SkhTU0dOSEZ0YUU4Tjh4dlk3eE53dmdGQlozWVFSTzJyb1h0YTJGWndNNnV5akNfalh0TEsxbmpZRThrTDZUZmprSlV0d25weG1Kbi1BNE11MVlXdXQ5UUV3YTRoNzM2eU1YRGNyeTZFQUFKa0oyY3gyQUhIT3dGdW1QRERoeHZLbzZpWUUwTkF5dnNmd3VKQmwzMHRORTFqTHVNRkRPV2hKdVZNclDSAcoCQVVfeXFMTVFmNUpGWHBjdHNrSDNub3U0QkJHZnB1cTBUVEFaZUVvdW1xYlBfa1VkSS1IMnY4OTd5a2t3Yk9za0hkaUdSQXBXVC1LR0ZabFl6dkhTTnZyUW1ERkllRkNaYWJIQno4dDhWcE5GZlRiZkhRblpxcHhSaV9Vc3JzbTJ1dF9ibm0tcERfZE1FY3EyVl9LZmRHem02ZGFkTDVLS2pVM0JubmQtb2l6WUUwWkZIRkIyc1NkX2ZqQnJiOFN6dV9fRFdGQWVhT3daSnB6Q0NySjd0VDVnRC1FZUJ1ejNuZThIUEtoT0wtZmhJbGJhc01uTWkxczhucFV3a055U3hGMHlTU0pRUnpSWXpCT3Q0MUl2WG96NzMta3NIMm1nRGNIaFlNcndfMXdiVjR0REpjZnJHNHZPa1J0U0dsbktWYmdES0lCb1p3?oc=5",
+          "source": "The Economic Times"
+        }
+      ]
+    }
   }
 }
