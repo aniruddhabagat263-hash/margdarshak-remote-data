@@ -5,44 +5,48 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-# 1. तुमच्या अ‍ॅपमधील (domainLabels) तंतोतंत 16 IDs आणि त्यांचे अचूक कीवर्ड्स
+# 1. तुमच्या अ‍ॅपमधील (domainLabels) तंतोतंत 16 IDs आणि स्वच्छ कीवर्ड्स
 PATHS = {
-    "medical_healthtech": "HealthTech OR medical technology OR operation theatre hospital career India",
+    "medical_healthtech": "HealthTech OR medical technology OR healthcare jobs India",
     "auto_robotics_space": "Electric vehicle OR robotics OR ISRO space tech India",
-    "ai_cloud_cyber": "Artificial Intelligence OR Cloud Computing OR cybersecurity microchips India",
-    "art_gaming_design": "Game development OR VFX OR UI UX design AVGC India",
+    "ai_cloud_cyber": "Artificial Intelligence OR Cloud Computing OR cybersecurity India",
+    "art_gaming_design": "Game development OR VFX OR UI UX design India",
     "business_fintech": "FinTech startup OR E-commerce OR digital marketing jobs India",
     "env_sustainability_law": "Renewable energy OR sustainability OR cyber law India",
     "aviation_marine": "Aviation pilot OR aerospace OR marine technology India",
-    "transport_metro": "Indian Railways OR Metro rail OR smart traffic logistics India",
+    "transport_metro": "Indian Railways OR Metro rail OR smart traffic India",
     "construction_smartcity": "Smart city project OR 3D construction OR architecture India",
-    "edtech_psychology_media": "EdTech OR OTT media industry OR cyber psychology digital education India",
-    "sports_esports": "Esports tournament OR sports biomechanics technology India",
-    "electrical_solar_auto": "Solar technician OR EV auto repair OR smart electrical vocational India",
-    "defence_security": "Indian Army Navy Air Force OR fire brigade police DRDO India",
-    "agri_vet_tech": "Drone farming OR hydroponics OR AgriTech veterinary India",
-    "fashion_design_tech": "Fashion design OR makeup hair styling fitness wellness India",
-    "food_tech_hospitality": "Food technology OR cloud kitchen OR chef culinary nutrition India"
+    "edtech_psychology_media": "EdTech OR OTT media industry OR digital education India",
+    "sports_esports": "Esports tournament OR sports technology India",
+    "electrical_solar_auto": "Solar technician OR EV repair OR Skill India",
+    "defence_security": "Indian Army Navy Air Force OR DRDO defence tech India",
+    "agri_vet_tech": "Drone farming OR hydroponics OR AgriTech India",
+    "fashion_design_tech": "Fashion technology OR beauty wellness fitness industry India",
+    "food_tech_hospitality": "Food technology OR cloud kitchen OR hospitality India"
 }
 
-# 2. अनावश्यक बातम्या रोखण्यासाठी Blocklist
+# 2. Facebook पोस्ट्स, हॅशटॅग्स आणि अनावश्यक बातम्या रोखण्यासाठी Blocklist
 BLOCKED_WORDS = [
     "cricket", "ipl", "bollywood", "actor", "actress", "murder", 
-    "accident", "instagram.com", "rashi", "horoscope", "match prediction", "tv9"
+    "accident", "instagram", "facebook", "youtube", "rashi", 
+    "horoscope", "match prediction", "tv9", "#"
 ]
 
-RSS_BASE = "".join(["https://", "news.google.", "com/rss/search?q="])
-TRANS_BASE = "".join(["https://", "translate.googleapis.", "com/translate_a/single?client=gtx&sl=en&dt=t"])
+RSS_BASE = "https://news." + "google.com" + "/rss/search?q="
 
 def translate_text(text, target_lang):
     try:
         encoded = urllib.parse.quote(text)
-        url = f"{TRANS_BASE}&tl={target_lang}&q={encoded}"
+        t_host = "translate." + "googleapis.com"
+        url = f"https://{t_host}/translate_a/single?client=gtx&sl=en&tl={target_lang}&dt=t&q={encoded}"
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
         with urllib.request.urlopen(req, timeout=10) as res:
-            data = json.loads(res.read().decode('utf-8'))
-            return "".join([part[0] for part in data[0] if part[0]])
-    except Exception:
+            raw = res.read().decode('utf-8')
+            data = json.loads(raw)
+            translated = "".join([part[0] for part in data[0] if part[0]])
+            return translated if translated.strip() else text
+    except Exception as e:
+        print(f"Translation error ({target_lang}): {e}")
         return text
 
 def fetch_english_news(query):
@@ -61,7 +65,10 @@ def fetch_english_news(query):
                 source = source_el.text if source_el is not None else "Tech News"
 
                 lower_title = title.lower()
-                if any(bad_word in lower_title for bad_word in BLOCKED_WORDS):
+                lower_source = source.lower()
+                if any(bad in lower_title or bad in lower_source for bad in BLOCKED_WORDS):
+                    continue
+                if len(title) > 150:
                     continue
 
                 articles.append({
