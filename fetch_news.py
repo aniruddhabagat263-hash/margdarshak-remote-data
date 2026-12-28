@@ -1,10 +1,12 @@
 import json
 import os
+import re
 import time
+import html
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 # 1. तुमच्या अ‍ॅपमधील (domainLabels) तंतोतंत 16 IDs आणि स्वच्छ कीवर्ड्स
 PATHS = {
@@ -34,10 +36,20 @@ BLOCKED_WORDS = [
 ]
 
 RSS_BASE = "https://news." + "google.com" + "/rss/search?q="
+IST = timezone(timedelta(hours=5, minutes=30))
+
+def clean_html(raw_html):
+    if not raw_html:
+        return ""
+    unescaped = html.unescape(raw_html)
+    clean_text = re.sub(r'<[^>]+>', ' ', unescaped)
+    clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+    return clean_text[:180] + "..." if len(clean_text) > 180 else clean_text
 
 def translate_text(text, target_lang):
+    if not text:
+        return ""
     encoded = urllib.parse.quote(text)
-    # 1. प्राथमिक मोफत API (MyMemory - कधीही ब्लॉक होत नाही)
     try:
         m_host = "api.mymemory." + "translated.net"
         url1 = f"https://{m_host}/get?q={encoded}&langpair=en|{target_lang}"
@@ -50,7 +62,6 @@ def translate_text(text, target_lang):
     except Exception:
         pass
 
-    # 2. बॅकअप API (Google GTX)
     try:
         t_host = "translate." + "googleapis.com"
         url2 = f"https://{t_host}/translate_a/single?client=gtx&sl=en&tl={target_lang}&dt=t&q={encoded}"
@@ -77,6 +88,7 @@ def fetch_english_news(query):
             for item in root.findall('.//item'):
                 title = item.find('title').text if item.find('title') is not None else ""
                 link = item.find('link').text if item.find('link') is not None else ""
+                desc_raw = item.find('description').text if item.find('description') is not None else ""
                 source_el = item.find('source')
                 source = source_el.text if source_el is not None else "Tech News"
 
@@ -87,8 +99,13 @@ def fetch_english_news(query):
                 if len(title) > 150:
                     continue
 
+                summary = clean_html(desc_raw)
+                if not summary or summary.lower() in lower_title:
+                    summary = f"Latest career & industry update in {source}."
+
                 articles.append({
                     "title_en": title,
+                    "summary_en": summary,
                     "link": link,
                     "source": source
                 })
@@ -98,12 +115,13 @@ def fetch_english_news(query):
         print(f"Error fetching {query}: {e}")
     return articles
 
-def build_article(title, link, source):
+def build_article(title, summary, link, source):
     return {
         "title": title,
+        "summary": summary,
         "link": link,
         "source": source,
-        "date": datetime.now(timezone.utc).strftime("%d %b %Y")
+        "date": datetime.now(IST).strftime("%d %b %Y")
     }
 
 def main():
@@ -116,14 +134,19 @@ def main():
         
         for item in items:
             en_title = item["title_en"]
+            en_sum = item["summary_en"]
+
             mr_title = translate_text(en_title, 'mr')
+            mr_sum = translate_text(en_sum, 'mr')
             time.sleep(0.2)
+
             hi_title = translate_text(en_title, 'hi')
+            hi_sum = translate_text(en_sum, 'hi')
             time.sleep(0.2)
             
-            en_items.append(build_article(en_title, item["link"], item["source"]))
-            mr_items.append(build_article(mr_title, item["link"], item["source"]))
-            hi_items.append(build_article(hi_title, item["link"], item["source"]))
+            en_items.append(build_article(en_title, en_sum, item["link"], item["source"]))
+            mr_items.append(build_article(mr_title, mr_sum, item["link"], item["source"]))
+            hi_items.append(build_article(hi_title, hi_sum, item["link"], item["source"]))
             total_count += 1
             
         paths_output[path_key] = {
@@ -134,13 +157,14 @@ def main():
 
     if total_count > 0:
         os.makedirs("data", exist_ok=True)
+        now_ist = datetime.now(IST)
         output = {
-            "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+            "last_updated": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
             "paths": paths_output
         }
         with open("data/news.json", "w", encoding="utf-8") as f:
             json.dump(output, f, ensure_ascii=False, indent=2)
-        print(f"Successfully updated {total_count} articles across 16 paths in all 3 languages!")
+        print(f"Successfully updated {total_count} articles with summaries!")
 
 if __name__ == "__main__":
     main()
