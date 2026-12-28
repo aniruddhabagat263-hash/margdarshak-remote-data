@@ -1,5 +1,6 @@
 import json
 import os
+import time
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -25,7 +26,7 @@ PATHS = {
     "food_tech_hospitality": "Food technology OR cloud kitchen OR hospitality India"
 }
 
-# 2. Facebook पोस्ट्स, हॅशटॅग्स आणि अनावश्यक बातम्या रोखण्यासाठी Blocklist
+# 2. स्पॅम रोखण्यासाठी Blocklist
 BLOCKED_WORDS = [
     "cricket", "ipl", "bollywood", "actor", "actress", "murder", 
     "accident", "instagram", "facebook", "youtube", "rashi", 
@@ -35,19 +36,34 @@ BLOCKED_WORDS = [
 RSS_BASE = "https://news." + "google.com" + "/rss/search?q="
 
 def translate_text(text, target_lang):
+    encoded = urllib.parse.quote(text)
+    # 1. प्राथमिक मोफत API (MyMemory - कधीही ब्लॉक होत नाही)
     try:
-        encoded = urllib.parse.quote(text)
+        m_host = "api.mymemory." + "translated.net"
+        url1 = f"https://{m_host}/get?q={encoded}&langpair=en|{target_lang}"
+        req1 = urllib.request.Request(url1, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req1, timeout=10) as res1:
+            data1 = json.loads(res1.read().decode('utf-8'))
+            translated1 = data1.get("responseData", {}).get("translatedText", "")
+            if translated1 and translated1.lower() != text.lower() and "MYMEMORY WARNING" not in translated1.upper():
+                return translated1.strip()
+    except Exception:
+        pass
+
+    # 2. बॅकअप API (Google GTX)
+    try:
         t_host = "translate." + "googleapis.com"
-        url = f"https://{t_host}/translate_a/single?client=gtx&sl=en&tl={target_lang}&dt=t&q={encoded}"
-        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req, timeout=10) as res:
-            raw = res.read().decode('utf-8')
-            data = json.loads(raw)
-            translated = "".join([part[0] for part in data[0] if part[0]])
-            return translated if translated.strip() else text
-    except Exception as e:
-        print(f"Translation error ({target_lang}): {e}")
-        return text
+        url2 = f"https://{t_host}/translate_a/single?client=gtx&sl=en&tl={target_lang}&dt=t&q={encoded}"
+        req2 = urllib.request.Request(url2, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
+        with urllib.request.urlopen(req2, timeout=10) as res2:
+            data2 = json.loads(res2.read().decode('utf-8'))
+            translated2 = "".join([part[0] for part in data2[0] if part[0]])
+            if translated2.strip():
+                return translated2.strip()
+    except Exception:
+        pass
+
+    return text
 
 def fetch_english_news(query):
     encoded_query = urllib.parse.quote(query)
@@ -101,7 +117,9 @@ def main():
         for item in items:
             en_title = item["title_en"]
             mr_title = translate_text(en_title, 'mr')
+            time.sleep(0.2)
             hi_title = translate_text(en_title, 'hi')
+            time.sleep(0.2)
             
             en_items.append(build_article(en_title, item["link"], item["source"]))
             mr_items.append(build_article(mr_title, item["link"], item["source"]))
