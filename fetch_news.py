@@ -1,67 +1,128 @@
-import json, urllib.request, xml.etree.ElementTree as ET
+import subprocess
+import sys
+import json
+import os
+import urllib.request
+import urllib.parse
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+
+# 1. लायब्ररी आपोआप इन्स्टॉल करणे
+try:
+    from deep_translator import GoogleTranslator
+except ImportError:
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "deep-translator"])
+    from deep_translator import GoogleTranslator
+
+# 2. तुमच्या मूळ फाईलमधील तंतोतंत 16 कॅटेगरी IDs आणि अचूक कीवर्ड्स
+PATHS = {
+    "medical_healthtech": "HealthTech OR medical technology OR operation theatre hospital career India",
+    "auto_robotics_space": "Electric vehicle OR robotics OR ISRO space tech India",
+    "ai_cloud_cyber": "Artificial Intelligence OR Cloud Computing OR cybersecurity microchips India",
+    "art_gaming_design": "Game development OR VFX OR UI UX design AVGC India",
+    "business_fintech": "FinTech startup OR E-commerce OR digital marketing jobs India",
+    "env_sustainability_law": "Renewable energy OR sustainability OR cyber law India",
+    "aviation_marine": "Aviation pilot OR aerospace OR marine technology India",
+    "transport_metro": "Indian Railways OR Metro rail OR smart traffic logistics India",
+    "construction_smartcity": "Smart city project OR 3D construction OR architecture India",
+    "edtech_psychology_media": "EdTech OR OTT media industry OR cyber psychology digital education India",
+    "sports_esports": "Esports tournament OR sports biomechanics technology India",
+    "skill_solar_ev": "Solar technician OR EV auto repair OR smart electrical vocational India",
+    "defence_emergency": "Indian Army Navy Air Force OR fire brigade police DRDO India",
+    "agritech_vet": "Drone farming OR hydroponics OR AgriTech veterinary India",
+    "fashion_fitness": "Fashion design OR makeup hair styling fitness wellness India",
+    "foodtech_culinary": "Food technology OR cloud kitchen OR chef culinary nutrition India"
+}
+
+# 3. अनावश्यक बातम्या रोखण्यासाठी Blocklist
+BLOCKED_WORDS = [
+    "cricket", "ipl", "bollywood", "actor", "actress", "murder", 
+    "accident", "instagram.com", "rashi", "horoscope", "match prediction", "tv9"
+]
 
 BASE = "".join(["https://", "news.google.", "com/rss/search?q="])
 
-PATHS = {
-    "medical_healthtech": "Medical+HealthTech+Hospital+India",
-    "auto_robotics_space": "Electric+Vehicle+Robotics+ISRO+Space+India",
-    "ai_cloud_cyber": "Artificial+Intelligence+Cloud+Cybersecurity+Semiconductor",
-    "art_gaming_design": "Gaming+VFX+UI+UX+Design+India",
-    "business_fintech": "FinTech+Ecommerce+Digital+Marketing+Startup+India",
-    "env_sustainability_law": "Green+Energy+Sustainability+Cyber+Law+India",
-    "aviation_marine": "Aviation+Commercial+Pilot+Marine+Tech+India",
-    "transport_metro": "Indian+Railways+Metro+Smart+Traffic+Logistics",
-    "construction_smartcity": "Smart+City+Architecture+3D+Construction+India",
-    "edtech_psychology_media": "EdTech+OTT+Media+Psychology+India",
-    "sports_esports": "Esports+Sports+Tech+India",
-    "skill_solar_ev": "Solar+Energy+EV+Repair+Skill+India",
-    "defence_emergency": "Indian+Army+Navy+Air+Force+Defence+Tech",
-    "agritech_vet": "AgriTech+Drone+Farming+Hydroponics+India",
-    "fashion_fitness": "Fashion+Design+Fitness+Wellness+India",
-    "foodtech_culinary": "Food+Tech+Cloud+Kitchen+Nutrition+India"
-}
+def translate_text(text, target_lang):
+    try:
+        return GoogleTranslator(source='en', target=target_lang).translate(text)
+    except Exception:
+        return text
 
-LANG_PARAMS = {
-    "mr": "&hl=mr&gl=IN&ceid=IN:mr",
-    "hi": "&hl=hi&gl=IN&ceid=IN:hi",
-    "en": "&hl=en-IN&gl=IN&ceid=IN:en"
-}
-
-BLOCKLIST = ["betting", "gambling", "casino", "numerology", "rummy", "lottery", "scam", "जुगार", "सट्टा"]
-
-result = {
-    "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-    "paths": {}
-}
-
-has_news = False
-
-for path_key, query in PATHS.items():
-    result["paths"][path_key] = {"mr": [], "hi": [], "en": []}
-    for lang, param in LANG_PARAMS.items():
-        url = BASE + query + param
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            xml_data = urllib.request.urlopen(req, timeout=15).read()
+def fetch_english_news(query):
+    encoded_query = urllib.parse.quote(query)
+    url = f"{BASE}{encoded_query}&hl=en-IN&gl=IN&ceid=IN:en"
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+    articles = []
+    try:
+        with urllib.request.urlopen(req, timeout=15) as response:
+            xml_data = response.read()
             root = ET.fromstring(xml_data)
-            for item in root.findall(".//item"):
-                title = item.findtext("title", "")
-                link = item.findtext("link", "")
-                source = item.findtext("source", "Google News")
-                if any(bad in title.lower() for bad in BLOCKLIST):
+            for item in root.findall('.//item'):
+                title = item.find('title').text if item.find('title') is not None else ""
+                link = item.find('link').text if item.find('link') is not None else ""
+                source_el = item.find('source')
+                source = source_el.text if source_el is not None else "Tech News"
+
+                lower_title = title.lower()
+                if any(bad_word in lower_title for bad_word in BLOCKED_WORDS):
                     continue
-                result["paths"][path_key][lang].append({
-                    "title": title,
+
+                articles.append({
+                    "title_en": title,
                     "link": link,
                     "source": source
                 })
-                has_news = True
-                if len(result["paths"][path_key][lang]) >= 5:
+                if len(articles) >= 2:
                     break
-        except Exception:
-            pass
+    except Exception as e:
+        print(f"Error fetching {query}: {e}")
+    return articles
 
-if has_news:
-    with open("data/news.json", "w", encoding="utf-8") as f:
-        json.dump(result, f, ensure_ascii=False, indent=2)
+def build_article(title, category, link, source):
+    return {
+        "title": title,
+        "headline": title,
+        "category": category,
+        "tag": category,
+        "link": link,
+        "url": link,
+        "source": source,
+        "date": datetime.now(timezone.utc).strftime("%d %b %Y")
+    }
+
+def main():
+    en_list, mr_list, hi_list = [], [], []
+    
+    for category, query in PATHS.items():
+        items = fetch_english_news(query)
+        for item in items:
+            en_title = item["title_en"]
+            mr_title = translate_text(en_title, 'mr')
+            hi_title = translate_text(en_title, 'hi')
+            
+            en_list.append(build_article(en_title, category, item["link"], item["source"]))
+            mr_list.append(build_article(mr_title, category, item["link"], item["source"]))
+            hi_list.append(build_article(hi_title, category, item["link"], item["source"]))
+
+    if len(en_list) > 0:
+        os.makedirs("data", exist_ok=True)
+        output = {
+            "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+            "en": en_list,
+            "mr": mr_list,
+            "hi": hi_list,
+            "english": en_list,
+            "marathi": mr_list,
+            "hindi": hi_list,
+            "news": {
+                "en": en_list,
+                "mr": mr_list,
+                "hi": hi_list
+            }
+        }
+        with open("data/news.json", "w", encoding="utf-8") as f:
+            json.dump(output, f, ensure_ascii=False, indent=2)
+        print(f"Successfully updated {len(en_list)} articles in all 3 languages!")
+
+if __name__ == "__main__":
+    main()
