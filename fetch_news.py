@@ -5,24 +5,24 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-# 1. तुमच्या अ‍ॅपमधील मूळ 16 कॅटेगरी IDs आणि त्यांचे अचूक कीवर्ड्स
+# 1. तुमच्या अ‍ॅपमधील (_domains) तंतोतंत 16 कॅटेगरी नावे आणि त्यांचे अचूक कीवर्ड्स
 PATHS = {
-    "medical_healthtech": "HealthTech OR medical technology OR operation theatre hospital career India",
-    "auto_robotics_space": "Electric vehicle OR robotics OR ISRO space tech India",
-    "ai_cloud_cyber": "Artificial Intelligence OR Cloud Computing OR cybersecurity microchips India",
-    "art_gaming_design": "Game development OR VFX OR UI UX design AVGC India",
-    "business_fintech": "FinTech startup OR E-commerce OR digital marketing jobs India",
-    "env_sustainability_law": "Renewable energy OR sustainability OR cyber law India",
-    "aviation_marine": "Aviation pilot OR aerospace OR marine technology India",
-    "transport_metro": "Indian Railways OR Metro rail OR smart traffic logistics India",
-    "construction_smartcity": "Smart city project OR 3D construction OR architecture India",
-    "edtech_psychology_media": "EdTech OR OTT media industry OR cyber psychology digital education India",
-    "sports_esports": "Esports tournament OR sports biomechanics technology India",
-    "skill_solar_ev": "Solar technician OR EV auto repair OR smart electrical vocational India",
-    "defence_emergency": "Indian Army Navy Air Force OR fire brigade police DRDO India",
-    "agritech_vet": "Drone farming OR hydroponics OR AgriTech veterinary India",
-    "fashion_fitness": "Fashion design OR makeup hair styling fitness wellness India",
-    "foodtech_culinary": "Food technology OR cloud kitchen OR chef culinary nutrition India"
+    "AI & Cloud": "Artificial Intelligence OR Cloud Computing OR cybersecurity microchips India",
+    "Health-Tech": "HealthTech OR medical technology OR operation theatre hospital career India",
+    "EV & Space": "Electric vehicle OR robotics OR ISRO space tech India",
+    "Gaming & VFX": "Game development OR VFX OR UI UX design AVGC India",
+    "FinTech": "FinTech startup OR E-commerce OR digital marketing jobs India",
+    "Green Energy": "Renewable energy OR sustainability OR cyber law India",
+    "Aviation": "Aviation pilot OR aerospace OR marine technology India",
+    "Smart Transport": "Indian Railways OR Metro rail OR smart traffic logistics India",
+    "Smart Cities": "Smart city project OR 3D construction OR architecture India",
+    "EdTech & Media": "EdTech OR OTT media industry OR cyber psychology digital education India",
+    "E-Sports": "Esports tournament OR sports biomechanics technology India",
+    "Solar & Auto": "Solar technician OR EV auto repair OR smart electrical vocational India",
+    "Defence": "Indian Army Navy Air Force OR fire brigade police DRDO India",
+    "Agri & Vet-Tech": "Drone farming OR hydroponics OR AgriTech veterinary India",
+    "Fashion-Tech": "Fashion design OR makeup hair styling fitness wellness India",
+    "Food-Tech": "Food technology OR cloud kitchen OR chef culinary nutrition India"
 }
 
 # 2. अनावश्यक बातम्या रोखण्यासाठी Blocklist
@@ -80,6 +80,7 @@ def build_article(title, category, link, source):
         "title": title,
         "headline": title,
         "category": category,
+        "domain": category,
         "tag": category,
         "link": link,
         "url": link,
