@@ -1,5 +1,3 @@
-import subprocess
-import sys
 import json
 import os
 import urllib.request
@@ -7,14 +5,7 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-# 1. लायब्ररी आपोआप इन्स्टॉल करणे
-try:
-    from deep_translator import GoogleTranslator
-except ImportError:
-    subprocess.check_call([sys.executable, "-m", "pip", "install", "deep-translator"])
-    from deep_translator import GoogleTranslator
-
-# 2. तुमच्या मूळ फाईलमधील तंतोतंत 16 कॅटेगरी IDs आणि अचूक कीवर्ड्स
+# 1. तुमच्या अ‍ॅपमधील मूळ 16 कॅटेगरी IDs आणि त्यांचे अचूक कीवर्ड्स
 PATHS = {
     "medical_healthtech": "HealthTech OR medical technology OR operation theatre hospital career India",
     "auto_robotics_space": "Electric vehicle OR robotics OR ISRO space tech India",
@@ -34,23 +25,29 @@ PATHS = {
     "foodtech_culinary": "Food technology OR cloud kitchen OR chef culinary nutrition India"
 }
 
-# 3. अनावश्यक बातम्या रोखण्यासाठी Blocklist
+# 2. अनावश्यक बातम्या रोखण्यासाठी Blocklist
 BLOCKED_WORDS = [
     "cricket", "ipl", "bollywood", "actor", "actress", "murder", 
     "accident", "instagram.com", "rashi", "horoscope", "match prediction", "tv9"
 ]
 
-BASE = "".join(["https://", "news.google.", "com/rss/search?q="])
+RSS_BASE = "".join(["https://", "news.google.", "com/rss/search?q="])
+TRANS_BASE = "".join(["https://", "translate.googleapis.", "com/translate_a/single?client=gtx&sl=en&dt=t"])
 
 def translate_text(text, target_lang):
     try:
-        return GoogleTranslator(source='en', target=target_lang).translate(text)
+        encoded = urllib.parse.quote(text)
+        url = f"{TRANS_BASE}&tl={target_lang}&q={encoded}"
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=10) as res:
+            data = json.loads(res.read().decode('utf-8'))
+            return "".join([part[0] for part in data[0] if part[0]])
     except Exception:
         return text
 
 def fetch_english_news(query):
     encoded_query = urllib.parse.quote(query)
-    url = f"{BASE}{encoded_query}&hl=en-IN&gl=IN&ceid=IN:en"
+    url = f"{RSS_BASE}{encoded_query}&hl=en-IN&gl=IN&ceid=IN:en"
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     articles = []
     try:
