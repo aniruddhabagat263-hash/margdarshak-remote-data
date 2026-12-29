@@ -1,9 +1,10 @@
 import os
 import json
 import urllib.request
+import urllib.error
 from datetime import datetime
 
-API_KEY = os.environ.get("GEMINI_API_KEY")
+API_KEY = str(os.environ.get("GEMINI_API_KEY", "")).strip()
 
 CAREER_DOMAINS = [
     {"id": 1, "name": "Medical & Health-Tech"},
@@ -23,6 +24,28 @@ CAREER_DOMAINS = [
     {"id": 15, "name": "Fashion Design, Makeup, Hair Styling & Fitness"},
     {"id": 16, "name": "Chef, Cloud Kitchen, Food Technology & Cinema"}
 ]
+
+def call_gemini(prompt):
+    models = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]
+    host = "generativelanguage" + ".googleapis.com"
+    payload = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json"}
+    }).encode("utf-8")
+
+    last_err = None
+    for model in models:
+        url = f"https://{host}/v1beta/models/{model}:generateContent?key={API_KEY}"
+        req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as response:
+                result = json.loads(response.read().decode("utf-8"))
+                return result["candidates"][0]["content"]["parts"][0]["text"]
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            print(f"Model {model} failed with {e.code}: {err_body}")
+            last_err = e
+    raise last_err
 
 def generate_all_quests():
     prompt = f"""
@@ -46,20 +69,8 @@ def generate_all_quests():
     }}
     """
 
-    host = "generativelanguage" + ".googleapis.com"
-    path = "/v1beta/models/gemini-2.5-flash:generateContent?key="
-    full_url = "https://" + host + path + str(API_KEY)
-
-    payload = json.dumps({
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json"}
-    }).encode("utf-8")
-
-    req = urllib.request.Request(full_url, data=payload, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as response:
-        result = json.loads(response.read().decode("utf-8"))
-        text_output = result["candidates"][0]["content"]["parts"][0]["text"]
-        quests_data = json.loads(text_output)
+    text_output = call_gemini(prompt)
+    quests_data = json.loads(text_output)
 
     final_output = {
         "updated_date": datetime.utcnow().strftime("%Y-%m-%d"),
