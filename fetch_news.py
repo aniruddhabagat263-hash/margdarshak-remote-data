@@ -129,7 +129,7 @@ def main():
     total_count = 0
     
     for path_key, query in PATHS.items():
-        items = fetch_english_news(query)
+        items = fetch_english_news(f"{query} when:3d")
         en_items, mr_items, hi_items = [], [], []
         
         for item in items:
