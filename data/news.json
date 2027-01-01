@@ -1,102 +1,57 @@
 {
-  "last_updated": "01 Jan 2027, 12:17 PM IST",
+  "last_updated": "01 Jan 2027, 06:03 PM IST",
   "paths": {
     "medical_healthtech": {
-      "en": [
-        {
-          "title": "Health and Education as Engines of Employment Generation - Drishti IAS",
-          "summary": "Health and Education as Engines of Employment Generation Drishti IAS",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZTJFcXBRVUFOM1JtTFB5MEpHeXVIRnhnNkJORmtHUXE4TFdkZ1BnM3lfeTIyZjZkUEpYQ2tDUVlPbVJqTnFmUWFYWTBBMWlROTloTFFnSnBfLXROdU1QX3daSzktNzhpYy1NcDRqMmRlNDh1SGVjN3E5UGlYQUtYZnkwRFdCSXZ2ZFAzZ2VXdVFxcC1ielZwQV81Z2RtMVluV05raklOVGFmelF2TGxyWFlKNENkT2Yt?oc=5",
-          "source": "Drishti IAS",
-          "date": "01 Jan 2027"
-        },
-        {
-          "title": "SS Innovations Announces ₹1,000 Crore investment to Strengthen India’s MedTech Ecosystem in Surgical Robotics - Ahmedabad Mirror",
-          "summary": "SS Innovations Announces ₹1,000 Crore investment to Strengthen India’s MedTech Ecosystem in Surgical Robotics Ahmedabad Mirror",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdXg4RW1WUk03MVlmT1VLaUtpd2xCT0syYzBqZUdKVlBMbDRhNzB5YllFYl9FTWVnUVpJVGRLa3l2RUUtVUR1RmlhcUtOZk1hYkVibzRnTHFIVkhUb0F4SGtUVk9zbEplbkFTR2dIRi11TFB6MjhRWHNjZXZHWDhsOVRlOFNTODk4NVlrQjU5cHdOM1lRd3NTdjNKTWh5Y1p5UXpoQ21ISkFKblJLRE9VMW5HYjFjOW1zRndmdjVuLUZVVXNpeEJ0M3dXWDJtTkhRY2ZCRWwtR2RMYkRJNU91QXg4dG15NGs?oc=5",
-          "source": "Ahmedabad Mirror",
-          "date": "01 Jan 2027"
-        }
-      ],
-      "mr": [
-        {
-          "title": "आरोग्य आणि शिक्षण ही रोजगार निर्मितीची इंजिने - दृष्टी आयएएस",
-          "summary": "रोजगार निर्मितीचे इंजिन म्हणून आरोग्य आणि शिक्षण - दृष्टी आयएएस",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZTJFcXBRVUFOM1JtTFB5MEpHeXVIRnhnNkJORmtHUXE4TFdkZ1BnM3lfeTIyZjZkUEpYQ2tDUVlPbVJqTnFmUWFYWTBBMWlROTloTFFnSnBfLXROdU1QX3daSzktNzhpYy1NcDRqMmRlNDh1SGVjN3E5UGlYQUtYZnkwRFdCSXZ2ZFAzZ2VXdVFxcC1ielZwQV81Z2RtMVluV05raklOVGFmelF2TGxyWFlKNENkT2Yt?oc=5",
-          "source": "Drishti IAS",
-          "date": "01 Jan 2027"
-        },
-        {
-          "title": "एसएस इनोवेशन्सने सर्जिकल रोबोटिक्समध्ये भारताची मेडटेक इकोसिस्टम मजबूत करण्यासाठी ₹1,000 कोटींच्या गुंतवणुकीची घोषणा केली - अहमदाबाद मिरर",
-          "summary": "एसएस इनोवेशन्सने भारताची मेडटेक इकोसिस्टम मजबूत करण्यासाठी ₹1,000 कोटींच्या गुंतवणुकीची घोषणा केली सर्जिकल रोबोटिक्स अहमदाबाद मिरर",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdXg4RW1WUk03MVlmT1VLaUtpd2xCT0syYzBqZUdKVlBMbDRhNzB5YllFYl9FTWVnUVpJVGRLa3l2RUUtVUR1RmlhcUtOZk1hYkVibzRnTHFIVkhUb0F4SGtUVk9zbEplbkFTR2dIRi11TFB6MjhRWHNjZXZHWDhsOVRlOFNTODk4NVlrQjU5cHdOM1lRd3NTdjNKTWh5Y1p5UXpoQ21ISkFKblJLRE9VMW5HYjFjOW1zRndmdjVuLUZVVXNpeEJ0M3dXWDJtTkhRY2ZCRWwtR2RMYkRJNU91QXg4dG15NGs?oc=5",
-          "source": "Ahmedabad Mirror",
-          "date": "01 Jan 2027"
-        }
-      ],
-      "hi": [
-        {
-          "title": "रोजगार सृजन के इंजन के रूप में स्वास्थ्य और शिक्षा - दृष्टि आईएएस",
-          "summary": "रोजगार सृजन के इंजन के रूप में स्वास्थ्य और शिक्षा - दृष्टि आईएएस",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZTJFcXBRVUFOM1JtTFB5MEpHeXVIRnhnNkJORmtHUXE4TFdkZ1BnM3lfeTIyZjZkUEpYQ2tDUVlPbVJqTnFmUWFYWTBBMWlROTloTFFnSnBfLXROdU1QX3daSzktNzhpYy1NcDRqMmRlNDh1SGVjN3E5UGlYQUtYZnkwRFdCSXZ2ZFAzZ2VXdVFxcC1ielZwQV81Z2RtMVluV05raklOVGFmelF2TGxyWFlKNENkT2Yt?oc=5",
-          "source": "Drishti IAS",
-          "date": "01 Jan 2027"
-        },
-        {
-          "title": "SS इनोवेशंस ने सर्जिकल रोबोटिक्स के क्षेत्र में भारत के मेडटेक इकोसिस्टम को मज़बूत बनाने के लिए ₹1,000 करोड़ के निवेश की घोषणा की - अहमदाबाद मिरर",
-          "summary": "SS इनोवेशन्स ने भारत के मेडटेक इकोसिस्टम को मज़बूत बनाने के लिए ₹1,000 करोड़ के निवेश की घोषणा की सर्जिकल रोबोटिक्स अहमदाबाद मिरर",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdXg4RW1WUk03MVlmT1VLaUtpd2xCT0syYzBqZUdKVlBMbDRhNzB5YllFYl9FTWVnUVpJVGRLa3l2RUUtVUR1RmlhcUtOZk1hYkVibzRnTHFIVkhUb0F4SGtUVk9zbEplbkFTR2dIRi11TFB6MjhRWHNjZXZHWDhsOVRlOFNTODk4NVlrQjU5cHdOM1lRd3NTdjNKTWh5Y1p5UXpoQ21ISkFKblJLRE9VMW5HYjFjOW1zRndmdjVuLUZVVXNpeEJ0M3dXWDJtTkhRY2ZCRWwtR2RMYkRJNU91QXg4dG15NGs?oc=5",
-          "source": "Ahmedabad Mirror",
-          "date": "01 Jan 2027"
-        }
-      ]
+      "en": [],
+      "mr": [],
+      "hi": []
     },
     "auto_robotics_space": {
       "en": [
         {
-          "title": "Kia India Sales Report 2026 - Seltos and Sonet Highest-Ever Annual Sales - CarLelo",
-          "summary": "Kia India Sales Report 2026 - Seltos and Sonet Highest-Ever Annual Sales CarLelo",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0dBRkJNM1R6bUN3RDlEb0xyMHpGcWpLQU5JVXk3cFJqb1JiNGhyeExUVHJ4SkQ2dkNzS2Zqb3I2RVhxZ0c3VjJ3TWc3Z0x4VmpKSTN3c0Z1VFFmdjV0U21HcXJ2UTQ4U2ExZHVuTXBiakhaclZFTWhrWnlrVVJoOEhaRktETTlMR3R4a1lyaE1wM2g0aENzeC0xQlB1Qktw?oc=5",
-          "source": "CarLelo",
+          "title": "MG Motor India Achieves Record December 2026 Sales of 10,028 Units, Up 54% - FlipItMoney",
+          "summary": "MG Motor India Achieves Record December 2026 Sales of 10,028 Units, Up 54% FlipItMoney",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclNEdnB6WjRoOVdzM3BjeXZHQjFtOGphTjFsUllEc2xlOUs5NW82OFIxSEV1ckhKNkVxZjFfZ2JadVdEUFF2LTVNUUZSZmR3RGo3MWFxQ3dHTnVBOXh6MjJ4dzhqQzdiUWdxVXZONlBsRDFKM2hhcDMwakpOQ3RweWRfOGtQVTB0azU3bTlqYzhLcFhjTUg1RDIzR0tsb1k?oc=5",
+          "source": "FlipItMoney",
           "date": "01 Jan 2027"
         },
         {
-          "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026 - Inc42",
-          "summary": "From 3one4 To Antler: Who Backed The Most Startups In 2026 Inc42",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWFdJOGhJdldHbkdVTG9yaklVQVVQSnNBZDZyWVBnd2tmeDNYNmdOX2o3a29HMFVkcDluTGJEWEw5X1paNDc2SXBIQmNPSzZ0QnktRm1PUnVwMTlsN1JCY2FpVkhVMUpVWVVkaHk2N3ZoSC1ZNzNhWGZtZnJBYnRiVVVxbThQYmpR?oc=5",
-          "source": "Inc42",
+          "title": "Beyond Robot Soldiers: India’s Military Robotics Challenge - orfonline.org",
+          "summary": "Beyond Robot Soldiers: India’s Military Robotics Challenge orfonline.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORUoyZmFSUVdFeTZrYVRCYnYycldfdWRKNWFaYzkwUlktRlExZGNSdWRCMGd4OFdRM2ZaNWg2Z2dmdG1icnFDRldYNjhhZXpUWDB2N3NxeXN0aDN1WVk4RTFncmFJQmY0MnpYV3Z5SWpOVV91ODMyZUdXMEFjbmUxdl9MeVh4SUFmdHRLZTJsbTZfSnlyTmxCaUQ1VnI?oc=5",
+          "source": "orfonline.org",
           "date": "01 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "किया इंडिया सेल्स रिपोर्ट 2026 - सेल्टोस आणि सॉनेटची आतापर्यंतची सर्वाधिक वार्षिक विक्री - कारलेलो",
-          "summary": "किया इंडिया सेल्स रिपोर्ट 2026 - सेल्टोस आणि सॉनेटची आतापर्यंतची सर्वाधिक वार्षिक विक्री CarLelo",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0dBRkJNM1R6bUN3RDlEb0xyMHpGcWpLQU5JVXk3cFJqb1JiNGhyeExUVHJ4SkQ2dkNzS2Zqb3I2RVhxZ0c3VjJ3TWc3Z0x4VmpKSTN3c0Z1VFFmdjV0U21HcXJ2UTQ4U2ExZHVuTXBiakhaclZFTWhrWnlrVVJoOEhaRktETTlMR3R4a1lyaE1wM2g0aENzeC0xQlB1Qktw?oc=5",
-          "source": "CarLelo",
+          "title": "MG मोटर इंडियाने डिसेंबर 2026 मध्ये 10,028 युनिट्सची विक्रमी विक्री केली, 54% वाढ - FlipItMoney",
+          "summary": "MG मोटर इंडियाने डिसेंबर 2023 मध्ये 10,028 युनिट्सची विक्रमी विक्री केली, 54% वाढ FlipItMoney",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclNEdnB6WjRoOVdzM3BjeXZHQjFtOGphTjFsUllEc2xlOUs5NW82OFIxSEV1ckhKNkVxZjFfZ2JadVdEUFF2LTVNUUZSZmR3RGo3MWFxQ3dHTnVBOXh6MjJ4dzhqQzdiUWdxVXZONlBsRDFKM2hhcDMwakpOQ3RweWRfOGtQVTB0azU3bTlqYzhLcFhjTUg1RDIzR0tsb1k?oc=5",
+          "source": "FlipItMoney",
           "date": "01 Jan 2027"
         },
         {
-          "title": "3one4 पासून अँटलरपर्यंत: 2026 मध्ये सर्वाधिक स्टार्टअप्सना कोणी पाठिंबा दिला - Inc42",
-          "summary": "3one4 पासून अँटलरपर्यंत: 2026 मध्ये सर्वाधिक स्टार्टअप्सना कोणी पाठिंबा दिला Inc42",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWFdJOGhJdldHbkdVTG9yaklVQVVQSnNBZDZyWVBnd2tmeDNYNmdOX2o3a29HMFVkcDluTGJEWEw5X1paNDc2SXBIQmNPSzZ0QnktRm1PUnVwMTlsN1JCY2FpVkhVMUpVWVVkaHk2N3ZoSC1ZNzNhWGZtZnJBYnRiVVVxbThQYmpR?oc=5",
-          "source": "Inc42",
+          "title": "रोबोट सैनिकांच्या पलीकडे: भारताचे लष्करी रोबोटिक्स आव्हान - orfonline.org",
+          "summary": "रोबोट सैनिकांच्या पलीकडे: भारताचे लष्करी रोबोटिक्स आव्हान orfonline.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORUoyZmFSUVdFeTZrYVRCYnYycldfdWRKNWFaYzkwUlktRlExZGNSdWRCMGd4OFdRM2ZaNWg2Z2dmdG1icnFDRldYNjhhZXpUWDB2N3NxeXN0aDN1WVk4RTFncmFJQmY0MnpYV3Z5SWpOVV91ODMyZUdXMEFjbmUxdl9MeVh4SUFmdHRLZTJsbTZfSnlyTmxCaUQ1VnI?oc=5",
+          "source": "orfonline.org",
           "date": "01 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "किया इंडिया सेल्स रिपोर्ट 2026 - सेल्टोस और सॉनेट की अब तक की सबसे ज़्यादा वार्षिक बिक्री - CarLelo",
-          "summary": "किया इंडिया सेल्स रिपोर्ट 2026 - सेल्टोस और सॉनेट की अब तक की सबसे ज़्यादा वार्षिक बिक्री - कारलेलो",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0dBRkJNM1R6bUN3RDlEb0xyMHpGcWpLQU5JVXk3cFJqb1JiNGhyeExUVHJ4SkQ2dkNzS2Zqb3I2RVhxZ0c3VjJ3TWc3Z0x4VmpKSTN3c0Z1VFFmdjV0U21HcXJ2UTQ4U2ExZHVuTXBiakhaclZFTWhrWnlrVVJoOEhaRktETTlMR3R4a1lyaE1wM2g0aENzeC0xQlB1Qktw?oc=5",
-          "source": "CarLelo",
+          "title": "MG मोटर इंडिया ने दिसंबर 2023 में 10,028 यूनिट की रिकॉर्ड बिक्री हासिल की, जो 54% ज़्यादा है - FlipItMoney",
+          "summary": "MG मोटर इंडिया ने दिसंबर 2023 में 10,028 यूनिट की रिकॉर्ड बिक्री हासिल की, जो 54% ज़्यादा है FlipItMoney",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclNEdnB6WjRoOVdzM3BjeXZHQjFtOGphTjFsUllEc2xlOUs5NW82OFIxSEV1ckhKNkVxZjFfZ2JadVdEUFF2LTVNUUZSZmR3RGo3MWFxQ3dHTnVBOXh6MjJ4dzhqQzdiUWdxVXZONlBsRDFKM2hhcDMwakpOQ3RweWRfOGtQVTB0azU3bTlqYzhLcFhjTUg1RDIzR0tsb1k?oc=5",
+          "source": "FlipItMoney",
           "date": "01 Jan 2027"
         },
         {
-          "title": "3one4 से लेकर Antler तक: 2026 में सबसे ज़्यादा स्टार्टअप को किसने किया बैक - Inc42",
-          "summary": "3one4 से लेकर Antler तक: 2026 में किन-किन ने सबसे ज़्यादा स्टार्टअप को बैक किया Inc42",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWFdJOGhJdldHbkdVTG9yaklVQVVQSnNBZDZyWVBnd2tmeDNYNmdOX2o3a29HMFVkcDluTGJEWEw5X1paNDc2SXBIQmNPSzZ0QnktRm1PUnVwMTlsN1JCY2FpVkhVMUpVWVVkaHk2N3ZoSC1ZNzNhWGZtZnJBYnRiVVVxbThQYmpR?oc=5",
-          "source": "Inc42",
+          "title": "रोबोट सैनिकों से आगे: भारत की सैन्य रोबोटिक्स चुनौती - orfonline.org",
+          "summary": "रोबोट सैनिकों से आगे: भारत की सैन्य रोबोटिक्स चुनौती orfonline.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORUoyZmFSUVdFeTZrYVRCYnYycldfdWRKNWFaYzkwUlktRlExZGNSdWRCMGd4OFdRM2ZaNWg2Z2dmdG1icnFDRldYNjhhZXpUWDB2N3NxeXN0aDN1WVk4RTFncmFJQmY0MnpYV3Z5SWpOVV91ODMyZUdXMEFjbmUxdl9MeVh4SUFmdHRLZTJsbTZfSnlyTmxCaUQ1VnI?oc=5",
+          "source": "orfonline.org",
           "date": "01 Jan 2027"
         }
       ]
@@ -104,49 +59,49 @@
     "ai_cloud_cyber": {
       "en": [
         {
-          "title": "India cybersecurity market faces AI threats as financial sector attacks rise - ET Datacenters",
-          "summary": "India cybersecurity market faces AI threats as financial sector attacks rise ET Datacenters",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa1RPVEFLbTFXb1BlUlQzSU45bDgyU3E1X0YzOXkwRFBCeF81eUNkRmhvTHFCRl9CQlE4eGQ2RENTN3lXZzVRU29kZEx0alhMdEhqSHBuTEZqcnFWUktSck8zYnJZZ1hNX2VuUzBreDBzYkJyNHZqOGFfcWFWTG9lcVdTMmJDaDdxM0tSVmlmeDc2b0ZndjRzMUE1SDM5cDVGdHZ4X2huSkhIUnphcGNWb0Q1eWNDVkJqZFotSmMzaVgtTzFLMGZINWFYXzZ1cEFPSDJwNXpMYlB3eUtWQWNEWjA2UTJrUGtLdWItR2dYc9IB9AFBVV95cUxNV041a3h0ckQ0ZnZmemE3ZXpqa1dZNUU5ZUN6WFROdzFaX29QeU9RN0RBTURuc2sxVXZ1MmZ5OXJjaEg5YzBMRW83YU1BY0psU3pOdXNWdUVaOTZ5bVM4cVc4ZWdQX0RDcGRhYzV1RUN0TlVoTFZnd1JEZjE1Z3huOGlsZnFkanNQR0tlQWtmWndDbnVRcEtLZ1pQMXl0OEt5SzIxSVVFdUVYdE1VSVpmTlJmN19KbzBweHQ2Tk4tRzhzZ0lBS3FuUnc5ZmNwajVlc3JDYTBHSXU5MUVKQnI1bG5NZUxGQVVlVUhCVkp6Njl6cnhS?oc=5",
-          "source": "ET Datacenters",
+          "title": "AI could upend cybersecurity; online world will ‘never be the same again’: Ashwini Vaishnaw - DD India",
+          "summary": "AI could upend cybersecurity; online world will ‘never be the same again’: Ashwini Vaishnaw DD India",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZW1wUjBCdlI5ZXdNQzZWNkFzRXgwTkFSWnllVnZPV1dncXl2WTBVdWxDZHA4alVMM3N2SDZpeEZ3N0F2U0Jfc0xFR2RobzdFU1pNM293QWZzZHBCY0JtcS1RUGkzU0ZZQkFOS04yeWhWREM2ZlFtQWgwVW9ON29FNEpqbXNydGdHLTNDMTNfVU1VUkE3QnhKRDdvYVVySFp1UlBRRzFMaDJNQXRVS2pUN0pvSi1RaVNFcUE?oc=5",
+          "source": "DD India",
           "date": "01 Jan 2027"
         },
         {
-          "title": "AI competition in 2027 to hinge on cybersecurity, intellectual property and computing access: Debjani Ghosh - ANI News",
-          "summary": "AI competition in 2027 to hinge on cybersecurity, intellectual property and computing access: Debjani Ghosh ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNWNiZ2U4d0pwRUlIbHdraXNtUXNoQklEZEVWajVaWWdnbVhQUEZLU0JYUGloeHp4U3V3R2hyRmx0LXluX0U3NWZKdndWaE5mNGZWVl81YWw2WDVVN3RSNWpRcENISFBiTExCdGNEWllaRV8xSEd1MzVCbFB5OE1CYWJFOW56a3QtWGpxZXFGbmlXczkzNGNRUmRfczlxZkRfMUl6MDVseC05RzQxcXJSMWFTMkJMcFdGVFhUcVdsS29LVW1nQnowd3JBYjhqQl9GSmsyMnhwcFhHWjlDX0JCT0VxRWQ4ektCSFUyUnFn?oc=5",
-          "source": "ANI News",
+          "title": "AI could transform cybersecurity; online world will 'never be the same again': Ashwini Vaishnaw - Vartha Bharati",
+          "summary": "AI could transform cybersecurity; online world will 'never be the same again': Ashwini Vaishnaw Vartha Bharati",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZjE3TVJXMmtyc1RobjdfeHJVYkJLcGVwR2J6RWFFNWQ3SWRjZ1VqTUE5SV9JQkh6clhjZmI1QlFsSklZd0xlbFl6YmJWMi1YMzVCVE5nM3hYMGI2SC0yZHBhdzNZc1lVOFh1RmxDTGJnajZGRG01ZGJ6SUNGWHh4S3c1dnpxSWhlbThHTVlCU1NBbzJUOG1PdHpBeE1HSFZxWHFkcXhVeHROWXBGQ2YtM0Zfcm05MGNYNXRHYUtYZGotOFJpZ3JHRkRjZlRVdnRTSmNDTdIB2gFBVV95cUxQMnNEZnRTLTUwTTU4UkU3dmlNaWdrTnNaYWpYTkEtazhBbGg1bTNiTDFkR2poRGVuUXl3VWNzcjJHd0hTYUotZDhTTkxfNWFkbVlUSGU5YWFhbzlxQ2U5M29KQkt3dkw1cUNGYklyMmVDSkotclAwcWlfRHV2Q05DaHhON3oxbXpUakNGc0JTaXhrZy1FdlJyeUkxdXVLUlppalB4LTZlR0w4R21lZnFTLWZQeTh6aHhwcDh1VjJUamFDYVp3aEJaU3FRekU5M3pLYUllSi04T3ZJZw?oc=5",
+          "source": "Vartha Bharati",
           "date": "01 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "भारताची सायबर सुरक्षा बाजारपेठ AI च्या धमक्यांना तोंड देत आहे कारण वित्तीय क्षेत्रावरील हल्ले वाढत आहेत - ET डेटासेंटर्स",
-          "summary": "भारताच्या सायबर सुरक्षा बाजारपेठेला AI धोक्यांना सामोरे जावे लागत आहे कारण वित्तीय क्षेत्रावरील हल्ले वाढत आहेत ET डेटासेंटर्स",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa1RPVEFLbTFXb1BlUlQzSU45bDgyU3E1X0YzOXkwRFBCeF81eUNkRmhvTHFCRl9CQlE4eGQ2RENTN3lXZzVRU29kZEx0alhMdEhqSHBuTEZqcnFWUktSck8zYnJZZ1hNX2VuUzBreDBzYkJyNHZqOGFfcWFWTG9lcVdTMmJDaDdxM0tSVmlmeDc2b0ZndjRzMUE1SDM5cDVGdHZ4X2huSkhIUnphcGNWb0Q1eWNDVkJqZFotSmMzaVgtTzFLMGZINWFYXzZ1cEFPSDJwNXpMYlB3eUtWQWNEWjA2UTJrUGtLdWItR2dYc9IB9AFBVV95cUxNV041a3h0ckQ0ZnZmemE3ZXpqa1dZNUU5ZUN6WFROdzFaX29QeU9RN0RBTURuc2sxVXZ1MmZ5OXJjaEg5YzBMRW83YU1BY0psU3pOdXNWdUVaOTZ5bVM4cVc4ZWdQX0RDcGRhYzV1RUN0TlVoTFZnd1JEZjE1Z3huOGlsZnFkanNQR0tlQWtmWndDbnVRcEtLZ1pQMXl0OEt5SzIxSVVFdUVYdE1VSVpmTlJmN19KbzBweHQ2Tk4tRzhzZ0lBS3FuUnc5ZmNwajVlc3JDYTBHSXU5MUVKQnI1bG5NZUxGQVVlVUhCVkp6Njl6cnhS?oc=5",
-          "source": "ET Datacenters",
+          "title": "कृत्रिम बुद्धिमत्ता सायबरसुरक्षेला उलथून टाकू शकते; ऑनलाईन जग ‘पुन्हा कधीही पूर्वीसारखे राहणार नाही’: अश्विनी वैष्णव - डीडी इंडिया",
+          "summary": "AI सायबरसुरक्षेला उलथून टाकू शकते; ऑनलाईन जग 'पुन्हा कधीही पूर्वीसारखे राहणार नाही': अश्विनी वैष्णव डीडी इंडिया",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZW1wUjBCdlI5ZXdNQzZWNkFzRXgwTkFSWnllVnZPV1dncXl2WTBVdWxDZHA4alVMM3N2SDZpeEZ3N0F2U0Jfc0xFR2RobzdFU1pNM293QWZzZHBCY0JtcS1RUGkzU0ZZQkFOS04yeWhWREM2ZlFtQWgwVW9ON29FNEpqbXNydGdHLTNDMTNfVU1VUkE3QnhKRDdvYVVySFp1UlBRRzFMaDJNQXRVS2pUN0pvSi1RaVNFcUE?oc=5",
+          "source": "DD India",
           "date": "01 Jan 2027"
         },
         {
-          "title": "2027 मध्ये AI स्पर्धा सायबर सुरक्षा, बौद्धिक संपदा आणि संगणकीय प्रवेशावर अवलंबून असेल: देबजानी घोष - ANI News",
-          "summary": "2027 मध्ये AI स्पर्धा सायबर सुरक्षा, बौद्धिक संपदा आणि संगणकीय प्रवेशावर अवलंबून असेल: देबजानी घोष ANI न्यूज",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNWNiZ2U4d0pwRUlIbHdraXNtUXNoQklEZEVWajVaWWdnbVhQUEZLU0JYUGloeHp4U3V3R2hyRmx0LXluX0U3NWZKdndWaE5mNGZWVl81YWw2WDVVN3RSNWpRcENISFBiTExCdGNEWllaRV8xSEd1MzVCbFB5OE1CYWJFOW56a3QtWGpxZXFGbmlXczkzNGNRUmRfczlxZkRfMUl6MDVseC05RzQxcXJSMWFTMkJMcFdGVFhUcVdsS29LVW1nQnowd3JBYjhqQl9GSmsyMnhwcFhHWjlDX0JCT0VxRWQ4ektCSFUyUnFn?oc=5",
-          "source": "ANI News",
+          "title": "AI सायबरसुरक्षेमध्ये परिवर्तन घडवू शकते; ऑनलाईन जग 'पुन्हा कधीही पूर्वीसारखे राहणार नाही': अश्विनी वैष्णव - वर्ता भारती",
+          "summary": "AI सायबरसुरक्षेमध्ये परिवर्तन घडवू शकते; ऑनलाईन जग 'पुन्हा कधीही पूर्वीसारखे राहणार नाही': अश्विनी वैष्णव वार्ता भारती",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZjE3TVJXMmtyc1RobjdfeHJVYkJLcGVwR2J6RWFFNWQ3SWRjZ1VqTUE5SV9JQkh6clhjZmI1QlFsSklZd0xlbFl6YmJWMi1YMzVCVE5nM3hYMGI2SC0yZHBhdzNZc1lVOFh1RmxDTGJnajZGRG01ZGJ6SUNGWHh4S3c1dnpxSWhlbThHTVlCU1NBbzJUOG1PdHpBeE1HSFZxWHFkcXhVeHROWXBGQ2YtM0Zfcm05MGNYNXRHYUtYZGotOFJpZ3JHRkRjZlRVdnRTSmNDTdIB2gFBVV95cUxQMnNEZnRTLTUwTTU4UkU3dmlNaWdrTnNaYWpYTkEtazhBbGg1bTNiTDFkR2poRGVuUXl3VWNzcjJHd0hTYUotZDhTTkxfNWFkbVlUSGU5YWFhbzlxQ2U5M29KQkt3dkw1cUNGYklyMmVDSkotclAwcWlfRHV2Q05DaHhON3oxbXpUakNGc0JTaXhrZy1FdlJyeUkxdXVLUlppalB4LTZlR0w4R21lZnFTLWZQeTh6aHhwcDh1VjJUamFDYVp3aEJaU3FRekU5M3pLYUllSi04T3ZJZw?oc=5",
+          "source": "Vartha Bharati",
           "date": "01 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "फ़ाइनेंशियल सेक्टर पर हमलों में वृद्धि के साथ ही भारत के साइबर सुरक्षा बाज़ार को AI से जुड़े खतरों का सामना करना पड़ रहा है - ET Datacenters",
-          "summary": "भारत के साइबर सुरक्षा बाज़ार को AI से जुड़े खतरों का सामना करना पड़ रहा है, क्योंकि फ़ाइनेंशियल सेक्टर पर हमलों की संख्या बढ़ रही है ET डेटासेंटर्स",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa1RPVEFLbTFXb1BlUlQzSU45bDgyU3E1X0YzOXkwRFBCeF81eUNkRmhvTHFCRl9CQlE4eGQ2RENTN3lXZzVRU29kZEx0alhMdEhqSHBuTEZqcnFWUktSck8zYnJZZ1hNX2VuUzBreDBzYkJyNHZqOGFfcWFWTG9lcVdTMmJDaDdxM0tSVmlmeDc2b0ZndjRzMUE1SDM5cDVGdHZ4X2huSkhIUnphcGNWb0Q1eWNDVkJqZFotSmMzaVgtTzFLMGZINWFYXzZ1cEFPSDJwNXpMYlB3eUtWQWNEWjA2UTJrUGtLdWItR2dYc9IB9AFBVV95cUxNV041a3h0ckQ0ZnZmemE3ZXpqa1dZNUU5ZUN6WFROdzFaX29QeU9RN0RBTURuc2sxVXZ1MmZ5OXJjaEg5YzBMRW83YU1BY0psU3pOdXNWdUVaOTZ5bVM4cVc4ZWdQX0RDcGRhYzV1RUN0TlVoTFZnd1JEZjE1Z3huOGlsZnFkanNQR0tlQWtmWndDbnVRcEtLZ1pQMXl0OEt5SzIxSVVFdUVYdE1VSVpmTlJmN19KbzBweHQ2Tk4tRzhzZ0lBS3FuUnc5ZmNwajVlc3JDYTBHSXU5MUVKQnI1bG5NZUxGQVVlVUhCVkp6Njl6cnhS?oc=5",
-          "source": "ET Datacenters",
+          "title": "AI साइबर सुरक्षा को पूरी तरह बदल सकती है; ऑनलाइन दुनिया ‘फिर कभी पहले जैसी नहीं रहेगी’: अश्विनी वैष्णव - डीडी इंडिया",
+          "summary": "AI साइबर सुरक्षा को पूरी तरह बदल सकता है; ऑनलाइन दुनिया ‘फिर कभी पहले जैसी नहीं होगी’: अश्विनी वैष्णव, DD इंडिया",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZW1wUjBCdlI5ZXdNQzZWNkFzRXgwTkFSWnllVnZPV1dncXl2WTBVdWxDZHA4alVMM3N2SDZpeEZ3N0F2U0Jfc0xFR2RobzdFU1pNM293QWZzZHBCY0JtcS1RUGkzU0ZZQkFOS04yeWhWREM2ZlFtQWgwVW9ON29FNEpqbXNydGdHLTNDMTNfVU1VUkE3QnhKRDdvYVVySFp1UlBRRzFMaDJNQXRVS2pUN0pvSi1RaVNFcUE?oc=5",
+          "source": "DD India",
           "date": "01 Jan 2027"
         },
         {
-          "title": "2027 में AI की प्रतिस्पर्द्धा साइबर सुरक्षा, बौद्धिक संपदा और कंप्यूटिंग ऐक्सेस पर निर्भर करेगी: देबजानी घोष - ANI News",
-          "summary": "2027 में AI से जुड़ी प्रतिस्पर्द्धा साइबर सुरक्षा, बौद्धिक संपदा और कंप्यूटिंग ऐक्सेस पर निर्भर करेगी: देबजानी घोष ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNWNiZ2U4d0pwRUlIbHdraXNtUXNoQklEZEVWajVaWWdnbVhQUEZLU0JYUGloeHp4U3V3R2hyRmx0LXluX0U3NWZKdndWaE5mNGZWVl81YWw2WDVVN3RSNWpRcENISFBiTExCdGNEWllaRV8xSEd1MzVCbFB5OE1CYWJFOW56a3QtWGpxZXFGbmlXczkzNGNRUmRfczlxZkRfMUl6MDVseC05RzQxcXJSMWFTMkJMcFdGVFhUcVdsS29LVW1nQnowd3JBYjhqQl9GSmsyMnhwcFhHWjlDX0JCT0VxRWQ4ektCSFUyUnFn?oc=5",
-          "source": "ANI News",
+          "title": "AI साइबर सुरक्षा की तस्वीर बदल सकती है; ऑनलाइन दुनिया 'कभी भी पहले जैसी नहीं रहेगी': अश्विनी वैष्णव - वर्ता भारती",
+          "summary": "AI साइबर सुरक्षा को बदल सकता है; ऑनलाइन दुनिया 'फिर कभी पहले जैसी नहीं होगी': अश्विनी वैष्णव - वार्ता भारती",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZjE3TVJXMmtyc1RobjdfeHJVYkJLcGVwR2J6RWFFNWQ3SWRjZ1VqTUE5SV9JQkh6clhjZmI1QlFsSklZd0xlbFl6YmJWMi1YMzVCVE5nM3hYMGI2SC0yZHBhdzNZc1lVOFh1RmxDTGJnajZGRG01ZGJ6SUNGWHh4S3c1dnpxSWhlbThHTVlCU1NBbzJUOG1PdHpBeE1HSFZxWHFkcXhVeHROWXBGQ2YtM0Zfcm05MGNYNXRHYUtYZGotOFJpZ3JHRkRjZlRVdnRTSmNDTdIB2gFBVV95cUxQMnNEZnRTLTUwTTU4UkU3dmlNaWdrTnNaYWpYTkEtazhBbGg1bTNiTDFkR2poRGVuUXl3VWNzcjJHd0hTYUotZDhTTkxfNWFkbVlUSGU5YWFhbzlxQ2U5M29KQkt3dkw1cUNGYklyMmVDSkotclAwcWlfRHV2Q05DaHhON3oxbXpUakNGc0JTaXhrZy1FdlJyeUkxdXVLUlppalB4LTZlR0w4R21lZnFTLWZQeTh6aHhwcDh1VjJUamFDYVp3aEJaU3FRekU5M3pLYUllSi04T3ZJZw?oc=5",
+          "source": "Vartha Bharati",
           "date": "01 Jan 2027"
         }
       ]
@@ -161,10 +116,10 @@
           "date": "01 Jan 2027"
         },
         {
-          "title": "Entertainment App Development (2027) - Business of Apps",
-          "summary": "Entertainment App Development (2027) Business of Apps",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IY2c0ejcyMHREMzVvX01xMU1zWi1tWVZYcnE2VU8tVm9DWE1kR3ZrenJhUzRockh2V2NPVVVNQzg4V3JsY3hRUTl5UlMyTEZfeWhuM0sybDJtcF9KUnZFQW8zZ2Q5UlNuSFBxQg?oc=5",
-          "source": "Business of Apps",
+          "title": "Design and GI Bills: App Icons, GUIs and Animations to Get Explicit Design Protection - MediaNews4U",
+          "summary": "Design and GI Bills: App Icons, GUIs and Animations to Get Explicit Design Protection MediaNews4U",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTk1cW1BYUNxM0VVLWh4RjhNbnliczBJOWZ2TUhJT3FUNF81ajJlY09hQ1ltb09NREhhcGtFUmZGeGI4Zi15N3hxWmVoVW5lVjJTVlY4MDNmbEZJV3RERllrMUktRVVfZ1o0TDJGLXVwcEZGLXAwRmRibHRWcWdaeWxnMHIyaWFhYThUSXBKRHRqRnVCU0J4N1ptdDQzOXNiNE9TOVdJRkpyc280bHE5WWdB?oc=5",
+          "source": "MediaNews4U",
           "date": "01 Jan 2027"
         }
       ],
@@ -177,10 +132,10 @@
           "date": "01 Jan 2027"
         },
         {
-          "title": "मनोरंजन ॲप डेव्हलपमेंट (2027) - ॲप्सचा व्यवसाय",
-          "summary": "मनोरंजन ॲप्सचा विकास (2027) ॲप्सचा व्यवसाय",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IY2c0ejcyMHREMzVvX01xMU1zWi1tWVZYcnE2VU8tVm9DWE1kR3ZrenJhUzRockh2V2NPVVVNQzg4V3JsY3hRUTl5UlMyTEZfeWhuM0sybDJtcF9KUnZFQW8zZ2Q5UlNuSFBxQg?oc=5",
-          "source": "Business of Apps",
+          "title": "डिझाईन आणि जीआय विधेयके: स्पष्ट डिझाईन संरक्षण मिळवण्यासाठी ॲप चिन्हे, जीयूआय आणि ॲनिमेशन्स - MediaNews4U",
+          "summary": "डिझाईन आणि जीआय बिले: स्पष्ट डिझाईन संरक्षण मिळवण्यासाठी ॲप चिन्हे, जीयूआय आणि ॲनिमेशन्स MediaNews4U",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTk1cW1BYUNxM0VVLWh4RjhNbnliczBJOWZ2TUhJT3FUNF81ajJlY09hQ1ltb09NREhhcGtFUmZGeGI4Zi15N3hxWmVoVW5lVjJTVlY4MDNmbEZJV3RERllrMUktRVVfZ1o0TDJGLXVwcEZGLXAwRmRibHRWcWdaeWxnMHIyaWFhYThUSXBKRHRqRnVCU0J4N1ptdDQzOXNiNE9TOVdJRkpyc280bHE5WWdB?oc=5",
+          "source": "MediaNews4U",
           "date": "01 Jan 2027"
         }
       ],
@@ -193,10 +148,10 @@
           "date": "01 Jan 2027"
         },
         {
-          "title": "मनोरंजन ऐप का डेवलपमेंट (2027) - ऐप का व्यवसाय",
-          "summary": "एंटरटेनमेंट ऐप डेवलपमेंट (2027) ऐप का व्यवसाय",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IY2c0ejcyMHREMzVvX01xMU1zWi1tWVZYcnE2VU8tVm9DWE1kR3ZrenJhUzRockh2V2NPVVVNQzg4V3JsY3hRUTl5UlMyTEZfeWhuM0sybDJtcF9KUnZFQW8zZ2Q5UlNuSFBxQg?oc=5",
-          "source": "Business of Apps",
+          "title": "डिजाइन और जीआई बिल: ऐप आइकन, जीयूआई और एनिमेशन को स्पष्ट रूप से डिज़ाइन संरक्षण मिलना - MediaNews4U",
+          "summary": "डिजाइन और GI बिल: ऐप आइकन, GUI और एनिमेशन को स्पष्ट रूप से डिज़ाइन संरक्षण प्रदान करने के लिए MediaNews4U",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTk1cW1BYUNxM0VVLWh4RjhNbnliczBJOWZ2TUhJT3FUNF81ajJlY09hQ1ltb09NREhhcGtFUmZGeGI4Zi15N3hxWmVoVW5lVjJTVlY4MDNmbEZJV3RERllrMUktRVVfZ1o0TDJGLXVwcEZGLXAwRmRibHRWcWdaeWxnMHIyaWFhYThUSXBKRHRqRnVCU0J4N1ptdDQzOXNiNE9TOVdJRkpyc280bHE5WWdB?oc=5",
+          "source": "MediaNews4U",
           "date": "01 Jan 2027"
         }
       ]
@@ -220,15 +175,15 @@
       ],
       "mr": [
         {
-          "title": "$1 ट्रिलियनपर्यंतचा प्रवास: 2027 मध्ये भारताचे स्टार्टअप्स आणि डिजिटल इकॉनॉमी काय साध्य करतील - Inc42",
-          "summary": "$1 ट्रिलियनपर्यंतची वाटचाल: 2027 मध्ये भारताच्या स्टार्टअप्स आणि डिजिटल इकॉनॉमीसाठी काय आहे Inc42",
+          "title": "$1 ट्रिलियनपर्यंतची वाटचाल: 2027 मध्ये भारताच्या स्टार्टअप्स आणि डिजिटल अर्थव्यवस्थेसाठी काय आहे - Inc42",
+          "summary": "$1 ट्रिलियनपर्यंत चढाई: 2027 मध्ये भारताच्या स्टार्टअप्स आणि डिजिटल इकॉनॉमीसाठी काय आहे Inc42",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3FDMFZmcnFuXy13WDREdFZhRzJxd1FZbWFQMF9ZRWJocTJGWlk3Z1JueGtNM0ZFakp6VnF3YTQxOXhEcmpTcHpWdVFRUUlocE50d3FyQ3NsUWpkb2k5eWk1SENzTG5IYU9TQXNuZlJsckpVTTFiTzRCV3FFeHdQbw?oc=5",
           "source": "Inc42",
           "date": "01 Jan 2027"
         },
         {
-          "title": "विशेष बातमी: बॉशचे ज्येष्ठ अधिकारी जेकब पीटर निवृत्त झाले; ‘सॉफ्टवेअर-प्लस-फिनटेक’ धोरण मागे सोडले - ET ऑटो",
-          "summary": "विशेष बातमी: बॉशचे अनुभवी कर्मचारी जेकब पीटर निवृत्त होत आहेत; ‘सॉफ्टवेअर-प्लस-फिनटेक’ धोरण सोडून जात आहेत ET Auto",
+          "title": "विशेष बातमी: बॉशचे ज्येष्ठ अधिकारी जेकब पीटर निवृत्त झाले; ‘सॉफ्टवेअर-प्लस-फिनटेक’ धोरण सोडून गेले - ET ऑटो",
+          "summary": "विशेष बातमी: बॉशचे ज्येष्ठ अधिकारी जेकब पीटर निवृत्त झाले; 'सॉफ्टवेअर-प्लस-फिनटेक' धोरण मागे सोडले ईटी ऑटो",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWWIzclYzTXdUaEx4ZWFPNWp5Y0R0SUZRWDNaVmdFbllzRWJnOU5QZFZTdTcwN0VkRkdfQmE3ZUJEbWg1MUxoaEJVOXZJOTl2Ui1BSXVHVkx6YnV5MzY1UUh5b3JMbnZ3U2gzSkl5TWJ1V2ljcnlyT2NMaExOMEJUZ2RxUGJJdXZCRmxLSnZIMVRiTjRuUlNlcTkzYzQ5VGlaZjdPazJlV0RnMXlaekQ2aEs3MVRTYXpTaDNLMHRKY1BDNGU0ZVYtN011VXJIMDJhaElWeTMyMlY4X2k5NXFraG5ka0MyZU1BNEJwN9IB7AFBVV95cUxNWWIzclYzTXdUaEx4ZWFPNWp5Y0R0SUZRWDNaVmdFbllzRWJnOU5QZFZTdTcwN0VkRkdfQmE3ZUJEbWg1MUxoaEJVOXZJOTl2Ui1BSXVHVkx6YnV5MzY1UUh5b3JMbnZ3U2gzSkl5TWJ1V2ljcnlyT2NMaExOMEJUZ2RxUGJJdXZCRmxLSnZIMVRiTjRuUlNlcTkzYzQ5VGlaZjdPazJlV0RnMXlaekQ2aEs3MVRTYXpTaDNLMHRKY1BDNGU0ZVYtN011VXJIMDJhaElWeTMyMlY4X2k5NXFraG5ka0MyZU1BNEJwNw?oc=5",
           "source": "ET Auto",
           "date": "01 Jan 2027"
@@ -237,13 +192,13 @@
       "hi": [
         {
           "title": "$1 ट्रिलियन तक की चढ़ाई: 2027 में भारत के स्टार्टअप्स और डिजिटल अर्थव्यवस्था के लिए क्या है - Inc42",
-          "summary": "$1 ट्रिलियन तक का सफ़र: साल 2027 में भारत के स्टार्टअप्स और डिजिटल अर्थव्यवस्था का क्या हाल होगा Inc42",
+          "summary": "$1 ट्रिलियन तक का सफ़र: 2027 में भारत के स्टार्टअप्स और डिजिटल इकॉनमी का क्या हाल होगा Inc42",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3FDMFZmcnFuXy13WDREdFZhRzJxd1FZbWFQMF9ZRWJocTJGWlk3Z1JueGtNM0ZFakp6VnF3YTQxOXhEcmpTcHpWdVFRUUlocE50d3FyQ3NsUWpkb2k5eWk1SENzTG5IYU9TQXNuZlJsckpVTTFiTzRCV3FFeHdQbw?oc=5",
           "source": "Inc42",
           "date": "01 Jan 2027"
         },
         {
-          "title": "विशेष खबर: बॉश के दिग्गज जैकब पीटर ने कंपनी छोड़ी; ‘सॉफ़्टवेयर-प्लस-फ़िनटेक’ की कार्यनीति को भी छोड़ा - ET ऑटो",
+          "title": "विशेष खबर: बॉश के दिग्गज जैकब पीटर ने कंपनी छोड़ी; 'सॉफ़्टवेयर-प्लस-फ़िनटेक' की रणनीति को भी छोड़ा - ईटी ऑटो",
           "summary": "विशेष: बॉश के दिग्गज जैकब पीटर ने कंपनी छोड़ी; 'सॉफ़्टवेयर-प्लस-फ़िनटेक' की रणनीति को अलविदा कहा ET Auto",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWWIzclYzTXdUaEx4ZWFPNWp5Y0R0SUZRWDNaVmdFbllzRWJnOU5QZFZTdTcwN0VkRkdfQmE3ZUJEbWg1MUxoaEJVOXZJOTl2Ui1BSXVHVkx6YnV5MzY1UUh5b3JMbnZ3U2gzSkl5TWJ1V2ljcnlyT2NMaExOMEJUZ2RxUGJJdXZCRmxLSnZIMVRiTjRuUlNlcTkzYzQ5VGlaZjdPazJlV0RnMXlaekQ2aEs3MVRTYXpTaDNLMHRKY1BDNGU0ZVYtN011VXJIMDJhaElWeTMyMlY4X2k5NXFraG5ka0MyZU1BNEJwN9IB7AFBVV95cUxNWWIzclYzTXdUaEx4ZWFPNWp5Y0R0SUZRWDNaVmdFbllzRWJnOU5QZFZTdTcwN0VkRkdfQmE3ZUJEbWg1MUxoaEJVOXZJOTl2Ui1BSXVHVkx6YnV5MzY1UUh5b3JMbnZ3U2gzSkl5TWJ1V2ljcnlyT2NMaExOMEJUZ2RxUGJJdXZCRmxLSnZIMVRiTjRuUlNlcTkzYzQ5VGlaZjdPazJlV0RnMXlaekQ2aEs3MVRTYXpTaDNLMHRKY1BDNGU0ZVYtN011VXJIMDJhaElWeTMyMlY4X2k5NXFraG5ka0MyZU1BNEJwNw?oc=5",
           "source": "ET Auto",
@@ -254,49 +209,49 @@
     "env_sustainability_law": {
       "en": [
         {
-          "title": "TotalEnergies to invest another $166 million in JV with India's Adani Green - Reuters",
-          "summary": "TotalEnergies to invest another $166 million in JV with India's Adani Green Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5",
-          "source": "Reuters",
+          "title": "Gautam Adani lays out five big bets for 2027 to strengthen India's AI, energy and manufacturing capabilities - ET Enterprise AI",
+          "summary": "Gautam Adani lays out five big bets for 2027 to strengthen India's AI, energy and manufacturing capabilities ET Enterprise AI",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOakJ4WXBHZ3RzaGcxR0lfNEtIc2RFdFpYZnlmVFJHMm9aZ05nUktaeUVmd0lmY0NlR2hNZVZEaTY4ZTl3c0pCcnZlS2o0VnVGZXlkdnR5dExWRWh3alZ1RDFHZGhQUFlXTU5aT2NVajk5Y1F5bVFvQUY0U3gzd3g4WWt1SkdyVzhKZTRlanYteFp2VnFSaDBtLWRtLWpLNWpmRVRDdGdFaVpPQzFYUHpiZFI0SGM0MW92QXVFdVNvVFBnaHFCcEhyT04wTExpZ0hlZHUtRTJaMmpraS1EM1lxSnFUdjgxVHVKUzlDRnpBZ3lHcHdhbjdfalNpNWN5SFE3cWZOdnVENVRiWG550gGSAkFVX3lxTE9LNFdoV0dob0syd1dHZUIyV09SOV9fZ2d5MGpnSVZTdzZyNWpmdGE3c1A3bXNLX1JEbThrOG9fRW5ueVNLaHdMRnhuQ3JwcWVhVk5rSTIyLV92OTNuaGVHNjVwR09idXA3RmtJS1FUbkR3Y3VmQ3pvWkRpNnd4dDd4cTB3S0paR2dNQk5xTXkyRnNwcXpKOVB4Qml5LUNWWUdhZFRiaENkNnpLbHVxUS11Q3d6YlpwZDUxMmpTNElWSzdzRGVCV1FQYnIxUlNkb2oyRy1ZVVAtcmJxS0VUcWljSVdLSkRBNzZERWI0U3lpaE1vcFB6QXJLUmRPOE1tbnpUMnRhTDNzZUFXQ0UzeHlOSVE?oc=5",
+          "source": "ET Enterprise AI",
           "date": "01 Jan 2027"
         },
         {
-          "title": "India’s Renewable Energy Journey: Powering a Cleaner Future - Press Information Bureau",
-          "summary": "India’s Renewable Energy Journey: Powering a Cleaner Future Press Information Bureau",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vQkxFY0ZvanBPT3FiOGtVZ3hNVmd4U3ZzWXdxM3VfSy15TFRCYnk1RjZSSnUwTFhoUUdmTFNfZ1A4eHNTeXFJbUU1RG9sOEtXUTZSNmJjd3k4VDIwTTlCWjVOVWR1TFpMNnRjN1FGMDVaUktudnRB?oc=5",
-          "source": "Press Information Bureau",
+          "title": "Coal India Forms Subsidiary for UP Renewable Energy Projects - Rediff MoneyWiz",
+          "summary": "Coal India Forms Subsidiary for UP Renewable Energy Projects Rediff MoneyWiz",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbFRkSDQyYWx1bGMwTWlJSlhoT1k0a3VyRGl3NVZmX2FCMWVwX2NraEVvbnp2OXBQN2xqVjJQS3dhVHBobnlBUF9tMTRsV0syeDFOREZaclFjWXhsSzUxUU8xYmJyTlBRdVdSak1KeFR5bGZpXzJxTGhsR29odHBmbHVKRUt0bFE1NVplbmVDMHVaZHIwUDJ2emxoVldTOGtfZlJNcmlHX2JPcjVNQm9WenRB0gG3AUFVX3lxTFBIT0xncldHRHVDTWxrb2JCX0JPQkRaRUtFcnF2eHpJbm4zOTE5MUwzMVVzS2hVQVRmb1pxWE9lZFFSUHY5QjdhX29abjlPSWJEQ0s0R1ZONXhpM3NucE0yNTcwaDBZekVpSGdTU0p6emkzTkdBUVpBcmhIeUpVbnVZVkJnNUJranQzdUxpbGtMa0lfYWlaV1VrZ1BpMU5fOURCWFZvNEFiRGFhbWRJbks3eU9YNi1BZw?oc=5",
+          "source": "Rediff MoneyWiz",
           "date": "01 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "TotalEnergies भारताच्या अदानी ग्रीनसोबतच्या संयुक्त उपक्रमात आणखी $166 दशलक्षची गुंतवणूक करणार - रॉयटर्स",
-          "summary": "TotalEnergies भारतातील अदानी ग्रीनसोबतच्या संयुक्त उपक्रमात आणखी $166 दशलक्ष गुंतवणूक करणार - रॉयटर्स",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5",
-          "source": "Reuters",
+          "title": "गौतम अदानी यांनी भारताच्या AI, ऊर्जा आणि उत्पादन क्षमता मजबूत करण्यासाठी 2027 साठी पाच मोठे सट्टे लावले - ET एंटरप्राइझ AI",
+          "summary": "गौतम अदानी यांनी भारताच्या AI, ऊर्जा आणि उत्पादन क्षमतांना बळ देण्यासाठी 2027 साठी पाच मोठे निर्णय जाहीर केले ET Enterprise AI",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOakJ4WXBHZ3RzaGcxR0lfNEtIc2RFdFpYZnlmVFJHMm9aZ05nUktaeUVmd0lmY0NlR2hNZVZEaTY4ZTl3c0pCcnZlS2o0VnVGZXlkdnR5dExWRWh3alZ1RDFHZGhQUFlXTU5aT2NVajk5Y1F5bVFvQUY0U3gzd3g4WWt1SkdyVzhKZTRlanYteFp2VnFSaDBtLWRtLWpLNWpmRVRDdGdFaVpPQzFYUHpiZFI0SGM0MW92QXVFdVNvVFBnaHFCcEhyT04wTExpZ0hlZHUtRTJaMmpraS1EM1lxSnFUdjgxVHVKUzlDRnpBZ3lHcHdhbjdfalNpNWN5SFE3cWZOdnVENVRiWG550gGSAkFVX3lxTE9LNFdoV0dob0syd1dHZUIyV09SOV9fZ2d5MGpnSVZTdzZyNWpmdGE3c1A3bXNLX1JEbThrOG9fRW5ueVNLaHdMRnhuQ3JwcWVhVk5rSTIyLV92OTNuaGVHNjVwR09idXA3RmtJS1FUbkR3Y3VmQ3pvWkRpNnd4dDd4cTB3S0paR2dNQk5xTXkyRnNwcXpKOVB4Qml5LUNWWUdhZFRiaENkNnpLbHVxUS11Q3d6YlpwZDUxMmpTNElWSzdzRGVCV1FQYnIxUlNkb2oyRy1ZVVAtcmJxS0VUcWljSVdLSkRBNzZERWI0U3lpaE1vcFB6QXJLUmRPOE1tbnpUMnRhTDNzZUFXQ0UzeHlOSVE?oc=5",
+          "source": "ET Enterprise AI",
           "date": "01 Jan 2027"
         },
         {
-          "title": "भारताचा अक्षय ऊर्जा प्रवास: स्वच्छ भविष्याला चालना देणे - पत्र सूचना कार्यालय",
-          "summary": "भारताचा अक्षय ऊर्जा प्रवास: स्वच्छ भविष्याला चालना देणे प्रेस इन्फॉर्मेशन ब्युरो",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vQkxFY0ZvanBPT3FiOGtVZ3hNVmd4U3ZzWXdxM3VfSy15TFRCYnk1RjZSSnUwTFhoUUdmTFNfZ1A4eHNTeXFJbUU1RG9sOEtXUTZSNmJjd3k4VDIwTTlCWjVOVWR1TFpMNnRjN1FGMDVaUktudnRB?oc=5",
-          "source": "Press Information Bureau",
+          "title": "कोल इंडियाने उत्तर प्रदेशातील अक्षय ऊर्जा प्रकल्पांसाठी सहाय्यक कंपनी स्थापन केली - रेडिफ मनीविझ",
+          "summary": "कोल इंडियाने उत्तर प्रदेशातील अक्षय ऊर्जा प्रकल्पांसाठी उपकंपनी स्थापन केली - रेडिफ मनीविझ",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbFRkSDQyYWx1bGMwTWlJSlhoT1k0a3VyRGl3NVZmX2FCMWVwX2NraEVvbnp2OXBQN2xqVjJQS3dhVHBobnlBUF9tMTRsV0syeDFOREZaclFjWXhsSzUxUU8xYmJyTlBRdVdSak1KeFR5bGZpXzJxTGhsR29odHBmbHVKRUt0bFE1NVplbmVDMHVaZHIwUDJ2emxoVldTOGtfZlJNcmlHX2JPcjVNQm9WenRB0gG3AUFVX3lxTFBIT0xncldHRHVDTWxrb2JCX0JPQkRaRUtFcnF2eHpJbm4zOTE5MUwzMVVzS2hVQVRmb1pxWE9lZFFSUHY5QjdhX29abjlPSWJEQ0s0R1ZONXhpM3NucE0yNTcwaDBZekVpSGdTU0p6emkzTkdBUVpBcmhIeUpVbnVZVkJnNUJranQzdUxpbGtMa0lfYWlaV1VrZ1BpMU5fOURCWFZvNEFiRGFhbWRJbks3eU9YNi1BZw?oc=5",
+          "source": "Rediff MoneyWiz",
           "date": "01 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "TotalEnergies भारत की अदाणी ग्रीन के साथ संयुक्त उद्यम में 166 मिलियन डॉलर का और निवेश करेगी - रॉयटर्स",
-          "summary": "TotalEnergies भारत की अदाणी ग्रीन के साथ संयुक्त उद्यम में 166 मिलियन डॉलर का और निवेश करेगी रॉयटर्स",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5",
-          "source": "Reuters",
+          "title": "गौतम अडानी ने भारत की AI, ऊर्जा और विनिर्माण क्षमताओं को मज़बूत बनाने के लिए 2027 तक पाँच बड़े दाँव लगाने की योजना बनाई है - ET एंटरप्राइज़ AI",
+          "summary": "गौतम अडानी ने भारत की AI, ऊर्जा और विनिर्माण क्षमताओं को मज़बूत बनाने के लिए 2027 तक पाँच बड़े दाँव लगाने की योजना बनाई है ET Enterprise AI",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOakJ4WXBHZ3RzaGcxR0lfNEtIc2RFdFpYZnlmVFJHMm9aZ05nUktaeUVmd0lmY0NlR2hNZVZEaTY4ZTl3c0pCcnZlS2o0VnVGZXlkdnR5dExWRWh3alZ1RDFHZGhQUFlXTU5aT2NVajk5Y1F5bVFvQUY0U3gzd3g4WWt1SkdyVzhKZTRlanYteFp2VnFSaDBtLWRtLWpLNWpmRVRDdGdFaVpPQzFYUHpiZFI0SGM0MW92QXVFdVNvVFBnaHFCcEhyT04wTExpZ0hlZHUtRTJaMmpraS1EM1lxSnFUdjgxVHVKUzlDRnpBZ3lHcHdhbjdfalNpNWN5SFE3cWZOdnVENVRiWG550gGSAkFVX3lxTE9LNFdoV0dob0syd1dHZUIyV09SOV9fZ2d5MGpnSVZTdzZyNWpmdGE3c1A3bXNLX1JEbThrOG9fRW5ueVNLaHdMRnhuQ3JwcWVhVk5rSTIyLV92OTNuaGVHNjVwR09idXA3RmtJS1FUbkR3Y3VmQ3pvWkRpNnd4dDd4cTB3S0paR2dNQk5xTXkyRnNwcXpKOVB4Qml5LUNWWUdhZFRiaENkNnpLbHVxUS11Q3d6YlpwZDUxMmpTNElWSzdzRGVCV1FQYnIxUlNkb2oyRy1ZVVAtcmJxS0VUcWljSVdLSkRBNzZERWI0U3lpaE1vcFB6QXJLUmRPOE1tbnpUMnRhTDNzZUFXQ0UzeHlOSVE?oc=5",
+          "source": "ET Enterprise AI",
           "date": "01 Jan 2027"
         },
         {
-          "title": "भारत की नवीकरणीय ऊर्जा यात्रा: एक स्वच्छ भविष्य की ओर - प्रेस सूचना ब्यूरो",
-          "summary": "भारत की नवीकरणीय ऊर्जा यात्रा: एक स्वच्छ भविष्य की ओर आगे बढ़ना प्रेस सूचना ब्यूरो",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vQkxFY0ZvanBPT3FiOGtVZ3hNVmd4U3ZzWXdxM3VfSy15TFRCYnk1RjZSSnUwTFhoUUdmTFNfZ1A4eHNTeXFJbUU1RG9sOEtXUTZSNmJjd3k4VDIwTTlCWjVOVWR1TFpMNnRjN1FGMDVaUktudnRB?oc=5",
-          "source": "Press Information Bureau",
+          "title": "कोल इंडिया ने उत्तर प्रदेश की अक्षय ऊर्जा परियोजनाओं के लिए सहायक कंपनी बनाई - रेडिफ़ मनीविज़",
+          "summary": "कोल इंडिया ने उत्तर प्रदेश में अक्षय ऊर्जा परियोजनाओं के लिए सहायक कंपनी बनाई - रेडिफ़ मनीविज़",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbFRkSDQyYWx1bGMwTWlJSlhoT1k0a3VyRGl3NVZmX2FCMWVwX2NraEVvbnp2OXBQN2xqVjJQS3dhVHBobnlBUF9tMTRsV0syeDFOREZaclFjWXhsSzUxUU8xYmJyTlBRdVdSak1KeFR5bGZpXzJxTGhsR29odHBmbHVKRUt0bFE1NVplbmVDMHVaZHIwUDJ2emxoVldTOGtfZlJNcmlHX2JPcjVNQm9WenRB0gG3AUFVX3lxTFBIT0xncldHRHVDTWxrb2JCX0JPQkRaRUtFcnF2eHpJbm4zOTE5MUwzMVVzS2hVQVRmb1pxWE9lZFFSUHY5QjdhX29abjlPSWJEQ0s0R1ZONXhpM3NucE0yNTcwaDBZekVpSGdTU0p6emkzTkdBUVpBcmhIeUpVbnVZVkJnNUJranQzdUxpbGtMa0lfYWlaV1VrZ1BpMU5fOURCWFZvNEFiRGFhbWRJbks3eU9YNi1BZw?oc=5",
+          "source": "Rediff MoneyWiz",
           "date": "01 Jan 2027"
         }
       ]
@@ -304,49 +259,49 @@
     "aviation_marine": {
       "en": [
         {
+          "title": "India’s Chimes Aviation Appoints Dev Punj as Executive Director - afm.aero",
+          "summary": "India’s Chimes Aviation Appoints Dev Punj as Executive Director afm.aero",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGlLX3B1dmpfdDdEcERReEw3dXQ5MDFhRzhDempKZGJQRG5KOVYyX0lxU2lDdVFHdGROMDBHTm9xa1g5Y29mOC1oSndPX3NTOUxSSDhyMzVjMVhRVE8xMWQ2bE93dmIxQjc5VFY3dWxHc0V4dUZfMzJ0XzMzejNYcm9SWWp5dw?oc=5",
+          "source": "afm.aero",
+          "date": "01 Jan 2027"
+        },
+        {
           "title": "Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies - Press Information Bureau",
           "summary": "Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies Press Information Bureau",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aR1d3NENZc0dETU9RdGFWQ1Q3RkJmNUw4ZGg1MTZUR2RjTUs4QWNoRTJPQWR5RGktTEVPYzFneDJRYnVNLTZLY2c0MG9yOHFyWjBhVkk2THE2cUdPSi1nd1dKQks5c214a3ZMWXFpMEJLYk8wZzB1Rw?oc=5",
           "source": "Press Information Bureau",
           "date": "01 Jan 2027"
-        },
-        {
-          "title": "Pawan Hans signs MoU with Norway’s Noemi Aerospace to explore electric seaplane technology - DD News",
-          "summary": "Pawan Hans signs MoU with Norway’s Noemi Aerospace to explore electric seaplane technology DD News",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUlIcm9oUU1NRXgwd1dCalc1NXlSU2FubnpFQWpZQjEtd2FVazBrTDN6d2pNQThZR3Vuc3NTVC1zVnJ5TDY0d2g4MlEwcHRoQ3lpODhYMjZzbjQ0Vmh6N2stZ25hb0plUHZLUUUtZG9YRWRSWjRPUjF2enE5cDMyelJEZmEzUDZrdmRTM3MxMU5GamxXY0lTelBtdG1zY24wTkxEOXFZcHc1dDhVSGJ4LURTeHZrQQ?oc=5",
-          "source": "DD News",
-          "date": "01 Jan 2027"
         }
       ],
       "mr": [
+        {
+          "title": "भारताच्या चाइम्स एव्हिएशनने देव पुंज यांची कार्यकारी संचालक म्हणून नियुक्ती केली - afm.aero",
+          "summary": "भारताच्या चाइम्स एव्हिएशनने देव पुंज यांची कार्यकारी संचालक म्हणून नियुक्ती केली afm.aero",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGlLX3B1dmpfdDdEcERReEw3dXQ5MDFhRzhDempKZGJQRG5KOVYyX0lxU2lDdVFHdGROMDBHTm9xa1g5Y29mOC1oSndPX3NTOUxSSDhyMzVjMVhRVE8xMWQ2bE93dmIxQjc5VFY3dWxHc0V4dUZfMzJ0XzMzejNYcm9SWWp5dw?oc=5",
+          "source": "afm.aero",
+          "date": "01 Jan 2027"
+        },
         {
           "title": "भारतीय वायुयान नियम, 2026: भारताच्या हवाई क्षेत्रासाठी आधुनिक नियम पुस्तिका - पत्र सूचना कार्यालय",
           "summary": "भारतीय वायुयान नियम, 2026: भारताच्या हवाई क्षेत्रासाठी आधुनिक नियम पुस्तिका प्रेस इन्फॉर्मेशन ब्युरो",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aR1d3NENZc0dETU9RdGFWQ1Q3RkJmNUw4ZGg1MTZUR2RjTUs4QWNoRTJPQWR5RGktTEVPYzFneDJRYnVNLTZLY2c0MG9yOHFyWjBhVkk2THE2cUdPSi1nd1dKQks5c214a3ZMWXFpMEJLYk8wZzB1Rw?oc=5",
           "source": "Press Information Bureau",
           "date": "01 Jan 2027"
-        },
-        {
-          "title": "पवन हंसने इलेक्ट्रिक सीप्लेन तंत्रज्ञान शोधण्यासाठी नॉर्वेच्या नोएमी एरोस्पेससोबत सामंजस्य करार केला - डीडी न्यूज",
-          "summary": "पवन हंसने इलेक्ट्रिक सीप्लेन तंत्रज्ञान शोधण्यासाठी नॉर्वेच्या नोएमी एरोस्पेससोबत सामंजस्य करार केला डीडी न्यूज",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUlIcm9oUU1NRXgwd1dCalc1NXlSU2FubnpFQWpZQjEtd2FVazBrTDN6d2pNQThZR3Vuc3NTVC1zVnJ5TDY0d2g4MlEwcHRoQ3lpODhYMjZzbjQ0Vmh6N2stZ25hb0plUHZLUUUtZG9YRWRSWjRPUjF2enE5cDMyelJEZmEzUDZrdmRTM3MxMU5GamxXY0lTelBtdG1zY24wTkxEOXFZcHc1dDhVSGJ4LURTeHZrQQ?oc=5",
-          "source": "DD News",
-          "date": "01 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "भारतीय वायुयान नियम, 2026: भारत के आसमान के लिए एक आधुनिक नियम-पुस्तिका - पत्र सूचना कार्यालय",
-          "summary": "भारतीय वायुयान नियम, 2026: भारत के आसमान के लिए एक आधुनिक नियम-पुस्तिका प्रेस सूचना ब्यूरो",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aR1d3NENZc0dETU9RdGFWQ1Q3RkJmNUw4ZGg1MTZUR2RjTUs4QWNoRTJPQWR5RGktTEVPYzFneDJRYnVNLTZLY2c0MG9yOHFyWjBhVkk2THE2cUdPSi1nd1dKQks5c214a3ZMWXFpMEJLYk8wZzB1Rw?oc=5",
-          "source": "Press Information Bureau",
+          "title": "भारत की चाइम्स एविएशन ने देव पुंज को कार्यकारी निदेशक नियुक्त किया - afm.aero",
+          "summary": "भारत की चाइम्स एविएशन ने देव पुंज को कार्यकारी निदेशक नियुक्त किया afm.aero",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGlLX3B1dmpfdDdEcERReEw3dXQ5MDFhRzhDempKZGJQRG5KOVYyX0lxU2lDdVFHdGROMDBHTm9xa1g5Y29mOC1oSndPX3NTOUxSSDhyMzVjMVhRVE8xMWQ2bE93dmIxQjc5VFY3dWxHc0V4dUZfMzJ0XzMzejNYcm9SWWp5dw?oc=5",
+          "source": "afm.aero",
           "date": "01 Jan 2027"
         },
         {
-          "title": "पवन हंस ने इलेक्ट्रिक सीप्लेन टेक्नॉलजी का जायज़ा लेने के लिए नॉर्वे की नोएमी एयरोस्पेस के साथ समझौता ज्ञापन पर हस्ताक्षर किए - डीडी न्यूज़",
-          "summary": "पवन हंस ने इलेक्ट्रिक सीप्लेन टेक्नोलॉजी का जायज़ा लेने के लिए नॉर्वे की नोएमी एयरोस्पेस के साथ समझौता ज्ञापन पर हस्ताक्षर किए डीडी न्यूज़",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUlIcm9oUU1NRXgwd1dCalc1NXlSU2FubnpFQWpZQjEtd2FVazBrTDN6d2pNQThZR3Vuc3NTVC1zVnJ5TDY0d2g4MlEwcHRoQ3lpODhYMjZzbjQ0Vmh6N2stZ25hb0plUHZLUUUtZG9YRWRSWjRPUjF2enE5cDMyelJEZmEzUDZrdmRTM3MxMU5GamxXY0lTelBtdG1zY24wTkxEOXFZcHc1dDhVSGJ4LURTeHZrQQ?oc=5",
-          "source": "DD News",
+          "title": "भारतीय वायुयान नियम, 2026: भारत के आसमान के लिए एक आधुनिक नियम-पुस्तिका - प्रेस सूचना ब्यूरो",
+          "summary": "भारतीय वायुयान नियम, 2026: भारत के आसमान के लिए एक आधुनिक नियम-पुस्तिका प्रेस सूचना ब्यूरो",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aR1d3NENZc0dETU9RdGFWQ1Q3RkJmNUw4ZGg1MTZUR2RjTUs4QWNoRTJPQWR5RGktTEVPYzFneDJRYnVNLTZLY2c0MG9yOHFyWjBhVkk2THE2cUdPSi1nd1dKQks5c214a3ZMWXFpMEJLYk8wZzB1Rw?oc=5",
+          "source": "Press Information Bureau",
           "date": "01 Jan 2027"
         }
       ]
@@ -361,10 +316,10 @@
           "date": "01 Jan 2027"
         },
         {
-          "title": "New Year's Eve: Delhi Metro Extends Train Services Till 1 AM. Check Details - NDTV",
-          "summary": "New Year's Eve: Delhi Metro Extends Train Services Till 1 AM. Check Details NDTV",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhsUG5fbHl2Mi05akx0aTRuOS1zMk1zVVNGd1lYRmtEaDNZcnpRVVRiVWFIVFpRYkJvT2NETHlmSm5YSDZwSFV1RHB3NXFBT1F5VXBNa1Q1YnlkOTJySkdvVzFMTjRUMHVzdk5LeXVCemhlb29ldGJEZ0lTTmZfd3ZCRThzcDlQQTFDakJjM1VEY2tibS1MSkJUXy01QnMteDBOa3MyaXVydmRldmZuRU5fWdIBuwFBVV95cUxNVExaYzZXdUlwMDF0dUYwRW1JRE5TRTBsTE9mM0pOTXNkdVpwZnM1NFFPcVNYb0VDQnFlRVo5dnpyOXV4TGw0QzJBcXo2a1UwSmhHWnhsREFvU2huR1U0V1Y4YlRIUDBXbm9ScmUzbk9SU3RUam8tUWJuQU94amxfU1RHanZENHZHRzFjbXR2SDg0eXZhNkhxRk9KVXJDRHQ5cDJ3NVEzZmxzSGRma2ZHR0xsdFctZ0NCeEZF?oc=5",
-          "source": "NDTV",
+          "title": "MUDA turns to BMRCL for M’luru Metro feasibility study - The Times of India",
+          "summary": "MUDA turns to BMRCL for M’luru Metro feasibility study The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzgzUHI5UUN0emdjV3JCVWJuaXA1SDhObkpxZDg2UnN0NGNJN2FnWTJfeERjQ3lXZzVqTjB4M0sza1J3c1UxRHk1UE85bnlYQWUxWmxuY3BrNGhZb1ZpLWZiQ3I0ZjBtVFBybWRaT3FsTTZnQk50a3V4elVXc3pHU2ZKZ2JlR1liQ0QtaVJOZy1faEtxUWE0cURPaG90NDY0NlJRRlpWZkJoLU84VGlIU2dUMktkQTNMMEctcnpUVXZjSXctYTNfZTFR0gHPAUFVX3lxTE1zNmlkMVpMcDZmVlYwcUpUN1dDVTU3SHBoMTNUVkQ1djhoZlNjNXhLUG5meEp1bC1oZnd2b2xhX2U3MF9UUkx2amk1aUJQOFNxazhEQW42QzFKZU0yY0JEOHpkN3lQQjNrVy02VkNqSjdIa0dpTkpNdmpmVEZISkNlZXh6eElTMWFPcGpaanNJWF8wR2pPbHdCb3d0MmVseXlVOHdhZDB0bW5zQVJCWGUwQ2RlWENsbDNDWmVCVnhIVzAtU2NBQnJYUDVlNGRzOA?oc=5",
+          "source": "The Times of India",
           "date": "01 Jan 2027"
         }
       ],
@@ -377,81 +332,126 @@
           "date": "01 Jan 2027"
         },
         {
-          "title": "नवीन वर्षाची पूर्वसंध्या: दिल्ली मेट्रोने ट्रेन सेवा रात्री 1 वाजेपर्यंत वाढवली. तपशील पहा - NDTV",
-          "summary": "नवीन वर्षाची पूर्वसंध्या: दिल्ली मेट्रोने ट्रेन सेवा रात्री 1 वाजेपर्यंत वाढवली. तपशील पहा एनडीटीव्ही",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhsUG5fbHl2Mi05akx0aTRuOS1zMk1zVVNGd1lYRmtEaDNZcnpRVVRiVWFIVFpRYkJvT2NETHlmSm5YSDZwSFV1RHB3NXFBT1F5VXBNa1Q1YnlkOTJySkdvVzFMTjRUMHVzdk5LeXVCemhlb29ldGJEZ0lTTmZfd3ZCRThzcDlQQTFDakJjM1VEY2tibS1MSkJUXy01QnMteDBOa3MyaXVydmRldmZuRU5fWdIBuwFBVV95cUxNVExaYzZXdUlwMDF0dUYwRW1JRE5TRTBsTE9mM0pOTXNkdVpwZnM1NFFPcVNYb0VDQnFlRVo5dnpyOXV4TGw0QzJBcXo2a1UwSmhHWnhsREFvU2huR1U0V1Y4YlRIUDBXbm9ScmUzbk9SU3RUam8tUWJuQU94amxfU1RHanZENHZHRzFjbXR2SDg0eXZhNkhxRk9KVXJDRHQ5cDJ3NVEzZmxzSGRma2ZHR0xsdFctZ0NCeEZF?oc=5",
-          "source": "NDTV",
+          "title": "मंगळुरू मेट्रोच्या व्यवहार्यता अभ्यासासाठी MUDA ने BMRCL कडे वळले - द टाइम्स ऑफ इंडिया",
+          "summary": "एमयूडीएने एम'लुरू मेट्रोच्या व्यवहार्यता अभ्यासासाठी बीएमआरसीएलकडे वळले द टाइम्स ऑफ इंडिया",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzgzUHI5UUN0emdjV3JCVWJuaXA1SDhObkpxZDg2UnN0NGNJN2FnWTJfeERjQ3lXZzVqTjB4M0sza1J3c1UxRHk1UE85bnlYQWUxWmxuY3BrNGhZb1ZpLWZiQ3I0ZjBtVFBybWRaT3FsTTZnQk50a3V4elVXc3pHU2ZKZ2JlR1liQ0QtaVJOZy1faEtxUWE0cURPaG90NDY0NlJRRlpWZkJoLU84VGlIU2dUMktkQTNMMEctcnpUVXZjSXctYTNfZTFR0gHPAUFVX3lxTE1zNmlkMVpMcDZmVlYwcUpUN1dDVTU3SHBoMTNUVkQ1djhoZlNjNXhLUG5meEp1bC1oZnd2b2xhX2U3MF9UUkx2amk1aUJQOFNxazhEQW42QzFKZU0yY0JEOHpkN3lQQjNrVy02VkNqSjdIa0dpTkpNdmpmVEZISkNlZXh6eElTMWFPcGpaanNJWF8wR2pPbHdCb3d0MmVseXlVOHdhZDB0bW5zQVJCWGUwQ2RlWENsbDNDWmVCVnhIVzAtU2NBQnJYUDVlNGRzOA?oc=5",
+          "source": "The Times of India",
           "date": "01 Jan 2027"
         }
       ],
       "hi": [
         {
           "title": "डीएमआरसी ने नए साल की पूर्व संध्या पर मेट्रो सेवाओं का समय आधी रात से आगे बढ़ाया - डीडी इंडिया",
-          "summary": "डीएमआरसी ने नए साल की पूर्व संध्या पर मेट्रो सेवाओं को आधी रात के बाद तक बढ़ा दिया - डीडी इंडिया",
+          "summary": "डीएमआरसी ने नए साल की पूर्व संध्या पर मेट्रो सेवाओं का समय आधी रात से आगे बढ़ाया - डीडी इंडिया",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFVidTBkenFkSzNZSTFURm5PYXJwZkxSbFZDUTlKY3RSeFJjZzNaSVZRX1BVcFlTWE5lSG8tRTF4X0Y3TlNyRnptOTctbmNQblFHUnNwOTY5Tl8zbmx0eko2N2ZTQV8xZndTS0hDaVhFOFoyek9Kd1dua3VJUFo2cUI5WXdwMTh3NE1EODBOeXMxdTQ?oc=5",
           "source": "DD India",
           "date": "01 Jan 2027"
         },
         {
-          "title": "नए साल की पूर्व संध्या: दिल्ली मेट्रो ने ट्रेन सेवाओं का समय बढ़ाकर रात 1 बजे तक किया। विवरण देखें - NDTV",
-          "summary": "नए साल की पूर्व संध्या: दिल्ली मेट्रो ने ट्रेन सेवाओं का समय बढ़ाकर रात 1 बजे तक किया। विवरण देखें - NDTV",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhsUG5fbHl2Mi05akx0aTRuOS1zMk1zVVNGd1lYRmtEaDNZcnpRVVRiVWFIVFpRYkJvT2NETHlmSm5YSDZwSFV1RHB3NXFBT1F5VXBNa1Q1YnlkOTJySkdvVzFMTjRUMHVzdk5LeXVCemhlb29ldGJEZ0lTTmZfd3ZCRThzcDlQQTFDakJjM1VEY2tibS1MSkJUXy01QnMteDBOa3MyaXVydmRldmZuRU5fWdIBuwFBVV95cUxNVExaYzZXdUlwMDF0dUYwRW1JRE5TRTBsTE9mM0pOTXNkdVpwZnM1NFFPcVNYb0VDQnFlRVo5dnpyOXV4TGw0QzJBcXo2a1UwSmhHWnhsREFvU2huR1U0V1Y4YlRIUDBXbm9ScmUzbk9SU3RUam8tUWJuQU94amxfU1RHanZENHZHRzFjbXR2SDg0eXZhNkhxRk9KVXJDRHQ5cDJ3NVEzZmxzSGRma2ZHR0xsdFctZ0NCeEZF?oc=5",
-          "source": "NDTV",
+          "title": "MUDA ने मंगलुरु मेट्रो की फ़ीज़िबिलिटी स्टडी के लिए BMRCL की मदद ली - द टाइम्स ऑफ़ इंडिया",
+          "summary": "MUDA ने मंगलूरु मेट्रो की फ़ीज़िबिलिटी स्टडी के लिए BMRCL की ओर रुख किया The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzgzUHI5UUN0emdjV3JCVWJuaXA1SDhObkpxZDg2UnN0NGNJN2FnWTJfeERjQ3lXZzVqTjB4M0sza1J3c1UxRHk1UE85bnlYQWUxWmxuY3BrNGhZb1ZpLWZiQ3I0ZjBtVFBybWRaT3FsTTZnQk50a3V4elVXc3pHU2ZKZ2JlR1liQ0QtaVJOZy1faEtxUWE0cURPaG90NDY0NlJRRlpWZkJoLU84VGlIU2dUMktkQTNMMEctcnpUVXZjSXctYTNfZTFR0gHPAUFVX3lxTE1zNmlkMVpMcDZmVlYwcUpUN1dDVTU3SHBoMTNUVkQ1djhoZlNjNXhLUG5meEp1bC1oZnd2b2xhX2U3MF9UUkx2amk1aUJQOFNxazhEQW42QzFKZU0yY0JEOHpkN3lQQjNrVy02VkNqSjdIa0dpTkpNdmpmVEZISkNlZXh6eElTMWFPcGpaanNJWF8wR2pPbHdCb3d0MmVseXlVOHdhZDB0bW5zQVJCWGUwQ2RlWENsbDNDWmVCVnhIVzAtU2NBQnJYUDVlNGRzOA?oc=5",
+          "source": "The Times of India",
           "date": "01 Jan 2027"
         }
       ]
     },
     "construction_smartcity": {
-      "en": [],
-      "mr": [],
-      "hi": []
+      "en": [
+        {
+          "title": "Tour the world’s new cities, from Indonesia to Qatar – and even Mars - Wallpaper*",
+          "summary": "Tour the world’s new cities, from Indonesia to Qatar – and even Mars Wallpaper*",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNUUpUT3hKTkRQY1VkSjhIUTlqc2RMZjh3dnUxS3JPSnVYbkVOZFVoeWI4SWxUZjNpMEVHamI3S1Z3ZkkwZ3Z1UkJQcVRHUHJuM3FpNFI1Z3NnQjFXdUpleEV1N3VlS1NxLUtfLWdFSQ?oc=5",
+          "source": "Wallpaper*",
+          "date": "01 Jan 2027"
+        },
+        {
+          "title": "Agartala Completes 65 Smart City Projects Worth Rs. 5.82 bn - Construction World",
+          "summary": "Agartala Completes 65 Smart City Projects Worth Rs. 5.82 bn Construction World",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLXJjRDZHZk5JUmlNYUdHUGJhVW56VHNTcEVSRnppd3RhZkJHMFVzZmo1NkdPNjdjWUp2cFp4bGlYUG9qMDhKcE9jQVkyVmpmcjRKemRwOW1YaG5ITkFnOVpsQWwyQS1CRWNQZnZuV1duN3l0T1k2cVZIV0ZfeTdfTUZBTVljdWwwQVRwUDJRLTFVMTZwZnU4VENfM3g0N05KZ2R4OFppWXpqbExsX294WFY0TS1PRUNMRERoX0JzY0c1ZEZGN285TnB5WVBKOXFUbXdVekdxSnZ3b0ZsYUFmaHk0dGJ3Y2p1M1ZrSjdJaw?oc=5",
+          "source": "Construction World",
+          "date": "01 Jan 2027"
+        }
+      ],
+      "mr": [
+        {
+          "title": "इंडोनेशियापासून कतारपर्यंत – आणि अगदी मंगळापर्यंत – जगातील नवीन शहरांचा दौरा करा - Wallpaper*",
+          "summary": "इंडोनेशियापासून कतारपर्यंत – आणि अगदी मंगळापर्यंत – जगातील नवीन शहरांची सफर करा Wallpaper*",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNUUpUT3hKTkRQY1VkSjhIUTlqc2RMZjh3dnUxS3JPSnVYbkVOZFVoeWI4SWxUZjNpMEVHamI3S1Z3ZkkwZ3Z1UkJQcVRHUHJuM3FpNFI1Z3NnQjFXdUpleEV1N3VlS1NxLUtfLWdFSQ?oc=5",
+          "source": "Wallpaper*",
+          "date": "01 Jan 2027"
+        },
+        {
+          "title": "अगरतलाने 5.82 अब्ज रुपयांच्या 65 स्मार्ट सिटी प्रकल्पांची कामे पूर्ण केली - कन्स्ट्रक्शन वर्ल्ड",
+          "summary": "अगरतलाने 5.82 अब्ज रुपयांच्या 65 स्मार्ट सिटी प्रकल्पांची कामे पूर्ण केली कन्स्ट्रक्शन वर्ल्ड",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLXJjRDZHZk5JUmlNYUdHUGJhVW56VHNTcEVSRnppd3RhZkJHMFVzZmo1NkdPNjdjWUp2cFp4bGlYUG9qMDhKcE9jQVkyVmpmcjRKemRwOW1YaG5ITkFnOVpsQWwyQS1CRWNQZnZuV1duN3l0T1k2cVZIV0ZfeTdfTUZBTVljdWwwQVRwUDJRLTFVMTZwZnU4VENfM3g0N05KZ2R4OFppWXpqbExsX294WFY0TS1PRUNMRERoX0JzY0c1ZEZGN285TnB5WVBKOXFUbXdVekdxSnZ3b0ZsYUFmaHk0dGJ3Y2p1M1ZrSjdJaw?oc=5",
+          "source": "Construction World",
+          "date": "01 Jan 2027"
+        }
+      ],
+      "hi": [
+        {
+          "title": "इंडोनेशिया से लेकर कतर तक – और यहाँ तक कि मंगल ग्रह तक – दुनिया के नए शहरों की सैर करें - Wallpaper*",
+          "summary": "इंडोनेशिया से लेकर कतर तक – यहाँ तक कि मंगल ग्रह तक – दुनिया के नए शहरों की सैर करें Wallpaper*",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNUUpUT3hKTkRQY1VkSjhIUTlqc2RMZjh3dnUxS3JPSnVYbkVOZFVoeWI4SWxUZjNpMEVHamI3S1Z3ZkkwZ3Z1UkJQcVRHUHJuM3FpNFI1Z3NnQjFXdUpleEV1N3VlS1NxLUtfLWdFSQ?oc=5",
+          "source": "Wallpaper*",
+          "date": "01 Jan 2027"
+        },
+        {
+          "title": "अगरतला ने 5.82 अरब रुपये की लागत वाली 65 स्मार्ट सिटी परियोजनाएँ पूरी कीं - कंस्ट्रक्शन वर्ल्ड",
+          "summary": "अगरतला ने 5.82 अरब रुपये की लागत वाले 65 स्मार्ट सिटी प्रोजेक्ट पूरे किए कंस्ट्रक्शन वर्ल्ड",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLXJjRDZHZk5JUmlNYUdHUGJhVW56VHNTcEVSRnppd3RhZkJHMFVzZmo1NkdPNjdjWUp2cFp4bGlYUG9qMDhKcE9jQVkyVmpmcjRKemRwOW1YaG5ITkFnOVpsQWwyQS1CRWNQZnZuV1duN3l0T1k2cVZIV0ZfeTdfTUZBTVljdWwwQVRwUDJRLTFVMTZwZnU4VENfM3g0N05KZ2R4OFppWXpqbExsX294WFY0TS1PRUNMRERoX0JzY0c1ZEZGN285TnB5WVBKOXFUbXdVekdxSnZ3b0ZsYUFmaHk0dGJ3Y2p1M1ZrSjdJaw?oc=5",
+          "source": "Construction World",
+          "date": "01 Jan 2027"
+        }
+      ]
     },
     "edtech_psychology_media": {
       "en": [
-        {
-          "title": "IT Rules 2021: OTT platforms and digital news rules - Mathrubhumi English",
-          "summary": "IT Rules 2021: OTT platforms and digital news rules Mathrubhumi English",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDVUQ0YzaFZCMHlobVZydkd6QzNCNUtwRFJQaHZMRmU0bG1YRUk5VUZqV1N0T1JpTzFuSWE4U0FKLU13YXQ4Mm5oM2pQTkYwT1JaY1ZRVGQzeS01eHNwbWFlbFFadTJZYW05Mnp5OGE3UHE1QTdlY0VaUkNsdE1paF9yT3hVYXVPY1kzb2RuSHpPZGhhUEJGYmhkRUhuMjdBUml0YVkzYVUyelFoT3cwX0Q5X3VnZ1o5N2xERE9hYlVKd9IBxwFBVV95cUxQZ3Nkekkxc2ZCUzc1TTRYNHh3czY2ZWFMMVBtTnpBVXhSUnMxN3JUUVVSbjhwOW1aMHZGYXZRb1Y2TGFnRUFZM2JBa1pDRF9QWlJJZmNkWDM5RVpJYzFmNUI5VF9SM1JxdDZickFyRlJmWU9peTFJTkxtbnRFUWR1UFhRU0o0blk2M3BEVWx6anh0eDF3dk4zNWZ5RDdCNjhGQS1jcDU1SThkWU9MZHlmcngxMDF4amlIRzZXNDhpSC1QNUxGN3Nn?oc=5",
-          "source": "Mathrubhumi English",
-          "date": "01 Jan 2027"
-        },
         {
           "title": "Govt expands digital media outreach through OTT regulations, AI skilling and regional radio services - The Statesman",
           "summary": "Govt expands digital media outreach through OTT regulations, AI skilling and regional radio services The Statesman",
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEFlR1dTVEhJaWZTcDJOdm1SRXZrZGFTeVRhbVFZQnpVMy1YN0V3WXBhcF83M0t2ZkdUX3ZWTkpQcHUwd1hKVDNGV2g2MHQ5cUFWMDNQMXYxZjZFZUNrYTM3ZVJiNzctQjhPMktFRkNaMW1fTDNVQmdwU2hEVm5GbkpTUUNQTUJoSU9uSGJmb0JDZUFvM1RzQnVXVlFhclBrRnRqbm4tWW5uUlFRTnNBQTJWS1lyalVneEVoTEhibldFMjgtQmo0eEhiZUN2bEZCM1lPVXBZUVVrbm8waG9mUm1EN1fSAeoBQVVfeXFMTS1LNVMxQmVOSDAwVXBSN2tYMkxVbFpZSnR1YmhCV21aX3RueThtQzNkSTRPdXVUZFBxZUhhV0NqNzRkRWs5S1lHNWhGNnN4dldYVGRLdzZ5SnMySFgyU2VhekFYQjVaaGhWeVExUVVranRUOEhEM1pvVVBRSnVTSmswekoycmZOYlRDTENCTnhUemI0MjN2RmVITFRVZzQzZmI3NlFUZjVKRUdJR0VKRXN5Ql9xQVQwbXBMNEZ5akJtbnJvaVNLUnoxMzNuRGp4amNwNHNhY3hub1lWQ1pFbHRlTjdrT3RpYzln?oc=5",
           "source": "The Statesman",
           "date": "01 Jan 2027"
+        },
+        {
+          "title": "IT Rules 2021: OTT platforms and digital news rules - Mathrubhumi English",
+          "summary": "IT Rules 2021: OTT platforms and digital news rules Mathrubhumi English",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDVUQ0YzaFZCMHlobVZydkd6QzNCNUtwRFJQaHZMRmU0bG1YRUk5VUZqV1N0T1JpTzFuSWE4U0FKLU13YXQ4Mm5oM2pQTkYwT1JaY1ZRVGQzeS01eHNwbWFlbFFadTJZYW05Mnp5OGE3UHE1QTdlY0VaUkNsdE1paF9yT3hVYXVPY1kzb2RuSHpPZGhhUEJGYmhkRUhuMjdBUml0YVkzYVUyelFoT3cwX0Q5X3VnZ1o5N2xERE9hYlVKd9IBxwFBVV95cUxQZ3Nkekkxc2ZCUzc1TTRYNHh3czY2ZWFMMVBtTnpBVXhSUnMxN3JUUVVSbjhwOW1aMHZGYXZRb1Y2TGFnRUFZM2JBa1pDRF9QWlJJZmNkWDM5RVpJYzFmNUI5VF9SM1JxdDZickFyRlJmWU9peTFJTkxtbnRFUWR1UFhRU0o0blk2M3BEVWx6anh0eDF3dk4zNWZ5RDdCNjhGQS1jcDU1SThkWU9MZHlmcngxMDF4amlIRzZXNDhpSC1QNUxGN3Nn?oc=5",
+          "source": "Mathrubhumi English",
+          "date": "01 Jan 2027"
         }
       ],
       "mr": [
+        {
+          "title": "सरकार ओटीटी नियमावली, एआय कौशल्य विकास आणि प्रादेशिक रेडिओ सेवांद्वारे डिजिटल मीडियाची व्याप्ती वाढवत आहे - द स्टेट्समन",
+          "summary": "सरकारने ओटीटी नियमावली, एआय कौशल्य विकास आणि प्रादेशिक रेडिओ सेवांद्वारे डिजिटल मीडियाचा आवाका वाढवला द स्टेट्समन",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEFlR1dTVEhJaWZTcDJOdm1SRXZrZGFTeVRhbVFZQnpVMy1YN0V3WXBhcF83M0t2ZkdUX3ZWTkpQcHUwd1hKVDNGV2g2MHQ5cUFWMDNQMXYxZjZFZUNrYTM3ZVJiNzctQjhPMktFRkNaMW1fTDNVQmdwU2hEVm5GbkpTUUNQTUJoSU9uSGJmb0JDZUFvM1RzQnVXVlFhclBrRnRqbm4tWW5uUlFRTnNBQTJWS1lyalVneEVoTEhibldFMjgtQmo0eEhiZUN2bEZCM1lPVXBZUVVrbm8waG9mUm1EN1fSAeoBQVVfeXFMTS1LNVMxQmVOSDAwVXBSN2tYMkxVbFpZSnR1YmhCV21aX3RueThtQzNkSTRPdXVUZFBxZUhhV0NqNzRkRWs5S1lHNWhGNnN4dldYVGRLdzZ5SnMySFgyU2VhekFYQjVaaGhWeVExUVVranRUOEhEM1pvVVBRSnVTSmswekoycmZOYlRDTENCTnhUemI0MjN2RmVITFRVZzQzZmI3NlFUZjVKRUdJR0VKRXN5Ql9xQVQwbXBMNEZ5akJtbnJvaVNLUnoxMzNuRGp4amNwNHNhY3hub1lWQ1pFbHRlTjdrT3RpYzln?oc=5",
+          "source": "The Statesman",
+          "date": "01 Jan 2027"
+        },
         {
           "title": "आयटी नियम 2021: ओटीटी प्लॅटफॉर्म आणि डिजिटल न्यूज नियम - मातृभूमी इंग्रजी",
           "summary": "आयटी नियम 2021: ओटीटी प्लॅटफॉर्म आणि डिजिटल न्यूज नियम मातृभूमी इंग्रजी",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDVUQ0YzaFZCMHlobVZydkd6QzNCNUtwRFJQaHZMRmU0bG1YRUk5VUZqV1N0T1JpTzFuSWE4U0FKLU13YXQ4Mm5oM2pQTkYwT1JaY1ZRVGQzeS01eHNwbWFlbFFadTJZYW05Mnp5OGE3UHE1QTdlY0VaUkNsdE1paF9yT3hVYXVPY1kzb2RuSHpPZGhhUEJGYmhkRUhuMjdBUml0YVkzYVUyelFoT3cwX0Q5X3VnZ1o5N2xERE9hYlVKd9IBxwFBVV95cUxQZ3Nkekkxc2ZCUzc1TTRYNHh3czY2ZWFMMVBtTnpBVXhSUnMxN3JUUVVSbjhwOW1aMHZGYXZRb1Y2TGFnRUFZM2JBa1pDRF9QWlJJZmNkWDM5RVpJYzFmNUI5VF9SM1JxdDZickFyRlJmWU9peTFJTkxtbnRFUWR1UFhRU0o0blk2M3BEVWx6anh0eDF3dk4zNWZ5RDdCNjhGQS1jcDU1SThkWU9MZHlmcngxMDF4amlIRzZXNDhpSC1QNUxGN3Nn?oc=5",
           "source": "Mathrubhumi English",
           "date": "01 Jan 2027"
-        },
-        {
-          "title": "सरकार ओटीटी नियमावली, एआय कौशल्य विकास आणि प्रादेशिक रेडिओ सेवांच्या माध्यमातून डिजिटल मीडियाचा विस्तार करत आहे - द स्टेट्समन",
-          "summary": "सरकार ओटीटी नियमावली, एआय कौशल्य विकास आणि प्रादेशिक रेडिओ सेवांद्वारे डिजिटल मीडियाची व्याप्ती वाढवत आहे द स्टेट्समन",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEFlR1dTVEhJaWZTcDJOdm1SRXZrZGFTeVRhbVFZQnpVMy1YN0V3WXBhcF83M0t2ZkdUX3ZWTkpQcHUwd1hKVDNGV2g2MHQ5cUFWMDNQMXYxZjZFZUNrYTM3ZVJiNzctQjhPMktFRkNaMW1fTDNVQmdwU2hEVm5GbkpTUUNQTUJoSU9uSGJmb0JDZUFvM1RzQnVXVlFhclBrRnRqbm4tWW5uUlFRTnNBQTJWS1lyalVneEVoTEhibldFMjgtQmo0eEhiZUN2bEZCM1lPVXBZUVVrbm8waG9mUm1EN1fSAeoBQVVfeXFMTS1LNVMxQmVOSDAwVXBSN2tYMkxVbFpZSnR1YmhCV21aX3RueThtQzNkSTRPdXVUZFBxZUhhV0NqNzRkRWs5S1lHNWhGNnN4dldYVGRLdzZ5SnMySFgyU2VhekFYQjVaaGhWeVExUVVranRUOEhEM1pvVVBRSnVTSmswekoycmZOYlRDTENCTnhUemI0MjN2RmVITFRVZzQzZmI3NlFUZjVKRUdJR0VKRXN5Ql9xQVQwbXBMNEZ5akJtbnJvaVNLUnoxMzNuRGp4amNwNHNhY3hub1lWQ1pFbHRlTjdrT3RpYzln?oc=5",
-          "source": "The Statesman",
-          "date": "01 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "सूचना प्रौद्योगिकी नियम, 2021: ओटीटी प्लैटफ़ॉर्म और डिजिटल समाचार से जुड़े नियम - मातृभूमि इंग्लिश",
-          "summary": "सूचना प्रौद्योगिकी नियम, 2021: ओटीटी प्लैटफ़ॉर्म और डिजिटल न्यूज़ से जुड़े नियम मातृभूमि इंग्लिश",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDVUQ0YzaFZCMHlobVZydkd6QzNCNUtwRFJQaHZMRmU0bG1YRUk5VUZqV1N0T1JpTzFuSWE4U0FKLU13YXQ4Mm5oM2pQTkYwT1JaY1ZRVGQzeS01eHNwbWFlbFFadTJZYW05Mnp5OGE3UHE1QTdlY0VaUkNsdE1paF9yT3hVYXVPY1kzb2RuSHpPZGhhUEJGYmhkRUhuMjdBUml0YVkzYVUyelFoT3cwX0Q5X3VnZ1o5N2xERE9hYlVKd9IBxwFBVV95cUxQZ3Nkekkxc2ZCUzc1TTRYNHh3czY2ZWFMMVBtTnpBVXhSUnMxN3JUUVVSbjhwOW1aMHZGYXZRb1Y2TGFnRUFZM2JBa1pDRF9QWlJJZmNkWDM5RVpJYzFmNUI5VF9SM1JxdDZickFyRlJmWU9peTFJTkxtbnRFUWR1UFhRU0o0blk2M3BEVWx6anh0eDF3dk4zNWZ5RDdCNjhGQS1jcDU1SThkWU9MZHlmcngxMDF4amlIRzZXNDhpSC1QNUxGN3Nn?oc=5",
-          "source": "Mathrubhumi English",
-          "date": "01 Jan 2027"
-        },
-        {
-          "title": "सरकार ने OTT नियमों, AI स्किलिंग और क्षेत्रीय रेडियो सेवाओं के ज़रिए डिजिटल मीडिया की पहुँच का विस्तार किया - द स्टेट्समैन",
+          "title": "सरकार ने ओटीटी नियमों, AI स्किलिंग और क्षेत्रीय रेडियो सेवाओं के ज़रिए डिजिटल मीडिया की पहुँच का विस्तार किया - द स्टेट्समैन",
           "summary": "सरकार ने OTT नियमों, AI स्किलिंग और क्षेत्रीय रेडियो सेवाओं के ज़रिए डिजिटल मीडिया की पहुँच का विस्तार किया The Statesman",
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEFlR1dTVEhJaWZTcDJOdm1SRXZrZGFTeVRhbVFZQnpVMy1YN0V3WXBhcF83M0t2ZkdUX3ZWTkpQcHUwd1hKVDNGV2g2MHQ5cUFWMDNQMXYxZjZFZUNrYTM3ZVJiNzctQjhPMktFRkNaMW1fTDNVQmdwU2hEVm5GbkpTUUNQTUJoSU9uSGJmb0JDZUFvM1RzQnVXVlFhclBrRnRqbm4tWW5uUlFRTnNBQTJWS1lyalVneEVoTEhibldFMjgtQmo0eEhiZUN2bEZCM1lPVXBZUVVrbm8waG9mUm1EN1fSAeoBQVVfeXFMTS1LNVMxQmVOSDAwVXBSN2tYMkxVbFpZSnR1YmhCV21aX3RueThtQzNkSTRPdXVUZFBxZUhhV0NqNzRkRWs5S1lHNWhGNnN4dldYVGRLdzZ5SnMySFgyU2VhekFYQjVaaGhWeVExUVVranRUOEhEM1pvVVBRSnVTSmswekoycmZOYlRDTENCTnhUemI0MjN2RmVITFRVZzQzZmI3NlFUZjVKRUdJR0VKRXN5Ql9xQVQwbXBMNEZ5akJtbnJvaVNLUnoxMzNuRGp4amNwNHNhY3hub1lWQ1pFbHRlTjdrT3RpYzln?oc=5",
           "source": "The Statesman",
+          "date": "01 Jan 2027"
+        },
+        {
+          "title": "सूचना प्रौद्योगिकी नियम, 2021: ओटीटी प्लैटफ़ॉर्म और डिजिटल समाचार से जुड़े नियम - मातृभूमि इंग्लिश",
+          "summary": "आईटी नियम 2021: ओटीटी प्लैटफ़ॉर्म और डिजिटल न्यूज़ नियम मातृभूमि अंग्रेज़ी",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDVUQ0YzaFZCMHlobVZydkd6QzNCNUtwRFJQaHZMRmU0bG1YRUk5VUZqV1N0T1JpTzFuSWE4U0FKLU13YXQ4Mm5oM2pQTkYwT1JaY1ZRVGQzeS01eHNwbWFlbFFadTJZYW05Mnp5OGE3UHE1QTdlY0VaUkNsdE1paF9yT3hVYXVPY1kzb2RuSHpPZGhhUEJGYmhkRUhuMjdBUml0YVkzYVUyelFoT3cwX0Q5X3VnZ1o5N2xERE9hYlVKd9IBxwFBVV95cUxQZ3Nkekkxc2ZCUzc1TTRYNHh3czY2ZWFMMVBtTnpBVXhSUnMxN3JUUVVSbjhwOW1aMHZGYXZRb1Y2TGFnRUFZM2JBa1pDRF9QWlJJZmNkWDM5RVpJYzFmNUI5VF9SM1JxdDZickFyRlJmWU9peTFJTkxtbnRFUWR1UFhRU0o0blk2M3BEVWx6anh0eDF3dk4zNWZ5RDdCNjhGQS1jcDU1SThkWU9MZHlmcngxMDF4amlIRzZXNDhpSC1QNUxGN3Nn?oc=5",
+          "source": "Mathrubhumi English",
           "date": "01 Jan 2027"
         }
       ]
@@ -466,42 +466,42 @@
           "date": "01 Jan 2027"
         },
         {
-          "title": "India’s gaming ban sends investors towards U.S. prediction markets - sports.economictimes.indiatimes.com",
-          "summary": "India’s gaming ban sends investors towards U.S. prediction markets sports.economictimes.indiatimes.com",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMHdhdkFkS0w3WFJ0UThmcEt2UFl1Mkd0c29SNDdTUnFTZjc5WkcyU3N2YVB2U3hvcUt5Nm5lRXNOQXR0MHFNaVp0UmxuRV9mREtLSXpqak5BTFBsYmVGUVdwc01LR2k1dFY5S0NsQ0R5aTBhTVVPU3JXRmNRYTVNazUxSU9ueUhVVjZsdjdxVGdTem5wQWlDLUlleFpvUUhMeUtVUGhQNmI1MnZxOVVTWW91WE5NbEF1WS1IMVJNNC1ZNjVxTXpRZXpoM3NOOUVQQlJ5bTM0WmXSAd4BQVVfeXFMTlpMUEs1c2RCMGJTbnNuV3NRV1JYSWJnaU5jc19WVDllV0hFdTNCaEN3UElzS09Pa3RPcmZodWlWbDNUanpuSkFfYkh2ZG43b1dMUnNMVXdNQ2dqT3lzbGw5S1JIeWRqQ3B4MDhFVTB3QTM4aDBIaVZneEJabXg5VnNpLWxQb051Q1NZUE1fYzVlenVYZ054aTh3VlZoazNPZk9xYUlsRWRjWVdDeFlWdVB0MnBLRUk3TEZSZ1Qya1B4eml0TU84UkhobWZRUVd1bS1zMjRjQkVFLXpZcERR?oc=5",
-          "source": "sports.economictimes.indiatimes.com",
+          "title": "India Gaming Industry 2026: $1.5B Without Real Money - shattered.io",
+          "summary": "India Gaming Industry 2026: $1.5B Without Real Money shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbHFvMmxTQm1SbUFFell2SFo0ZnpHSzczZ2ZfekFHaTBDeDlSLXBOXy1wWmg5VnpfQkJUdG9Tdkg3aG5CbzlWaS1XS1BxMTJwVE0tektrUUhXejdSTnR4Y2o3Wm1SLU9ybktKNVQ0UjNELU5VSFhONFY2UHZKal95bGQ5TXM4aUpDR0xOYnpZbXcxcGxveDI2anRjUGJ4bTJWa1lJdHBfNGk?oc=5",
+          "source": "shattered.io",
           "date": "01 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "BGIS 2027 सुधारित ग्राइंड आणि चाहत्यांच्या मदतीने 2 कोटी रुपयांच्या पलीकडे वाढणाऱ्या प्राइज पूलसह सुरतला रवाना - ANI न्यूज",
-          "summary": "BGIS 2027 सुधारित ग्राइंड आणि चाहत्यांच्या मदतीने 2 कोटी रुपयांच्या पलीकडे वाढणाऱ्या प्राइज पूलसह सुरतला रवाना होत आहे ANI न्यूज",
+          "title": "BGIS 2027 सुधारित ग्राइंड आणि चाहत्यांच्या मदतीने 2 कोटी रुपयांच्या पलीकडे वाढणाऱ्या प्राइज पूलसह सुरतला रवाना होत आहे - ANI न्यूज",
+          "summary": "BGIS 2027 सूरतमध्ये नव्या जोमाने आणि चाहत्यांच्या मदतीने 2 कोटी रुपयांच्या पलीकडे वाढणाऱ्या प्राइज पूलसह दाखल होत आहे ANI News",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTHRmanlBa2pENm9YblM5a0xuY2d5N1RqdXZsYnVzcWtickRsUTBha1JJcTJJa1FPNTlLRXc0U29ZbndWZzUzcjZobmRyRzY0UDJTT21CUm10bU1TdE9hTHZDTjRvSVZQcS0wSm13QmNQS2tFTTBQdlpOUHJyQnh5T0FNeFhRSDl1N0drNXduUWhmcVdJR181aVNkZGozRFVKY014Z000NGxyTnAyeElnZTB3bzJaY3JabVVoNmRmdHAwVDkwMnJFRXprN0Y4eDNxeTdYX01lLXZSVDVXR3g3aVl1X0JxSWZC?oc=5",
           "source": "ANI News",
           "date": "01 Jan 2027"
         },
         {
-          "title": "भारताच्या गेमिंग बंदीमुळे गुंतवणूकदार अमेरिकेच्या प्रेडिक्शन मार्केट्सकडे वळले - sports.economictimes.indiatimes.com",
-          "summary": "भारताच्या गेमिंग बंदीमुळे गुंतवणूकदार अमेरिकेच्या प्रेडिक्शन मार्केट्सकडे वळले आहेत sports.economictimes.indiatimes.com",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMHdhdkFkS0w3WFJ0UThmcEt2UFl1Mkd0c29SNDdTUnFTZjc5WkcyU3N2YVB2U3hvcUt5Nm5lRXNOQXR0MHFNaVp0UmxuRV9mREtLSXpqak5BTFBsYmVGUVdwc01LR2k1dFY5S0NsQ0R5aTBhTVVPU3JXRmNRYTVNazUxSU9ueUhVVjZsdjdxVGdTem5wQWlDLUlleFpvUUhMeUtVUGhQNmI1MnZxOVVTWW91WE5NbEF1WS1IMVJNNC1ZNjVxTXpRZXpoM3NOOUVQQlJ5bTM0WmXSAd4BQVVfeXFMTlpMUEs1c2RCMGJTbnNuV3NRV1JYSWJnaU5jc19WVDllV0hFdTNCaEN3UElzS09Pa3RPcmZodWlWbDNUanpuSkFfYkh2ZG43b1dMUnNMVXdNQ2dqT3lzbGw5S1JIeWRqQ3B4MDhFVTB3QTM4aDBIaVZneEJabXg5VnNpLWxQb051Q1NZUE1fYzVlenVYZ054aTh3VlZoazNPZk9xYUlsRWRjWVdDeFlWdVB0MnBLRUk3TEZSZ1Qya1B4eml0TU84UkhobWZRUVd1bS1zMjRjQkVFLXpZcERR?oc=5",
-          "source": "sports.economictimes.indiatimes.com",
+          "title": "भारतीय गेमिंग उद्योग 2026: रिअल मनीशिवाय $1.5 अब्ज - shattered.io",
+          "summary": "भारतीय गेमिंग उद्योग 2026: $1.5B रिअल मनीशिवाय shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbHFvMmxTQm1SbUFFell2SFo0ZnpHSzczZ2ZfekFHaTBDeDlSLXBOXy1wWmg5VnpfQkJUdG9Tdkg3aG5CbzlWaS1XS1BxMTJwVE0tektrUUhXejdSTnR4Y2o3Wm1SLU9ybktKNVQ0UjNELU5VSFhONFY2UHZKal95bGQ5TXM4aUpDR0xOYnpZbXcxcGxveDI2anRjUGJ4bTJWa1lJdHBfNGk?oc=5",
+          "source": "shattered.io",
           "date": "01 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "BGIS 2027 सूरत में होने जा रहा है, जिसमें पहले से बेहतर तरीके से मुकाबला होगा और फ़ैंस की मदद से प्राइज़ पूल 2 करोड़ रुपये से भी ज़्यादा हो जाएगा - ANI न्यूज़",
-          "summary": "BGIS 2027 सूरत में होने जा रहा है, जिसमें एक नया अंदाज़ देखने को मिलेगा और फ़ैंस की मदद से प्राइज़ पूल 2 करोड़ रुपये से भी ज़्यादा हो जाएगा ANI News",
+          "title": "BGIS 2027 सूरत में होने जा रहा है, जिसमें गेमिंग का नया अंदाज़ देखने को मिलेगा और फ़ैंस की मदद से प्राइज़ पूल 2 करोड़ रुपये से भी ज़्यादा हो जाएगा - ANI न्यूज़",
+          "summary": "BGIS 2027 सूरत की ओर बढ़ रहा है, साथ में लाया है एक नया अंदाज़ और एक ऐसा प्राइज़ पूल, जिसे बढ़ाने में फ़ैंस मदद करेंगे और इसकी राशि 2 करोड़ रुपये से भी ज़्यादा हो जाएगी ANI News",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTHRmanlBa2pENm9YblM5a0xuY2d5N1RqdXZsYnVzcWtickRsUTBha1JJcTJJa1FPNTlLRXc0U29ZbndWZzUzcjZobmRyRzY0UDJTT21CUm10bU1TdE9hTHZDTjRvSVZQcS0wSm13QmNQS2tFTTBQdlpOUHJyQnh5T0FNeFhRSDl1N0drNXduUWhmcVdJR181aVNkZGozRFVKY014Z000NGxyTnAyeElnZTB3bzJaY3JabVVoNmRmdHAwVDkwMnJFRXprN0Y4eDNxeTdYX01lLXZSVDVXR3g3aVl1X0JxSWZC?oc=5",
           "source": "ANI News",
           "date": "01 Jan 2027"
         },
         {
-          "title": "भारत में गेमिंग पर प्रतिबंध के चलते निवेशक अमेरिकी प्रेडिक्शन मार्केट की ओर रुख कर रहे हैं - sports.economictimes.indiatimes.com",
-          "summary": "भारत में गेमिंग पर प्रतिबंध लगने से निवेशक अमेरिकी प्रेडिक्शन मार्केट की ओर रुख कर रहे हैं sports.economictimes.indiatimes.com",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMHdhdkFkS0w3WFJ0UThmcEt2UFl1Mkd0c29SNDdTUnFTZjc5WkcyU3N2YVB2U3hvcUt5Nm5lRXNOQXR0MHFNaVp0UmxuRV9mREtLSXpqak5BTFBsYmVGUVdwc01LR2k1dFY5S0NsQ0R5aTBhTVVPU3JXRmNRYTVNazUxSU9ueUhVVjZsdjdxVGdTem5wQWlDLUlleFpvUUhMeUtVUGhQNmI1MnZxOVVTWW91WE5NbEF1WS1IMVJNNC1ZNjVxTXpRZXpoM3NOOUVQQlJ5bTM0WmXSAd4BQVVfeXFMTlpMUEs1c2RCMGJTbnNuV3NRV1JYSWJnaU5jc19WVDllV0hFdTNCaEN3UElzS09Pa3RPcmZodWlWbDNUanpuSkFfYkh2ZG43b1dMUnNMVXdNQ2dqT3lzbGw5S1JIeWRqQ3B4MDhFVTB3QTM4aDBIaVZneEJabXg5VnNpLWxQb051Q1NZUE1fYzVlenVYZ054aTh3VlZoazNPZk9xYUlsRWRjWVdDeFlWdVB0MnBLRUk3TEZSZ1Qya1B4eml0TU84UkhobWZRUVd1bS1zMjRjQkVFLXpZcERR?oc=5",
-          "source": "sports.economictimes.indiatimes.com",
+          "title": "भारत का गेमिंग उद्योग 2026: असली पैसे के बिना $1.5 बिलियन - shattered.io",
+          "summary": "भारत का गेमिंग उद्योग 2026: असली पैसे के बिना $1.5 बिलियन shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbHFvMmxTQm1SbUFFell2SFo0ZnpHSzczZ2ZfekFHaTBDeDlSLXBOXy1wWmg5VnpfQkJUdG9Tdkg3aG5CbzlWaS1XS1BxMTJwVE0tektrUUhXejdSTnR4Y2o3Wm1SLU9ybktKNVQ0UjNELU5VSFhONFY2UHZKal95bGQ5TXM4aUpDR0xOYnpZbXcxcGxveDI2anRjUGJ4bTJWa1lJdHBfNGk?oc=5",
+          "source": "shattered.io",
           "date": "01 Jan 2027"
         }
       ]
@@ -525,7 +525,7 @@
       ],
       "mr": [
         {
-          "title": "दिल्लीतील एका व्यक्तीने एकेकाळी रोजीरोटीसाठी रिक्षा चालवली, 15 व्या वर्षी टीव्ही दुरुस्त करण्यास सुरुवात केली; दशकानंतर, त्यांची कंपनी - द इकॉनॉमिक टाइम्स",
+          "title": "दिल्लीच्या या व्यक्तीने एकेकाळी रोजीरोटीसाठी रिक्षा चालवली, 15 व्या वर्षी टीव्ही दुरुस्त करण्याचे काम सुरू केले; दशकानंतर, त्यांची कंपनी - द इकॉनॉमिक टाइम्स",
           "summary": "दिल्लीतील एका व्यक्तीने एकेकाळी रोजीरोटीसाठी रिक्षा चालवली, 15 व्या वर्षी टीव्ही दुरुस्त करण्यास सुरुवात केली; दशकानंतर, त्यांची कंपनी द इकॉनॉमिक टाईम्समध्ये आली",
           "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOWXhwTWlHNGk3S3dZMnY4MHViMjE1V3JTZmRuYlJVM2QydktETVkySzVhZ1g0elZaS3BoWXJLN1haVENhOHJlcHhkZnd5YTJGQjhrMkFBZ25nb2I0bjJIVGFDLTFabGRFbEdKR2JzZTF5Q1BlSEhXS1g2c2tCVW4yQkM2OU9WRm9rdjRBb092cF9sQWhWaFNUNkx0STR2SGlnMGI5WFhET2V4SUgwLVBzMnNNQTFFWUVJSU12aUZyQzEwZkRPXzMyUWhHTFdGajNQd1NwQkI1eUNGa1NZSUlIaV9mZ2ZCZERfbXNoNldYMXh0c0doak5MNTY4d3lGWjF6NjBZaG50cVBhZFRzMDNPT0NtWFdSSm1PTFU0c1N5Zi13VmtwQjZFX3o0Q25leUFvWjJhZEwwZEZlYXQ3eEY4QmpWcEIyZFAxRGJINGxUeFRfX0nSAdgCQVVfeXFMTU1aZXZJSXBSSU42eU10Tnc5OEFZbF96WU5yaTE2SE5Xd00tdWtId1kzTkw4ZUFDWVRDRko0M0x5djVZckY5YnphRXlvUXVYaExQRVp6SUhYa0s4UldpaTJ4RDVVWHVXcnJreGM3TE9GRHRmcFNTZXhxSktqTE5Tb1BJek5Yd05Ya0FFNlVMTGN1R044UHRHTjNXU09Eb25qejU5WVR1RnlNZkM0UGlkUmJBVHUyUnpId0hXSHRmbTlKXzVndFBLdy1CM0p4NVgxYnVfRE1NQWxNU1lEUzBYRV9KdUhCTVNXcUtvOVhsRnhJVGszSUQ5Sm1rdWxkRWV2QmhoNGNwVmJlV3lRWUhRTi1Od3IyTHBRc1p2RTM1emVWRExRNFNmYkYyTzJQXzUwNTI1UTNSWGhPbWMyQWtBUGZFaTFkczFjYWNVMWlfMEp1emdYUDhyOUY?oc=5",
           "source": "The Economic Times",
@@ -541,7 +541,7 @@
       ],
       "hi": [
         {
-          "title": "दिल्ली के इस व्यक्ति ने कभी आजीविका के लिए रिक्शा चलाया था, 15 साल की उम्र में टीवी की मरम्मत का काम शुरू किया; दशकों बाद, उनकी कंपनी - द इकोनॉमिक टाइम्स",
+          "title": "दिल्ली के इस व्यक्ति ने कभी आजीविका के लिए रिक्शा चलाया था, 15 साल की उम्र में टीवी की मरम्मत का काम शुरू किया; दशकों बाद, उनकी कंपनी... - द इकोनॉमिक टाइम्स",
           "summary": "दिल्ली के इस व्यक्ति ने कभी आजीविका के लिए रिक्शा चलाया था, 15 साल की उम्र में टीवी की मरम्मत का काम शुरू किया; दशकों बाद, उनकी कंपनी ने द इकोनॉमिक टाइम्स में जगह बनाई",
           "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOWXhwTWlHNGk3S3dZMnY4MHViMjE1V3JTZmRuYlJVM2QydktETVkySzVhZ1g0elZaS3BoWXJLN1haVENhOHJlcHhkZnd5YTJGQjhrMkFBZ25nb2I0bjJIVGFDLTFabGRFbEdKR2JzZTF5Q1BlSEhXS1g2c2tCVW4yQkM2OU9WRm9rdjRBb092cF9sQWhWaFNUNkx0STR2SGlnMGI5WFhET2V4SUgwLVBzMnNNQTFFWUVJSU12aUZyQzEwZkRPXzMyUWhHTFdGajNQd1NwQkI1eUNGa1NZSUlIaV9mZ2ZCZERfbXNoNldYMXh0c0doak5MNTY4d3lGWjF6NjBZaG50cVBhZFRzMDNPT0NtWFdSSm1PTFU0c1N5Zi13VmtwQjZFX3o0Q25leUFvWjJhZEwwZEZlYXQ3eEY4QmpWcEIyZFAxRGJINGxUeFRfX0nSAdgCQVVfeXFMTU1aZXZJSXBSSU42eU10Tnc5OEFZbF96WU5yaTE2SE5Xd00tdWtId1kzTkw4ZUFDWVRDRko0M0x5djVZckY5YnphRXlvUXVYaExQRVp6SUhYa0s4UldpaTJ4RDVVWHVXcnJreGM3TE9GRHRmcFNTZXhxSktqTE5Tb1BJek5Yd05Ya0FFNlVMTGN1R044UHRHTjNXU09Eb25qejU5WVR1RnlNZkM0UGlkUmJBVHUyUnpId0hXSHRmbTlKXzVndFBLdy1CM0p4NVgxYnVfRE1NQWxNU1lEUzBYRV9KdUhCTVNXcUtvOVhsRnhJVGszSUQ5Sm1rdWxkRWV2QmhoNGNwVmJlV3lRWUhRTi1Od3IyTHBRc1p2RTM1emVWRExRNFNmYkYyTzJQXzUwNTI1UTNSWGhPbWMyQWtBUGZFaTFkczFjYWNVMWlfMEp1emdYUDhyOUY?oc=5",
           "source": "The Economic Times",
@@ -575,14 +575,14 @@
       ],
       "mr": [
         {
-          "title": "संरक्षण मंत्रालयाच्या 2026 च्या आढाव्यात विक्रमी उत्पादन, निर्यात, 7.85 लाख कोटी रुपयांचे बजेट - ANI News",
-          "summary": "संरक्षण मंत्रालयाच्या 2026 च्या आढाव्यात उत्पादन, निर्यात आणि 7.85 लाख कोटी रुपयांच्या अर्थसंकल्पाची नोंद झाली आहे ANI News",
+          "title": "संरक्षण मंत्रालयाच्या 2026 च्या आढाव्यात विक्रमी उत्पादन, निर्यात, 7.85 लाख कोटी रुपयांचे बजेट - ANI न्यूज",
+          "summary": "संरक्षण मंत्रालयाच्या 2026 च्या आढाव्यात विक्रमी उत्पादन, निर्यात, 7.85 लाख कोटी रुपयांच्या अर्थसंकल्पावर भर ANI News",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTTBKWU1UOHlkdDkwSEgyNlJQYXRJeXRmdDRyZkVfUFNQYXNhc2V2VldSS080YUNScjVLMVJsWWoxeUJhb2FiR2FuNk5qcmZmN01NaVUySnEzWEdoX0Z5YjJWUTNsVlZRY0dIcXBKTXNZT2dIY3BSaVNCdTVlU2lYLTR3TTNPM293a2FhemVNVVdrLWZwQklUTzhXYjJvR280MlhHam9qMjNsbWZiQUFaRHNKaERSWGtOQm9VRHZBa3ppS0Zob3FIWG9FV1dPbGtKLTBmTmRfczlVVFRFTFVlQnZSc3Q3ZGlEOVltSQ?oc=5",
           "source": "ANI News",
           "date": "01 Jan 2027"
         },
         {
-          "title": "2027 साठी भारताची मोठी संरक्षण खरेदी यादी: 3.25 लाख कोटी रुपयांचे राफेल जेट्स, 70,000 कोटी रुपयांचे स्टेल्थ - द इकॉनॉमिक टाइम्स",
+          "title": "भारताची 2027 साठी मोठी संरक्षण खरेदी यादी: 3.25 लाख कोटी रुपयांची राफेल विमाने, 70,000 कोटी रुपयांची स्टेल्थ - द इकॉनॉमिक टाइम्स",
           "summary": "2027 साठी भारताची मोठी संरक्षण खरेदी यादी: 3.25 लाख कोटी रुपयांचे राफेल जेट्स, 70,000 कोटी रुपयांचे स्टेल्थ द इकॉनॉमिक टाइम्स",
           "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxORVA1aG1sdTBkZVdiUVhKdVFBdTNQbjltSlVEYjJsTDRoRGExSGNjYnFnNEVOT3dNQjZrbDFJOHdUQ1hpZnQxVXo5RE81TlFCMHRnTHpxaFhkSUgxWlliYVR0RTNFbjN6VGlkY2lVaGFNQ2lWWk1xc0VvdDJnRkZaUThydjRtcVNxN0ZMcjFXSERFZEtQOXJMcW9QQVFtZmktemtJZ3l1bVZXWGdvYnFYNGlBRC1Ob0dQNDdkMS1ISVA1Wm0yTXpDT1Vha3BjOXJ4QkhPVEE2TkZYTWttakZ3SC1jdWVsc3dQZHBqZUhTNl9LYldwak9kcTRhLXpFeWo0YldaYkZZXzgzbTFFbGY1Y01R0gGXAkFVX3lxTE1oUVlkTWJyVXZMRTNPWUxfblBMdS1KV0VpWnhLTFE2bEo1dzNxT3R1Zkp1RWxJeXFKTUNYQXlJdjRvUHhJX0xTblFNeUVNQ3dXMUEwcFdNbm0wSEdMa1BmaFYxMWlsQXNvTzhKSktOQ2t1TS02MFQ5Mnc2S19ZOGFXXzNsalVjVDY4SXRIU2dyVDE0cjRtV0F0MHJERHZRNUhfdHlldTRSaGdOTWdOTDJpeC13STJqdVlYRDJtWW1YZllQUzRLX1Y2dGdkdUtHbXM3Ni1qaWUwMXlOT25oRE9zeUFheVMxX0txYkdzSUNRR0k1R1dMaHk1WnFDRk9PZml0b1ROZ3NkMlFESFFQaUhoYnJnb2M0dw?oc=5",
           "source": "The Economic Times",
@@ -591,15 +591,15 @@
       ],
       "hi": [
         {
-          "title": "रक्षा मंत्रालय की 2026 की समीक्षा में रिकॉर्ड उत्पादन, निर्यात और 7.85 लाख करोड़ रुपये के बजट का ज़िक्र - ANI News",
+          "title": "रक्षा मंत्रालय की 2026 की समीक्षा में रिकॉर्ड उत्पादन, निर्यात, 7.85 लाख करोड़ रुपये के बजट पर प्रकाश डाला गया - ANI न्यूज़",
           "summary": "रक्षा मंत्रालय की 2026 की समीक्षा में रिकॉर्ड उत्पादन, निर्यात और 7.85 लाख करोड़ रुपये के बजट पर प्रकाश डाला गया ANI News",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTTBKWU1UOHlkdDkwSEgyNlJQYXRJeXRmdDRyZkVfUFNQYXNhc2V2VldSS080YUNScjVLMVJsWWoxeUJhb2FiR2FuNk5qcmZmN01NaVUySnEzWEdoX0Z5YjJWUTNsVlZRY0dIcXBKTXNZT2dIY3BSaVNCdTVlU2lYLTR3TTNPM293a2FhemVNVVdrLWZwQklUTzhXYjJvR280MlhHam9qMjNsbWZiQUFaRHNKaERSWGtOQm9VRHZBa3ppS0Zob3FIWG9FV1dPbGtKLTBmTmRfczlVVFRFTFVlQnZSc3Q3ZGlEOVltSQ?oc=5",
           "source": "ANI News",
           "date": "01 Jan 2027"
         },
         {
-          "title": "भारत की 2027 तक की बड़ी रक्षा खरीद सूची: 3.25 लाख करोड़ रुपये की राफ़ेल जेट्स, 70,000 करोड़ रुपये के स्टील्थ - द इकोनॉमिक टाइम्स",
-          "summary": "भारत की 2027 तक की बड़ी रक्षा खरीद सूची: 3.25 लाख करोड़ रुपये मूल्य के राफ़ेल जेट, 70,000 करोड़ रुपये मूल्य के स्टील्थ The Economic Times",
+          "title": "2027 के लिए भारत की लंबी रक्षा खरीद सूची: 3.25 लाख करोड़ रुपये की राफ़ेल जेट्स, 70,000 करोड़ रुपये की स्टील्थ - द इकोनॉमिक टाइम्स",
+          "summary": "2027 के लिए भारत की लंबी रक्षा खरीद सूची: 3.25 लाख करोड़ रुपये की राफ़ेल जेट्स, 70,000 करोड़ रुपये की स्टील्थ The Economic Times",
           "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxORVA1aG1sdTBkZVdiUVhKdVFBdTNQbjltSlVEYjJsTDRoRGExSGNjYnFnNEVOT3dNQjZrbDFJOHdUQ1hpZnQxVXo5RE81TlFCMHRnTHpxaFhkSUgxWlliYVR0RTNFbjN6VGlkY2lVaGFNQ2lWWk1xc0VvdDJnRkZaUThydjRtcVNxN0ZMcjFXSERFZEtQOXJMcW9QQVFtZmktemtJZ3l1bVZXWGdvYnFYNGlBRC1Ob0dQNDdkMS1ISVA1Wm0yTXpDT1Vha3BjOXJ4QkhPVEE2TkZYTWttakZ3SC1jdWVsc3dQZHBqZUhTNl9LYldwak9kcTRhLXpFeWo0YldaYkZZXzgzbTFFbGY1Y01R0gGXAkFVX3lxTE1oUVlkTWJyVXZMRTNPWUxfblBMdS1KV0VpWnhLTFE2bEo1dzNxT3R1Zkp1RWxJeXFKTUNYQXlJdjRvUHhJX0xTblFNeUVNQ3dXMUEwcFdNbm0wSEdMa1BmaFYxMWlsQXNvTzhKSktOQ2t1TS02MFQ5Mnc2S19ZOGFXXzNsalVjVDY4SXRIU2dyVDE0cjRtV0F0MHJERHZRNUhfdHlldTRSaGdOTWdOTDJpeC13STJqdVlYRDJtWW1YZllQUzRLX1Y2dGdkdUtHbXM3Ni1qaWUwMXlOT25oRE9zeUFheVMxX0txYkdzSUNRR0k1R1dMaHk1WnFDRk9PZml0b1ROZ3NkMlFESFFQaUhoYnJnb2M0dw?oc=5",
           "source": "The Economic Times",
           "date": "01 Jan 2027"
@@ -616,42 +616,42 @@
           "date": "01 Jan 2027"
         },
         {
-          "title": "How satellites and artificial intelligence can make Indian agriculture climate-smart - The Indian Express",
-          "summary": "How satellites and artificial intelligence can make Indian agriculture climate-smart The Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU2J6bWdwbHdPb052bzlpVVNXMUI5REt1N2N2bzM4R3RGOEVkUlN1SklYYkNpamhhUWZKeEI3aEk0SnNDdzlmZzZ6S0VXZXpDVzgtTnZSM1NVSWpvN0U4MVRTcjVlcGRqdUx6Szd6a1hHdGlqMWVkQ0NpOWkwMjVNaHo5QXZEc3ZGdk51WEpVcmpHN0s4RHlpWFVQdU14X05hMHd1VDhXRWJxQ1pMeW8yY3JVUks2YUhncmJXak56RXgtQlpmMVZ4X1QwdXhKVFNzb09r0gHaAUFVX3lxTE5MYnRYMklteG1aSUNOZG9ZdUQwU1pYUDN4YklySGh3SWpTak95NC1hZWR5WjQ1X3FxblFfRW9wS3k4THRtOTJyYW5CaFdUTGluTENsLUtrMXRiOWgtSVg5Y21Md2JlMi02eGV0X0xJdXl6LWFTT0hQa3JmZnhoanVtN051ZFl4dVlJU1VrWUFrc09ody1GZXEzeHJXZ29CYjktamtBSS02S2Jyem9zaXVxcy05R291Znhvc2djN2UtbDBPTWN6SnNqLVJnY0xSdGEyckYxaTVnbWp3?oc=5",
-          "source": "The Indian Express",
+          "title": "8 Best Drone Stocks To Buy In India For December 2026 - Samco",
+          "summary": "8 Best Drone Stocks To Buy In India For December 2026 Samco",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWkNrYml5YmhUSVJ2Y2pDNkFZYmg5dTJwOGxoYjczRGptT2dFeTFzQmczeFNXeXBLNm5OeWkxYjBaaHp6SERLVlg3cXhXS0dkYnJNTkV2M0cyNkxybVBrc283WlBMMlFUSmJlVWhvX2F0UVFu?oc=5",
+          "source": "Samco",
           "date": "01 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "रेकॉर्डब्रेक कापणीपासून ते कृत्रिम बुद्धिमत्तेवर आधारित शेतीपर्यंत: 2026 मध्ये भारताने आपला कृषी क्षेत्र कसा बदलला - ऑर्गनायझर",
-          "summary": "रेकॉर्डब्रेक कापणीपासून ते कृत्रिम बुद्धिमत्तेवर आधारित शेतीपर्यंत: भारताने 2026 मध्ये आपल्या कृषी क्षेत्राचे परिवर्तन कसे केले आयोजक",
+          "title": "रेकॉर्डब्रेक कापणीपासून ते कृत्रिम बुद्धिमत्ता-आधारित शेतीपर्यंत: 2026 मध्ये भारताने आपला कृषी क्षेत्र कसा बदलला - ऑर्गनायझर",
+          "summary": "रेकॉर्डब्रेक कापण्यांपासून ते कृत्रिम बुद्धिमत्ता-आधारित शेतीपर्यंत: 2026 मध्ये भारताने आपला कृषी क्षेत्र कसा बदलला आयोजक",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa2FnSTRRMGNBNndfdURjWm14NUswbjhUMl9JeUpiMlppQmFDbDBkUk9udTV4Qmphd2ZEMWRuUXlqVTRIbkw2WG9hT0pBV2VpUlBwVkI4Q0stdzQ5cjJmODNkUF9GZGNUVWtCdUtBQm10SkR4cnA5UlNOY1drQ19qbWZzZzJ5UFpoaFVXSHJ2V3FNcGcxVG51N0hyaHFsNm1PNHoySjZhdmtsWklyWEFjLUxCaXdMY3Iyb0JaN3d1U3BjNGljMXBCZnB4d2FRZVZtaFJtMUg0UVA3SXhs0gHiAUFVX3lxTE5vV2FUQ1h0UTJ0ZG05UkRlUkpSdWUzMzJxQkhOZmlvM2JwRFhSbzVLSWlFWFZ6eTZiV045NTZUdm9uOG9XYnJPVEFQY3NwR2hnblRhRHVIaVB6LUVvbjE4cFJVWEtsSkp5ZWpybmxhZk5jaTE1Z1BJcVFoYnI3dUNKUGlnalRQd0M0amt3OWg4VXVkTHFScU1SUUg2c000T3ZUTVZiajdwSU9kek5pZXJXbTQtSXZTY045MXpiaU4wT3RZYm9qbUhBTkhIQlFSR21rMXRDME1HZEZVb3phSjdCVUE?oc=5",
           "source": "Organiser",
           "date": "01 Jan 2027"
         },
         {
-          "title": "उपग्रह आणि कृत्रिम बुद्धिमत्ता भारतीय शेतीला हवामान-स्मार्ट कसे बनवू शकतात - द इंडियन एक्सप्रेस",
-          "summary": "उपग्रह आणि कृत्रिम बुद्धिमत्ता भारतीय शेतीला हवामान-स्मार्ट कसे बनवू शकतात द इंडियन एक्सप्रेस",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU2J6bWdwbHdPb052bzlpVVNXMUI5REt1N2N2bzM4R3RGOEVkUlN1SklYYkNpamhhUWZKeEI3aEk0SnNDdzlmZzZ6S0VXZXpDVzgtTnZSM1NVSWpvN0U4MVRTcjVlcGRqdUx6Szd6a1hHdGlqMWVkQ0NpOWkwMjVNaHo5QXZEc3ZGdk51WEpVcmpHN0s4RHlpWFVQdU14X05hMHd1VDhXRWJxQ1pMeW8yY3JVUks2YUhncmJXak56RXgtQlpmMVZ4X1QwdXhKVFNzb09r0gHaAUFVX3lxTE5MYnRYMklteG1aSUNOZG9ZdUQwU1pYUDN4YklySGh3SWpTak95NC1hZWR5WjQ1X3FxblFfRW9wS3k4THRtOTJyYW5CaFdUTGluTENsLUtrMXRiOWgtSVg5Y21Md2JlMi02eGV0X0xJdXl6LWFTT0hQa3JmZnhoanVtN051ZFl4dVlJU1VrWUFrc09ody1GZXEzeHJXZ29CYjktamtBSS02S2Jyem9zaXVxcy05R291Znhvc2djN2UtbDBPTWN6SnNqLVJnY0xSdGEyckYxaTVnbWp3?oc=5",
-          "source": "The Indian Express",
+          "title": "डिसेंबर 2026 मध्ये भारतात खरेदी करण्यासाठी 8 सर्वोत्तम ड्रोन स्टॉक्स - सॅमको",
+          "summary": "डिसेंबर 2026 मध्ये भारतात खरेदी करण्यासाठी 8 सर्वोत्तम ड्रोन स्टॉक्स सॅमको",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWkNrYml5YmhUSVJ2Y2pDNkFZYmg5dTJwOGxoYjczRGptT2dFeTFzQmczeFNXeXBLNm5OeWkxYjBaaHp6SERLVlg3cXhXS0dkYnJNTkV2M0cyNkxybVBrc283WlBMMlFUSmJlVWhvX2F0UVFu?oc=5",
+          "source": "Samco",
           "date": "01 Jan 2027"
         }
       ],
       "hi": [
         {
           "title": "रिकॉर्ड फ़सलों से लेकर AI-संचालित खेती तक: भारत ने 2026 में अपने कृषि क्षेत्र को किस तरह बदला - ऑर्गेनाइज़र",
-          "summary": "रिकॉर्ड स्तर की फसलों से लेकर AI-संचालित खेती तक: भारत ने 2026 में अपने कृषि क्षेत्र को किस तरह बदला आयोजक",
+          "summary": "रिकॉर्ड पैदावार से लेकर AI-संचालित खेती तक: भारत ने 2026 में अपने कृषि क्षेत्र को किस तरह बदला आयोजक",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa2FnSTRRMGNBNndfdURjWm14NUswbjhUMl9JeUpiMlppQmFDbDBkUk9udTV4Qmphd2ZEMWRuUXlqVTRIbkw2WG9hT0pBV2VpUlBwVkI4Q0stdzQ5cjJmODNkUF9GZGNUVWtCdUtBQm10SkR4cnA5UlNOY1drQ19qbWZzZzJ5UFpoaFVXSHJ2V3FNcGcxVG51N0hyaHFsNm1PNHoySjZhdmtsWklyWEFjLUxCaXdMY3Iyb0JaN3d1U3BjNGljMXBCZnB4d2FRZVZtaFJtMUg0UVA3SXhs0gHiAUFVX3lxTE5vV2FUQ1h0UTJ0ZG05UkRlUkpSdWUzMzJxQkhOZmlvM2JwRFhSbzVLSWlFWFZ6eTZiV045NTZUdm9uOG9XYnJPVEFQY3NwR2hnblRhRHVIaVB6LUVvbjE4cFJVWEtsSkp5ZWpybmxhZk5jaTE1Z1BJcVFoYnI3dUNKUGlnalRQd0M0amt3OWg4VXVkTHFScU1SUUg2c000T3ZUTVZiajdwSU9kek5pZXJXbTQtSXZTY045MXpiaU4wT3RZYm9qbUhBTkhIQlFSR21rMXRDME1HZEZVb3phSjdCVUE?oc=5",
           "source": "Organiser",
           "date": "01 Jan 2027"
         },
         {
-          "title": "सैटेलाइट और आर्टिफ़िशियल इंटेलिजेंस की मदद से भारतीय कृषि को जलवायु-अनुकूल कैसे बनाया जा सकता है - द इंडियन एक्सप्रेस",
-          "summary": "सैटेलाइट और आर्टिफिशियल इंटेलिजेंस भारतीय कृषि को जलवायु-स्मार्ट कैसे बना सकते हैं द इंडियन एक्सप्रेस",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU2J6bWdwbHdPb052bzlpVVNXMUI5REt1N2N2bzM4R3RGOEVkUlN1SklYYkNpamhhUWZKeEI3aEk0SnNDdzlmZzZ6S0VXZXpDVzgtTnZSM1NVSWpvN0U4MVRTcjVlcGRqdUx6Szd6a1hHdGlqMWVkQ0NpOWkwMjVNaHo5QXZEc3ZGdk51WEpVcmpHN0s4RHlpWFVQdU14X05hMHd1VDhXRWJxQ1pMeW8yY3JVUks2YUhncmJXak56RXgtQlpmMVZ4X1QwdXhKVFNzb09r0gHaAUFVX3lxTE5MYnRYMklteG1aSUNOZG9ZdUQwU1pYUDN4YklySGh3SWpTak95NC1hZWR5WjQ1X3FxblFfRW9wS3k4THRtOTJyYW5CaFdUTGluTENsLUtrMXRiOWgtSVg5Y21Md2JlMi02eGV0X0xJdXl6LWFTT0hQa3JmZnhoanVtN051ZFl4dVlJU1VrWUFrc09ody1GZXEzeHJXZ29CYjktamtBSS02S2Jyem9zaXVxcy05R291Znhvc2djN2UtbDBPTWN6SnNqLVJnY0xSdGEyckYxaTVnbWp3?oc=5",
-          "source": "The Indian Express",
+          "title": "दिसंबर 2026 में भारत में खरीदने के लिए 8 सबसे अच्छे ड्रोन स्टॉक - सैमको",
+          "summary": "दिसंबर 2026 के लिए भारत में खरीदने के लिए 8 सबसे अच्छे ड्रोन स्टॉक Samco",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWkNrYml5YmhUSVJ2Y2pDNkFZYmg5dTJwOGxoYjczRGptT2dFeTFzQmczeFNXeXBLNm5OeWkxYjBaaHp6SERLVlg3cXhXS0dkYnJNTkV2M0cyNkxybVBrc283WlBMMlFUSmJlVWhvX2F0UVFu?oc=5",
+          "source": "Samco",
           "date": "01 Jan 2027"
         }
       ]
@@ -675,8 +675,8 @@
       ],
       "mr": [
         {
-          "title": "रिलायन्स रिटेल ते नायका: 2026 मध्ये अधिग्रहणामुळे भारताचे रिटेल आणि ग्राहक क्षेत्र बदलणार - ईटी रिटेल",
-          "summary": "रिलायन्स रिटेल ते नायका: 2026 मध्ये अधिग्रहणामुळे भारताचे रिटेल आणि ग्राहक क्षेत्र बदलणार ईटी रिटेल",
+          "title": "रिलायन्स रिटेल ते नायका: 2026 मध्ये अधिग्रहणामुळे भारताच्या रिटेल आणि ग्राहक क्षेत्राचे स्वरूप बदलणार - ईटी रिटेल",
+          "summary": "रिलायन्स रिटेल ते नायका: अधिग्रहणामुळे 2026 मध्ये भारताचे रिटेल आणि ग्राहक क्षेत्र बदलणार ईटी रिटेल",
           "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcnVDMEQxbElBUGRaUVBKMThUWmZQTG8wS0tFUDNsVTlWcGVOTU85UEt2SXBDX3VhMzZINWw0X3FrS2lvN19kM3BNVldmMHFlcTZjaEFvSXlRRTZ0all4SEg1U1M0d3UySnRENXZkUWNuX0JKNkFCYUYzN1pyakhEYUFSdzktaG85Sm9CWTJrLXoxZWV1ZTVrWW41X2pLVTBodE1odzkyWlRvY2pSNlN6bXVPRWFjVEhRS0hIMm90NXFSZGRHLTdwX2dsTlBBVFZ3emQ2UVljOFhPSDNtSUFkQmlzUVNLbHp4Y0F3T1UyQXdxYlFnTkHSAfsBQVVfeXFMT3RrQXdaYldQVU03eFhod01rcXh0cndYeFBCLUFIWkR0eWxGN0xRSW01X3diLWZfZU0yZkxVTXVPTWRmaFRxQzZRcGpkRGRYMUtsUmVYQzFUZWpPdVlVS1g2eFR3OG50d3RvXy1CUDBtZFg0czhGSzl4QlRBS2NxejJlUGhZVFJveExuUzNUbE5NcGRtc19TVDFRZjJmeG5LeDFfVVo3a3ZVUXBXTGZ0ZnVuNmVKWk9TVG9NT1FBU1VudU9HZEZGbWp4REt5bWJpZmhaSGlCOHlKckFydjRFZW0wbm0xeEpqNDV3LURMdkFjUTlWRXVaRnRMeTA?oc=5",
           "source": "ET Retail",
           "date": "01 Jan 2027"
@@ -691,8 +691,8 @@
       ],
       "hi": [
         {
-          "title": "रिलायंस रिटेल से लेकर Nykaa तक: अधिग्रहणों से साल 2026 में भारत के रिटेल और उपभोक्ता परिदृश्य में बदलाव आएगा - ET रिटेल",
-          "summary": "रिलायंस रिटेल से लेकर नायका तक: अधिग्रहणों से साल 2026 में भारत के रिटेल और उपभोक्ता परिदृश्य में बदलाव आएगा ET रिटेल",
+          "title": "रिलायंस रिटेल से लेकर Nykaa तक: अधिग्रहणों से साल 2026 में भारत के रिटेल और उपभोक्ता क्षेत्र का स्वरूप बदल जाएगा - ET रिटेल",
+          "summary": "रिलायंस रिटेल से लेकर Nykaa तक: अधिग्रहणों से साल 2026 में भारत के रिटेल और उपभोक्ता परिदृश्य में बदलाव आएगा ET Retail",
           "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcnVDMEQxbElBUGRaUVBKMThUWmZQTG8wS0tFUDNsVTlWcGVOTU85UEt2SXBDX3VhMzZINWw0X3FrS2lvN19kM3BNVldmMHFlcTZjaEFvSXlRRTZ0all4SEg1U1M0d3UySnRENXZkUWNuX0JKNkFCYUYzN1pyakhEYUFSdzktaG85Sm9CWTJrLXoxZWV1ZTVrWW41X2pLVTBodE1odzkyWlRvY2pSNlN6bXVPRWFjVEhRS0hIMm90NXFSZGRHLTdwX2dsTlBBVFZ3emQ2UVljOFhPSDNtSUFkQmlzUVNLbHp4Y0F3T1UyQXdxYlFnTkHSAfsBQVVfeXFMT3RrQXdaYldQVU03eFhod01rcXh0cndYeFBCLUFIWkR0eWxGN0xRSW01X3diLWZfZU0yZkxVTXVPTWRmaFRxQzZRcGpkRGRYMUtsUmVYQzFUZWpPdVlVS1g2eFR3OG50d3RvXy1CUDBtZFg0czhGSzl4QlRBS2NxejJlUGhZVFJveExuUzNUbE5NcGRtc19TVDFRZjJmeG5LeDFfVVo3a3ZVUXBXTGZ0ZnVuNmVKWk9TVG9NT1FBU1VudU9HZEZGbWp4REt5bWJpZmhaSGlCOHlKckFydjRFZW0wbm0xeEpqNDV3LURMdkFjUTlWRXVaRnRMeTA?oc=5",
           "source": "ET Retail",
           "date": "01 Jan 2027"
@@ -716,26 +716,26 @@
           "date": "01 Jan 2027"
         },
         {
-          "title": "New Year's Eve 2026: Swiggy gets 1.87 lakh cake orders, Instamart sees ₹1.02 lakh gold coin purchase - Livemint",
-          "summary": "New Year's Eve 2026: Swiggy gets 1.87 lakh cake orders, Instamart sees ₹1.02 lakh gold coin purchase Livemint",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQakFJeURLeXVMVFUxLXFZb0UyLWx2alRTdk5xckNJbXRFX3dBN1pQMm8zV24xazZFVi0zdkNoSmJxeHJvZVdBWVNKTFlMTXEzSjIyT0sxTGNDUFBPSUx4SGpoeHl4SVFXOW9yMGlGdFdaTE5Qb0J6VUN3Tml0dnBtWTZEVlBTd2NKYUMxUmZGRm9GZ3NkU21wTG9SNkEta1p6QUFNYlNqQXN0NWhqNno5TlVLTU10RmNrbXk1QnppcHdrMlNZa2t2eFZ5dFI0S0tIT01OUGpXcEVJaVNHdE5jdUd2UC12aUFJ0gHuAUFVX3lxTFBYUEp6TXNXRTkyNzZwU1dYRkFGNUw2T2RkY0RxUVg1WWgzSk50b2xfTHZ2TzlCVDg4ODBOSU1KT3I2M1JlTUFlV1hPd3VKODhRTUNLamd1ODA4RTlaU2dvMFNFTmtZN2FUbk4yX0ZxSC14QXBFS3VlMFF1cDJCMWdqb2Vpc1Y2a0pLaXhqdFN4dm9talpFdF9UaFZTVjhmNUxySExIUnNoUUNKX0JucDFVaEVoN2dsdDRoUlZxMmI5WXN2XzdkUFFjRGZDRC03M3MtejZBdjVQc2hwYjhiZ3BhcFczVWM0UjZVekdIb3c?oc=5",
-          "source": "Livemint",
+          "title": "English Releases - Press Information Bureau",
+          "summary": "English Releases Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LNENPTHlReEFTY0g5LUx1R2FxMmVoVmNMU01RV1NDNW9ISmd0czVKcnhaZHBSXzVBZ2pXOHhEcFkxamFHSnZ1LWFLeFhKdHU4ckd0dEljM1NPVUNfYm1qb2tpY0luOHZCYUdTdVp0Mm8?oc=5",
+          "source": "Press Information Bureau",
           "date": "01 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "प्रादेशिक फ्लेवर्सपासून ते खाद्यपदार्थातील नावीन्यपूर्णतेपर्यंत: AAHAR 2026 मधील उद्योजकतेच्या कथा - डीडी न्यूज",
-          "summary": "प्रादेशिक फ्लेवर्सपासून ते खाद्यपदार्थांच्या नावीन्यपूर्णतेपर्यंत: AAHAR 2026 DD News मधील उद्योजकीय कथा",
+          "title": "प्रादेशिक फ्लेवर्सपासून ते खाद्यपदार्थांच्या नावीन्यपूर्णतेपर्यंत: AAHAR 2026 च्या उद्योजकीय कथा - डीडी न्यूज",
+          "summary": "प्रादेशिक फ्लेवर्सपासून ते खाद्यपदार्थातील नावीन्यपूर्णतेपर्यंत: AAHAR 2026 DD News मधील उद्योजकतेच्या कथा",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdlNsTWNGTFhTa0dIdi1ERS1Vby1IdlJNZ0o5QXBlTVRLcHVDd25OanZZTkdSakZLNU51dUpWRkhZM3hwUUZRSTNzNlJQNWowNTFnb1gzMEMwTjh4ek5JQVdSdXBIMWctS19iTnJzVVJWUmU2VGJZaXFwLS1RenhpdkJxX3lqdC1mRjU1b0s2LWxycnM2ZWJmbHRjTThtZTZSRHFLN0ZQZzc2d2c?oc=5",
           "source": "DD News",
           "date": "01 Jan 2027"
         },
         {
-          "title": "नवीन वर्षाची पूर्वसंध्या 2026: स्विगीला 1.87 लाख केकच्या ऑर्डर्स मिळाल्या, इंस्टामार्टमध्ये 1.02 लाख रुपयांचे सोन्याच्या नाण्यांची खरेदी झाली - लाइव्हमिंट",
-          "summary": "नवीन वर्षाची पूर्वसंध्या 2026: स्विगीला 1.87 लाख केकच्या ऑर्डर्स मिळाल्या, इंस्टामार्टमध्ये ₹1.02 लाख किमतीच्या सोन्याच्या नाण्यांच्या खरेदी झाल्या Livemint",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQakFJeURLeXVMVFUxLXFZb0UyLWx2alRTdk5xckNJbXRFX3dBN1pQMm8zV24xazZFVi0zdkNoSmJxeHJvZVdBWVNKTFlMTXEzSjIyT0sxTGNDUFBPSUx4SGpoeHl4SVFXOW9yMGlGdFdaTE5Qb0J6VUN3Tml0dnBtWTZEVlBTd2NKYUMxUmZGRm9GZ3NkU21wTG9SNkEta1p6QUFNYlNqQXN0NWhqNno5TlVLTU10RmNrbXk1QnppcHdrMlNZa2t2eFZ5dFI0S0tIT01OUGpXcEVJaVNHdE5jdUd2UC12aUFJ0gHuAUFVX3lxTFBYUEp6TXNXRTkyNzZwU1dYRkFGNUw2T2RkY0RxUVg1WWgzSk50b2xfTHZ2TzlCVDg4ODBOSU1KT3I2M1JlTUFlV1hPd3VKODhRTUNLamd1ODA4RTlaU2dvMFNFTmtZN2FUbk4yX0ZxSC14QXBFS3VlMFF1cDJCMWdqb2Vpc1Y2a0pLaXhqdFN4dm9talpFdF9UaFZTVjhmNUxySExIUnNoUUNKX0JucDFVaEVoN2dsdDRoUlZxMmI5WXN2XzdkUFFjRGZDRC03M3MtejZBdjVQc2hwYjhiZ3BhcFczVWM0UjZVekdIb3c?oc=5",
-          "source": "Livemint",
+          "title": "इंग्रजी प्रकाशने - पत्र सूचना कार्यालय",
+          "summary": "इंग्रजी प्रकाशन प्रेस माहिती कार्यालय",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LNENPTHlReEFTY0g5LUx1R2FxMmVoVmNMU01RV1NDNW9ISmd0czVKcnhaZHBSXzVBZ2pXOHhEcFkxamFHSnZ1LWFLeFhKdHU4ckd0dEljM1NPVUNfYm1qb2tpY0luOHZCYUdTdVp0Mm8?oc=5",
+          "source": "Press Information Bureau",
           "date": "01 Jan 2027"
         }
       ],
@@ -748,10 +748,10 @@
           "date": "01 Jan 2027"
         },
         {
-          "title": "न्यू ईयर ईव 2026: स्विगी को मिले 1.87 लाख केक के ऑर्डर, इंस्टामार्ट पर हुए 1.02 लाख रुपये के सोने के सिक्के खरीदने के ऑर्डर - लाइवमिंट",
-          "summary": "नए साल की पूर्व संध्या 2026: स्विगी को मिले केक के 1.87 लाख ऑर्डर, इंस्टामार्ट पर हुए 1.02 लाख रुपये के सोने के सिक्कों की खरीदारी लाइवमिंट",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQakFJeURLeXVMVFUxLXFZb0UyLWx2alRTdk5xckNJbXRFX3dBN1pQMm8zV24xazZFVi0zdkNoSmJxeHJvZVdBWVNKTFlMTXEzSjIyT0sxTGNDUFBPSUx4SGpoeHl4SVFXOW9yMGlGdFdaTE5Qb0J6VUN3Tml0dnBtWTZEVlBTd2NKYUMxUmZGRm9GZ3NkU21wTG9SNkEta1p6QUFNYlNqQXN0NWhqNno5TlVLTU10RmNrbXk1QnppcHdrMlNZa2t2eFZ5dFI0S0tIT01OUGpXcEVJaVNHdE5jdUd2UC12aUFJ0gHuAUFVX3lxTFBYUEp6TXNXRTkyNzZwU1dYRkFGNUw2T2RkY0RxUVg1WWgzSk50b2xfTHZ2TzlCVDg4ODBOSU1KT3I2M1JlTUFlV1hPd3VKODhRTUNLamd1ODA4RTlaU2dvMFNFTmtZN2FUbk4yX0ZxSC14QXBFS3VlMFF1cDJCMWdqb2Vpc1Y2a0pLaXhqdFN4dm9talpFdF9UaFZTVjhmNUxySExIUnNoUUNKX0JucDFVaEVoN2dsdDRoUlZxMmI5WXN2XzdkUFFjRGZDRC03M3MtejZBdjVQc2hwYjhiZ3BhcFczVWM0UjZVekdIb3c?oc=5",
-          "source": "Livemint",
+          "title": "अंग्रेज़ी विज्ञप्तियाँ - पत्र सूचना कार्यालय",
+          "summary": "अंग्रेज़ी विज्ञप्तियाँ प्रेस सूचना ब्यूरो",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LNENPTHlReEFTY0g5LUx1R2FxMmVoVmNMU01RV1NDNW9ISmd0czVKcnhaZHBSXzVBZ2pXOHhEcFkxamFHSnZ1LWFLeFhKdHU4ckd0dEljM1NPVUNfYm1qb2tpY0luOHZCYUdTdVp0Mm8?oc=5",
+          "source": "Press Information Bureau",
           "date": "01 Jan 2027"
         }
       ]
