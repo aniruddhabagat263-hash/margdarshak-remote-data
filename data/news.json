@@ -1,105 +1,15 @@
 {
-  "last_updated": "02 Jan 2027, 11:57 AM IST",
+  "last_updated": "02 Jan 2027, 05:52 PM IST",
   "paths": {
     "medical_healthtech": {
-      "en": [
-        {
-          "title": "RBI is hiring outside experts for four top technology, AI and cyber security jobs - Wocult",
-          "summary": "RBI is hiring outside experts for four top technology, AI and cyber security jobs Wocult",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGZObVdtR2R0TW8xMUlVNTdMcGJNMFl2bVFkNmtRN1FJbnU2Q2J0eTRmbnJYNW9VVDFQZDUwZUFuX2laZC1ES3RZdG1PRGwxR2RVbURMYTZjTUNzS0JIWlVaejBpc1hNeFlaVndobWFLR1N5b254Q05TbWllLU1pY282SWdEQ2tY?oc=5",
-          "source": "Wocult",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "'If SP wins in Uttar Pradesh': Akhilesh Yadav promises Rs 40,000 for women, jobs and free healthcare - The Times of India",
-          "summary": "'If SP wins in Uttar Pradesh': Akhilesh Yadav promises Rs 40,000 for women, jobs and free healthcare The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNHE3NmpUNjdyMmlfMUdIUUd2Ym1QdlJsMkRxV256V3JwZmlJYTFkUFZkNXdydjNEVTBwSm1ZZ0VaQ2JLRXVLTkM3d2pWbGRXd3Z5RDg0RkhBLUVJRUVLNU5wZlpVWWxBa2JFR3I0ZlF2WENnQkVkU0JtS0tJa2lyaXhVNDV4aExtU1J0alZrZ0pNR2hIT05DUFpGb3J1NGZLOXFoLUUtdlhLX3k4N3ZIcWlQMXYwMG9TMnlBWDR3Uk5fVDNUMU9pTW5nT2htTl9pa3I5V3lmc3VlcnlzYVJCYTZYbklqaFRyczlWbTRsYmU5M0swWFHSAfsBQVVfeXFMTnZpZEF6Ymt5MUpDellFSzRjbTVjektPUFJXWHUyZzI0X3llZnpnSjFqeWNaY1pTWVZoeldneVF2ZFpJX2Q5TVBINDM1SzNiMmg4QjV2YTJENkZCVWxBSXk5TVk1Tm1wUjB0aG50c3B2NzN1aWdXcG9tZjB4ajc4SFlLOUg0Y3M4enFVS3YzazdleFVmbWFsZi0wSUp4UWYtQ1F6bU10Z01yZ3hkV254aGZHQ2duUG9fZzBOUkw1OGxQNWJqRi1qb3lSZHJobWdEZzUtVHBsUFBwMUV3NExwUDhULTBRV21mVHhrUVE1cUJIWnMtSWNvV1BnZGc?oc=5",
-          "source": "The Times of India",
-          "date": "02 Jan 2027"
-        }
-      ],
-      "mr": [
-        {
-          "title": "आरबीआय चार टॉप टेक्नॉलॉजी, एआय आणि सायबर सिक्युरिटी नोकऱ्यांसाठी बाहेरील तज्ञांची नियुक्ती करत आहे - वोकल्ट",
-          "summary": "आरबीआय चार टॉप टेक्नॉलॉजी, एआय आणि सायबर सिक्युरिटी जॉब्स वोकल्टसाठी बाहेरील तज्ञांची नियुक्ती करत आहे",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGZObVdtR2R0TW8xMUlVNTdMcGJNMFl2bVFkNmtRN1FJbnU2Q2J0eTRmbnJYNW9VVDFQZDUwZUFuX2laZC1ES3RZdG1PRGwxR2RVbURMYTZjTUNzS0JIWlVaejBpc1hNeFlaVndobWFLR1N5b254Q05TbWllLU1pY282SWdEQ2tY?oc=5",
-          "source": "Wocult",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "'उत्तर प्रदेशात सपा जिंकल्यास': अखिलेश यादव यांनी महिलांसाठी 40,000 रुपये, नोकऱ्या आणि मोफत आरोग्यसेवा देण्याचे आश्वासन दिले - टाइम्स ऑफ इंडिया",
-          "summary": "'उत्तर प्रदेशात सपा जिंकली तर': अखिलेश यादव यांनी महिलांसाठी 40,000 रुपये, नोकऱ्या आणि मोफत आरोग्यसेवा देण्याचे वचन दिले आहे. टाइम्स ऑफ इंडिया",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNHE3NmpUNjdyMmlfMUdIUUd2Ym1QdlJsMkRxV256V3JwZmlJYTFkUFZkNXdydjNEVTBwSm1ZZ0VaQ2JLRXVLTkM3d2pWbGRXd3Z5RDg0RkhBLUVJRUVLNU5wZlpVWWxBa2JFR3I0ZlF2WENnQkVkU0JtS0tJa2lyaXhVNDV4aExtU1J0alZrZ0pNR2hIT05DUFpGb3J1NGZLOXFoLUUtdlhLX3k4N3ZIcWlQMXYwMG9TMnlBWDR3Uk5fVDNUMU9pTW5nT2htTl9pa3I5V3lmc3VlcnlzYVJCYTZYbklqaFRyczlWbTRsYmU5M0swWFHSAfsBQVVfeXFMTnZpZEF6Ymt5MUpDellFSzRjbTVjektPUFJXWHUyZzI0X3llZnpnSjFqeWNaY1pTWVZoeldneVF2ZFpJX2Q5TVBINDM1SzNiMmg4QjV2YTJENkZCVWxBSXk5TVk1Tm1wUjB0aG50c3B2NzN1aWdXcG9tZjB4ajc4SFlLOUg0Y3M4enFVS3YzazdleFVmbWFsZi0wSUp4UWYtQ1F6bU10Z01yZ3hkV254aGZHQ2duUG9fZzBOUkw1OGxQNWJqRi1qb3lSZHJobWdEZzUtVHBsUFBwMUV3NExwUDhULTBRV21mVHhrUVE1cUJIWnMtSWNvV1BnZGc?oc=5",
-          "source": "The Times of India",
-          "date": "02 Jan 2027"
-        }
-      ],
-      "hi": [
-        {
-          "title": "आरबीआई चार शीर्ष प्रौद्योगिकी, एआई और साइबर सुरक्षा नौकरियों - वोकल्ट के लिए बाहरी विशेषज्ञों को नियुक्त कर रहा है",
-          "summary": "आरबीआई चार शीर्ष प्रौद्योगिकी, एआई और साइबर सुरक्षा नौकरियों वोकल्ट के लिए बाहरी विशेषज्ञों को नियुक्त कर रहा है",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGZObVdtR2R0TW8xMUlVNTdMcGJNMFl2bVFkNmtRN1FJbnU2Q2J0eTRmbnJYNW9VVDFQZDUwZUFuX2laZC1ES3RZdG1PRGwxR2RVbURMYTZjTUNzS0JIWlVaejBpc1hNeFlaVndobWFLR1N5b254Q05TbWllLU1pY282SWdEQ2tY?oc=5",
-          "source": "Wocult",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "'अगर उत्तर प्रदेश में सपा जीतती है': अखिलेश यादव ने महिलाओं को 40,000 रुपये, नौकरी और मुफ्त स्वास्थ्य देखभाल का वादा किया - द टाइम्स ऑफ़ इण्डिया",
-          "summary": "'अगर उत्तर प्रदेश में सपा जीतती है': अखिलेश यादव ने महिलाओं को 40,000 रुपये, नौकरी और मुफ्त स्वास्थ्य सेवा का वादा किया द टाइम्स ऑफ़ इण्डिया",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNHE3NmpUNjdyMmlfMUdIUUd2Ym1QdlJsMkRxV256V3JwZmlJYTFkUFZkNXdydjNEVTBwSm1ZZ0VaQ2JLRXVLTkM3d2pWbGRXd3Z5RDg0RkhBLUVJRUVLNU5wZlpVWWxBa2JFR3I0ZlF2WENnQkVkU0JtS0tJa2lyaXhVNDV4aExtU1J0alZrZ0pNR2hIT05DUFpGb3J1NGZLOXFoLUUtdlhLX3k4N3ZIcWlQMXYwMG9TMnlBWDR3Uk5fVDNUMU9pTW5nT2htTl9pa3I5V3lmc3VlcnlzYVJCYTZYbklqaFRyczlWbTRsYmU5M0swWFHSAfsBQVVfeXFMTnZpZEF6Ymt5MUpDellFSzRjbTVjektPUFJXWHUyZzI0X3llZnpnSjFqeWNaY1pTWVZoeldneVF2ZFpJX2Q5TVBINDM1SzNiMmg4QjV2YTJENkZCVWxBSXk5TVk1Tm1wUjB0aG50c3B2NzN1aWdXcG9tZjB4ajc4SFlLOUg0Y3M4enFVS3YzazdleFVmbWFsZi0wSUp4UWYtQ1F6bU10Z01yZ3hkV254aGZHQ2duUG9fZzBOUkw1OGxQNWJqRi1qb3lSZHJobWdEZzUtVHBsUFBwMUV3NExwUDhULTBRV21mVHhrUVE1cUJIWnMtSWNvV1BnZGc?oc=5",
-          "source": "The Times of India",
-          "date": "02 Jan 2027"
-        }
-      ]
+      "en": [],
+      "mr": [],
+      "hi": []
     },
     "auto_robotics_space": {
-      "en": [
-        {
-          "title": "From EVs to space tech: How India is building a manufacturing powerhouse - CNBC TV18",
-          "summary": "From EVs to space tech: How India is building a manufacturing powerhouse CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2REQVZEeU5VS3FITW5kX1BuTUoweXRUUUxRaUthcFVyWjg1NnhkRjgxRGR5bVBvQlBuRmg2NXczUzBmY0YzUEFqaWdjMmFYNTFOQThyeVVFNkhadXJZb18zQkRsM3czcW9jYWxQZklBQ3BQaVEtRi1kM0tfNmdjME5iNl9GZDlmM1VVNDFDTW9ZYkVyVlYwN1lCWkRzVW90eGN6WnFUcThUVGk5MDVBcTNFek9EY0pEekxfREFMM2piLUHSAcgBQVVfeXFMTVd5WFdPdTE2YXNENFdVeEJybU4wMUZ1U1JXWk9GaFlFcmFhQ3pPRGRJQ0ZmakdxWllOQUIwekN6b3VfQTRFdHRJTVJGdUtESl9NNmpoX2VWdTNRemRQNGVCOVhJRDJ0dnhDMEJ5OUlFX2lmVXVCbGxPUlV2WEJBSFFpZ0RzMFRNbW1lTm53RjVEdFBlSmZDNWptZDR5M0tYd1Z5dWJhMjFiY3lRQ0FtalAzUjJhdm1fTjVUcWNHWEtBUGgtSWgzUUY?oc=5",
-          "source": "CNBC TV18",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "Beyond Robot Soldiers: India’s Military Robotics Challenge - orfonline.org",
-          "summary": "Beyond Robot Soldiers: India’s Military Robotics Challenge orfonline.org",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORUoyZmFSUVdFeTZrYVRCYnYycldfdWRKNWFaYzkwUlktRlExZGNSdWRCMGd4OFdRM2ZaNWg2Z2dmdG1icnFDRldYNjhhZXpUWDB2N3NxeXN0aDN1WVk4RTFncmFJQmY0MnpYV3Z5SWpOVV91ODMyZUdXMEFjbmUxdl9MeVh4SUFmdHRLZTJsbTZfSnlyTmxCaUQ1VnI?oc=5",
-          "source": "orfonline.org",
-          "date": "02 Jan 2027"
-        }
-      ],
-      "mr": [
-        {
-          "title": "EVs पासून अंतराळ तंत्रज्ञानापर्यंत: भारत एक उत्पादन शक्तीगृह कसे तयार करत आहे - CNBC TV18",
-          "summary": "EVs पासून स्पेस टेक पर्यंत: CNBC TV18 चे उत्पादन पॉवरहाऊस भारत कसे तयार करत आहे",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2REQVZEeU5VS3FITW5kX1BuTUoweXRUUUxRaUthcFVyWjg1NnhkRjgxRGR5bVBvQlBuRmg2NXczUzBmY0YzUEFqaWdjMmFYNTFOQThyeVVFNkhadXJZb18zQkRsM3czcW9jYWxQZklBQ3BQaVEtRi1kM0tfNmdjME5iNl9GZDlmM1VVNDFDTW9ZYkVyVlYwN1lCWkRzVW90eGN6WnFUcThUVGk5MDVBcTNFek9EY0pEekxfREFMM2piLUHSAcgBQVVfeXFMTVd5WFdPdTE2YXNENFdVeEJybU4wMUZ1U1JXWk9GaFlFcmFhQ3pPRGRJQ0ZmakdxWllOQUIwekN6b3VfQTRFdHRJTVJGdUtESl9NNmpoX2VWdTNRemRQNGVCOVhJRDJ0dnhDMEJ5OUlFX2lmVXVCbGxPUlV2WEJBSFFpZ0RzMFRNbW1lTm53RjVEdFBlSmZDNWptZDR5M0tYd1Z5dWJhMjFiY3lRQ0FtalAzUjJhdm1fTjVUcWNHWEtBUGgtSWgzUUY?oc=5",
-          "source": "CNBC TV18",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "रोबोट सैनिकांच्या पलीकडे: भारताचे लष्करी रोबोटिक्स चॅलेंज - orfonline.org",
-          "summary": "रोबोट सैनिकांच्या पलीकडे: भारताचे लष्करी रोबोटिक्स चॅलेंज orfonline.org",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORUoyZmFSUVdFeTZrYVRCYnYycldfdWRKNWFaYzkwUlktRlExZGNSdWRCMGd4OFdRM2ZaNWg2Z2dmdG1icnFDRldYNjhhZXpUWDB2N3NxeXN0aDN1WVk4RTFncmFJQmY0MnpYV3Z5SWpOVV91ODMyZUdXMEFjbmUxdl9MeVh4SUFmdHRLZTJsbTZfSnlyTmxCaUQ1VnI?oc=5",
-          "source": "orfonline.org",
-          "date": "02 Jan 2027"
-        }
-      ],
-      "hi": [
-        {
-          "title": "ईवी से लेकर अंतरिक्ष तकनीक तक: भारत कैसे एक विनिर्माण महाशक्ति का निर्माण कर रहा है - सीएनबीसी टीवी18",
-          "summary": "ईवीएस से लेकर अंतरिक्ष तकनीक तक: भारत कैसे एक विनिर्माण पावरहाउस सीएनबीसी टीवी18 का निर्माण कर रहा है",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2REQVZEeU5VS3FITW5kX1BuTUoweXRUUUxRaUthcFVyWjg1NnhkRjgxRGR5bVBvQlBuRmg2NXczUzBmY0YzUEFqaWdjMmFYNTFOQThyeVVFNkhadXJZb18zQkRsM3czcW9jYWxQZklBQ3BQaVEtRi1kM0tfNmdjME5iNl9GZDlmM1VVNDFDTW9ZYkVyVlYwN1lCWkRzVW90eGN6WnFUcThUVGk5MDVBcTNFek9EY0pEekxfREFMM2piLUHSAcgBQVVfeXFMTVd5WFdPdTE2YXNENFdVeEJybU4wMUZ1U1JXWk9GaFlFcmFhQ3pPRGRJQ0ZmakdxWllOQUIwekN6b3VfQTRFdHRJTVJGdUtESl9NNmpoX2VWdTNRemRQNGVCOVhJRDJ0dnhDMEJ5OUlFX2lmVXVCbGxPUlV2WEJBSFFpZ0RzMFRNbW1lTm53RjVEdFBlSmZDNWptZDR5M0tYd1Z5dWJhMjFiY3lRQ0FtalAzUjJhdm1fTjVUcWNHWEtBUGgtSWgzUUY?oc=5",
-          "source": "CNBC TV18",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "रोबोट सोल्जर्स से परे: भारत की सैन्य रोबोटिक्स चुनौती - orfonline.org",
-          "summary": "रोबोट सोल्जर्स से परे: भारत का सैन्य रोबोटिक्स चैलेंज orfonline.org",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORUoyZmFSUVdFeTZrYVRCYnYycldfdWRKNWFaYzkwUlktRlExZGNSdWRCMGd4OFdRM2ZaNWg2Z2dmdG1icnFDRldYNjhhZXpUWDB2N3NxeXN0aDN1WVk4RTFncmFJQmY0MnpYV3Z5SWpOVV91ODMyZUdXMEFjbmUxdl9MeVh4SUFmdHRLZTJsbTZfSnlyTmxCaUQ1VnI?oc=5",
-          "source": "orfonline.org",
-          "date": "02 Jan 2027"
-        }
-      ]
+      "en": [],
+      "mr": [],
+      "hi": []
     },
     "ai_cloud_cyber": {
       "en": [
@@ -120,15 +30,15 @@
       ],
       "mr": [
         {
-          "title": "गुंतवणूकदारांनी त्यांच्या वॉचलिस्टमध्ये सायबर सिक्युरिटी स्टॉक्स असावेत - फायनान्शियल एक्सप्रेस",
-          "summary": "गुंतवणूकदारांकडे त्यांच्या वॉचलिस्ट द फायनान्शिअल एक्सप्रेसमध्ये सायबरसुरक्षा स्टॉक असणे आवश्यक आहे",
+          "title": "गुंतवणूकदारांनी त्यांच्या वॉचलिस्टमध्ये सायबरसिक्युरिटीचे शेअर्स ठेवले पाहिजेत - द फायनान्शियल एक्सप्रेस",
+          "summary": "गुंतवणूकदारांनी त्यांच्या वॉचलिस्टमध्ये सायबरसिक्युरिटीचे शेअर्स ठेवले पाहिजेत द फायनान्शियल एक्सप्रेस",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb3E1b21DOFZWeDk1Y1NVdkpMTFdMR3JvaVBVRVUxUEZfVTZqalRreTllY2VjQkRBaURtMmRtQW5SdjQ2NVNFamI3eFB2WmF3Rkp4M1BhdTl0Z05qdS1YLTk0QlczRDhZdS1hQ0NqbVZhY3JHMWtmWWJjVzlXUXlwOWR2cno1bzNFcGt4YnFLOWJsdG5BcEVfaVNxZ0JvLWJXTmw2VEk1QmU4MTVHZXJRaXV6WC1ub3pRSzZBS3RTTHFpY0HSAcoBQVVfeXFMUDVDZ1R0VFVmVHEtZUc0dXVtSmRKUi0zeG9sSndvUzNYR3NjWWpzbzFYYmswZ2F3V0N4RlpfRkJlSGZyOGZHbll0MUtUZ2hwLVQ4MnlVMWw5a0RSc2hmLURfeGlHRDVvUi1CVnkzaV9LUUtxU3U0RmZmd3dmUTBYRFRnZWR4ZEZUQm9sOGRpeGhfdmw2VFJOa0xERWx4ZExGTnV2cEk0UDhXd0JyRU1oY2dVeTVabmhMcmR6aWxvM1JSTlZCSFBYeXRyZw?oc=5",
           "source": "The Financial Express",
           "date": "02 Jan 2027"
         },
         {
           "title": "आरबीआय लेटरल हायरिंगद्वारे एआय, सायबर सुरक्षा क्षमता मजबूत करण्याचा विचार करत आहे - बिझनेस स्टँडर्ड",
-          "summary": "RBI लेटरल हायरिंग बिझनेस स्टँडर्डद्वारे AI, सायबर सुरक्षा क्षमता मजबूत करण्याचा प्रयत्न करत आहे",
+          "summary": "आरबीआय क्षैतिज भरतीद्वारे एआय, सायबर सुरक्षा क्षमता मजबूत करण्याचा विचार करत आहे बिझनेस स्टँडर्ड",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbDM0enU5X0tLSjF5dWtscWVSdUVGU0FNQ2ZUSTVaUjlaNjVSbjllQzZhWTQxSkh6d3VfNUxzV3JFcWIxN3lCTFVJNU9OTzgzZ1p6bFBrWF80bEpsbTBobGRMQW9QdDRYMmF1R20ycEg2RkdwWTYtVFZ2WHNDakVteWlIdWZkTmdTbFJKemdCYmM3NTRUTGV5a3FuazFUa3VoV1VURGRNejBQZWwyOTNfSUhfZV9VcmQ3S2ktTkZPbnlNLTFvRFlJZEFZd3VwTnllNWFuV09B0gHbAUFVX3lxTE83Q2ZPajhpNVdueTVPenBkeFYtb3FYQVFTMmlQOVN4dG5ZaWh1OXQ5ODAzTDFPaEVrQndpR0ROWUx1WmFVYmZZang3cWJsOEJnYVpSMkk0a3JFTXcwRGlaenYwaGtGNlhOOGQ1bi1ld3NGbllNQW1SNDFwaUVOZ2lFOHJhbE5JcEI2bXd6ajNibDZGMVJFb3pRVS0xUWt1NVNfZmVQaE5FSVVoMUhXd3F1cjIzOHE5a3J3cmhucXVPUUkwWTdzSkpQLXExRmZmSEphU0hQX0RPSXpxZw?oc=5",
           "source": "Business Standard",
           "date": "02 Jan 2027"
@@ -136,15 +46,15 @@
       ],
       "hi": [
         {
-          "title": "निवेशकों को अपनी निगरानी सूची में साइबर सुरक्षा स्टॉक रखना चाहिए - द फाइनेंशियल एक्सप्रेस",
-          "summary": "निवेशकों को अपनी निगरानी सूची में साइबर सुरक्षा स्टॉक रखना चाहिए द फाइनेंशियल एक्सप्रेस",
+          "title": "निवेशकों को अपनी वॉचलिस्ट में साइबरसिक्योरिटी के शेयर शामिल करने चाहिए - द फ़ाइनेंशियल एक्सप्रेस",
+          "summary": "निवेशकों को अपनी वॉचलिस्ट में साइबरसिक्योरिटी के शेयर ज़रूर रखने चाहिए The Financial Express",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb3E1b21DOFZWeDk1Y1NVdkpMTFdMR3JvaVBVRVUxUEZfVTZqalRreTllY2VjQkRBaURtMmRtQW5SdjQ2NVNFamI3eFB2WmF3Rkp4M1BhdTl0Z05qdS1YLTk0QlczRDhZdS1hQ0NqbVZhY3JHMWtmWWJjVzlXUXlwOWR2cno1bzNFcGt4YnFLOWJsdG5BcEVfaVNxZ0JvLWJXTmw2VEk1QmU4MTVHZXJRaXV6WC1ub3pRSzZBS3RTTHFpY0HSAcoBQVVfeXFMUDVDZ1R0VFVmVHEtZUc0dXVtSmRKUi0zeG9sSndvUzNYR3NjWWpzbzFYYmswZ2F3V0N4RlpfRkJlSGZyOGZHbll0MUtUZ2hwLVQ4MnlVMWw5a0RSc2hmLURfeGlHRDVvUi1CVnkzaV9LUUtxU3U0RmZmd3dmUTBYRFRnZWR4ZEZUQm9sOGRpeGhfdmw2VFJOa0xERWx4ZExGTnV2cEk0UDhXd0JyRU1oY2dVeTVabmhMcmR6aWxvM1JSTlZCSFBYeXRyZw?oc=5",
           "source": "The Financial Express",
           "date": "02 Jan 2027"
         },
         {
-          "title": "आरबीआई लेटरल हायरिंग के माध्यम से एआई, साइबर सुरक्षा क्षमताओं को मजबूत करना चाहता है - बिजनेस स्टैंडर्ड",
-          "summary": "बिजनेस स्टैंडर्ड, आरबीआई लेटरल हायरिंग के जरिए एआई, साइबर सुरक्षा क्षमताओं को मजबूत करना चाहता है",
+          "title": "RBI चाहता है कि लेटरल हायरिंग के ज़रिए AI और साइबर सुरक्षा क्षमताओं को मज़बूत किया जाए - बिज़नेस स्टैंडर्ड",
+          "summary": "RBI चाहता है कि लेटरल हायरिंग के ज़रिए AI और साइबर सुरक्षा क्षमताओं को मज़बूत किया जाए बिज़नेस स्टैंडर्ड",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbDM0enU5X0tLSjF5dWtscWVSdUVGU0FNQ2ZUSTVaUjlaNjVSbjllQzZhWTQxSkh6d3VfNUxzV3JFcWIxN3lCTFVJNU9OTzgzZ1p6bFBrWF80bEpsbTBobGRMQW9QdDRYMmF1R20ycEg2RkdwWTYtVFZ2WHNDakVteWlIdWZkTmdTbFJKemdCYmM3NTRUTGV5a3FuazFUa3VoV1VURGRNejBQZWwyOTNfSUhfZV9VcmQ3S2ktTkZPbnlNLTFvRFlJZEFZd3VwTnllNWFuV09B0gHbAUFVX3lxTE83Q2ZPajhpNVdueTVPenBkeFYtb3FYQVFTMmlQOVN4dG5ZaWh1OXQ5ODAzTDFPaEVrQndpR0ROWUx1WmFVYmZZang3cWJsOEJnYVpSMkk0a3JFTXcwRGlaenYwaGtGNlhOOGQ1bi1ld3NGbllNQW1SNDFwaUVOZ2lFOHJhbE5JcEI2bXd6ajNibDZGMVJFb3pRVS0xUWt1NVNfZmVQaE5FSVVoMUhXd3F1cjIzOHE5a3J3cmhucXVPUUkwWTdzSkpQLXExRmZmSEphU0hQX0RPSXpxZw?oc=5",
           "source": "Business Standard",
           "date": "02 Jan 2027"
@@ -152,54 +62,9 @@
       ]
     },
     "art_gaming_design": {
-      "en": [
-        {
-          "title": "The year of the question mark: 27 for 2027 - The Economic Times",
-          "summary": "The year of the question mark: 27 for 2027 The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUFU3Z1N5QlloUlptWUdnQUVZOHJEeW45NUlfcjJsXzV4X2dRU21xa2FqWTFxTDBBVC1UOTYzMGhiTnJ4eFdjbmc2N0cyTXc2Q0tjOWFBWWFrT2xVTnJHZW44b1hSSWVPVDFyczNRQThLQUMwYXV1WnJ3YzlzRk5RamlNNFRGXzMwYWpPMUNMaXJOUUxoZlFJb0pXQjd3eWJzSmVBbXk5b0Q0Wnh2M3RZVWI4N3MzWFFSTTZOQTFuOTlqWjA?oc=5",
-          "source": "The Economic Times",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "AI Design Skills and Certification 2027 - AICERTs - Empower with AI Certifications - AICERTs",
-          "summary": "AI Design Skills and Certification 2027 - AICERTs - Empower with AI Certifications AICERTs",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iT29YZlBRa2JOc2trV3BpZkN5VFZGNUg1SzI3YW1aNENDVlJzajQzQ2MzSGF1dVZaY3RVbXpZQnRmSld0Yk9iRzV6aUo4TFRxM0tNMTBKQ3hSSG5KYmkyRXhxZk9fdmRHQi1lSUxtRnBwMC1fbGVkYw?oc=5",
-          "source": "AICERTs",
-          "date": "02 Jan 2027"
-        }
-      ],
-      "mr": [
-        {
-          "title": "प्रश्नचिन्हाचे वर्ष: 2027 साठी 27 - इकॉनॉमिक टाइम्स",
-          "summary": "प्रश्नचिन्हाचे वर्ष: 2027 साठी 27 द इकॉनॉमिक टाइम्स",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUFU3Z1N5QlloUlptWUdnQUVZOHJEeW45NUlfcjJsXzV4X2dRU21xa2FqWTFxTDBBVC1UOTYzMGhiTnJ4eFdjbmc2N0cyTXc2Q0tjOWFBWWFrT2xVTnJHZW44b1hSSWVPVDFyczNRQThLQUMwYXV1WnJ3YzlzRk5RamlNNFRGXzMwYWpPMUNMaXJOUUxoZlFJb0pXQjd3eWJzSmVBbXk5b0Q0Wnh2M3RZVWI4N3MzWFFSTTZOQTFuOTlqWjA?oc=5",
-          "source": "The Economic Times",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "AI डिझाइन कौशल्ये आणि प्रमाणन 2027 - AICERTs - AI प्रमाणपत्रांसह सक्षम करा - AICERTs",
-          "summary": "AI डिझाइन कौशल्ये आणि प्रमाणन 2027 - AICERTs - AI प्रमाणपत्रांसह सशक्त बनवा AICERTs",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iT29YZlBRa2JOc2trV3BpZkN5VFZGNUg1SzI3YW1aNENDVlJzajQzQ2MzSGF1dVZaY3RVbXpZQnRmSld0Yk9iRzV6aUo4TFRxM0tNMTBKQ3hSSG5KYmkyRXhxZk9fdmRHQi1lSUxtRnBwMC1fbGVkYw?oc=5",
-          "source": "AICERTs",
-          "date": "02 Jan 2027"
-        }
-      ],
-      "hi": [
-        {
-          "title": "प्रश्न चिह्न का वर्ष: 2027 के लिए 27 - द इकोनॉमिक टाइम्स",
-          "summary": "प्रश्न चिह्न का वर्ष: 2027 द इकोनॉमिक टाइम्स के लिए 27",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUFU3Z1N5QlloUlptWUdnQUVZOHJEeW45NUlfcjJsXzV4X2dRU21xa2FqWTFxTDBBVC1UOTYzMGhiTnJ4eFdjbmc2N0cyTXc2Q0tjOWFBWWFrT2xVTnJHZW44b1hSSWVPVDFyczNRQThLQUMwYXV1WnJ3YzlzRk5RamlNNFRGXzMwYWpPMUNMaXJOUUxoZlFJb0pXQjd3eWJzSmVBbXk5b0Q0Wnh2M3RZVWI4N3MzWFFSTTZOQTFuOTlqWjA?oc=5",
-          "source": "The Economic Times",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "एआई डिज़ाइन कौशल और प्रमाणन 2027 - एआईसीईआरटी - एआई प्रमाणन के साथ सशक्त बनें - एआईसीईआरटी",
-          "summary": "एआई डिजाइन कौशल और प्रमाणन 2027 - एआईसीईआरटी - एआई प्रमाणन के साथ सशक्त बनें एआईसीईआरटी",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iT29YZlBRa2JOc2trV3BpZkN5VFZGNUg1SzI3YW1aNENDVlJzajQzQ2MzSGF1dVZaY3RVbXpZQnRmSld0Yk9iRzV6aUo4TFRxM0tNMTBKQ3hSSG5KYmkyRXhxZk9fdmRHQi1lSUxtRnBwMC1fbGVkYw?oc=5",
-          "source": "AICERTs",
-          "date": "02 Jan 2027"
-        }
-      ]
+      "en": [],
+      "mr": [],
+      "hi": []
     },
     "business_fintech": {
       "en": [
@@ -220,15 +85,15 @@
       ],
       "mr": [
         {
-          "title": "RBI चीफ AI अधिकारी नियुक्ती: 4 पदे, फेब्रुवारी 6 अंतिम मुदत - shattered.io",
-          "summary": "RBI चीफ AI अधिकारी नियुक्ती: 4 पदे, फेब्रुवारी 6 अंतिम मुदत shattered.io",
+          "title": "आरबीआय मुख्य एआय अधिकारी भरती: 4 पदे, 6 फेब्रुवारी अंतिम मुदत - shattered.io",
+          "summary": "आरबीआयच्या मुख्य एआय ऑफिसर पदासाठी भरती: 4 पदे, 6 फेब्रुवारी अंतिम तारीख shattered.io",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSlBmRkpZTkc0TEx0LTk3SHQxbWE5UUo3X3AxZTF2V2dzOEZRQjRoTDIycHVuU3NnbWFIYlVFYktNYVVIZ0Y3cFZDMDRqWTM5LTI1d0trYndsaDJWQ0Q4b2l1bGxVbUd1dzVTUGszeWFteXRlNndLeUV3RVNWWVBOTTlteTZ4azhwSEtJSWthLUFnQzJ5Z1E?oc=5",
           "source": "shattered.io",
           "date": "02 Jan 2027"
         },
         {
-          "title": "$1 Tn वर चढणे: भारताच्या स्टार्टअप्स आणि डिजिटल अर्थव्यवस्थेसाठी 2027 काय आहे - Inc42",
-          "summary": "$1 Tn वर चढणे: भारताच्या स्टार्टअप्स आणि डिजिटल इकॉनॉमी Inc42 साठी 2027 मध्ये काय आहे",
+          "title": "$1 ट्रिलियनपर्यंतची चढाई: 2027 मध्ये भारताच्या स्टार्टअप्स आणि डिजिटल इकॉनॉमीसाठी काय आहे - Inc42",
+          "summary": "$1 ट्रिलियनपर्यंतचा प्रवास: 2027 मध्ये भारताच्या स्टार्टअप्स आणि डिजिटल इकॉनॉमीसाठी काय आहे Inc42",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3FDMFZmcnFuXy13WDREdFZhRzJxd1FZbWFQMF9ZRWJocTJGWlk3Z1JueGtNM0ZFakp6VnF3YTQxOXhEcmpTcHpWdVFRUUlocE50d3FyQ3NsUWpkb2k5eWk1SENzTG5IYU9TQXNuZlJsckpVTTFiTzRCV3FFeHdQbw?oc=5",
           "source": "Inc42",
           "date": "02 Jan 2027"
@@ -236,15 +101,15 @@
       ],
       "hi": [
         {
-          "title": "आरबीआई मुख्य एआई अधिकारी की नियुक्ति: 4 पद, 6 फरवरी अंतिम तिथि - smashed.io",
-          "summary": "आरबीआई मुख्य एआई अधिकारी की नियुक्ति: 4 पद, 6 फरवरी अंतिम तिथि smashed.io",
+          "title": "RBI की ओर से चीफ़ AI ऑफ़िसर की भर्ती: 4 पद, 6 फ़रवरी आखिरी तारीख - shattered.io",
+          "summary": "RBI चीफ़ AI ऑफ़िसर की भर्ती: 4 पद, 6 फ़रवरी आखिरी तारीख़ shattered.io",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSlBmRkpZTkc0TEx0LTk3SHQxbWE5UUo3X3AxZTF2V2dzOEZRQjRoTDIycHVuU3NnbWFIYlVFYktNYVVIZ0Y3cFZDMDRqWTM5LTI1d0trYndsaDJWQ0Q4b2l1bGxVbUd1dzVTUGszeWFteXRlNndLeUV3RVNWWVBOTTlteTZ4azhwSEtJSWthLUFnQzJ5Z1E?oc=5",
           "source": "shattered.io",
           "date": "02 Jan 2027"
         },
         {
-          "title": "$1 ट्रिलियन तक चढ़ना: 2027 में भारत के स्टार्टअप और डिजिटल अर्थव्यवस्था के लिए क्या मायने रखता है - Inc42",
-          "summary": "$1 ट्रिलियन तक चढ़ना: 2027 में भारत के स्टार्टअप और डिजिटल अर्थव्यवस्था Inc42 के लिए क्या मायने रखता है",
+          "title": "$1 ट्रिलियन तक की चढ़ाई: साल 2027 में भारत के स्टार्टअप्स और डिजिटल इकॉनमी के लिए क्या है खास - Inc42",
+          "summary": "$1 ट्रिलियन तक का सफ़र: 2027 में भारत के स्टार्टअप्स और डिजिटल इकॉनमी के लिए क्या है खास Inc42",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3FDMFZmcnFuXy13WDREdFZhRzJxd1FZbWFQMF9ZRWJocTJGWlk3Z1JueGtNM0ZFakp6VnF3YTQxOXhEcmpTcHpWdVFRUUlocE50d3FyQ3NsUWpkb2k5eWk1SENzTG5IYU9TQXNuZlJsckpVTTFiTzRCV3FFeHdQbw?oc=5",
           "source": "Inc42",
           "date": "02 Jan 2027"
@@ -261,42 +126,42 @@
           "date": "02 Jan 2027"
         },
         {
-          "title": "India adds record 44.7 gw of solar capacity in 2026; Adani Green leads battery storage expansion - Indian Chemical News",
-          "summary": "India adds record 44.7 gw of solar capacity in 2026; Adani Green leads battery storage expansion Indian Chemical News",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUFLMk1xeDctT29NZ3NIVTB0RHZNZTVtbFY1ZExhNUpjLVhQQ1lsZWRoRFZmQkFnalplZDYwbjdaVWRyQXdtbWRoNDN1N3FHU2NhOWN5bGZMTHZJVlU2NDBSVC03NkJDTVBlVkJfRHZPMkV5b2s0MVNHWUR6QjFPaVVSQnlpcFRRTzk2RUdyakM5bXJ3dUdZNVpSS0pYWlZGZmtIVV9sM0h6QV9xZDdRMHcwaWpkdklqSDhOcG5xMTVYT1dyY3RIclVpdDBCZU5xNVN0aE5IeVhIbmRZWEHSAeQBQVVfeXFMTU95N2ZxN2prSU9PejhxRk1VRHRtem14WnNkU3d1NmMyLTZZSmhqT3pIMHZHOEZXaTB4U01KVjlydnZzV0RlS3RaelAwYmZhOXltVFpmZHNqX3RKNkFKTDRTS2dFS1BtbkxVV0RJdmZER0Y2Y1pVWkg3WjhuX0hNVW5vUjQxRHhsZ1hEbXZtWXF4NmVEdllKdHFtUkpRXzJabVc5ZWZZWS1HWFhNT2M0VWRycHVHcE5yWFNvUjhnLTNpcnRHejljUUdPeXZHdTN5Q3R2UDV1dnJJRjVENnZxWWNTUExv?oc=5",
-          "source": "Indian Chemical News",
+          "title": "Renewables to account for over half of India's 835-845 GW power capacity by FY2031: Report - ET EnergyWorld",
+          "summary": "Renewables to account for over half of India's 835-845 GW power capacity by FY2031: Report ET EnergyWorld",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYWFhZDR1WlRzVk9nVTNyUmZlZjhxZWd6dU1zR0FSd25KMlVjLS1rTG94R0M1OG50UFBqZkpkQlIxeDQ2b0RXZm9iSHVlT0Y3WHFiSDI4TlhmaUZSN0VlU04wQTFyeVVockZ2U29iclpyakM2eWJkU2hnOTFtajYtaThPV1FKVEJCa0tUWWREa3JrcHN5dFdQb3VwUXFSYVNqMXM2Q0Y2RDhlZVNISmxxc2czNlJzZDRoWFJ6SWFBX1JSNUh3VXNLZHhGQmx5ZDk2eGt1T1R0WXlxUW5tSmlKQ3VPWU9CUEVNWlA4eHpn0gHzAUFVX3lxTE5hWFR6UGVtMHRBS2Q3ZFM1Q0xRQW1ZSGZtT1BlcFpFa1BrQzNiTVVyMUE2WVlIRnJSYnBsS1NnTEZ5Z2dLZjRUUWsycWFRZmJfT055eUJrYk0wdGZqclZJZlRUdXJGRDhrZWZNRzVxZkhiQkVZaTh6QnhOTFNHRnlCU0Y5SXY3aGFpcmpiRUR2VUFaVUxoVmFxak40blAta1o3T084NllQMTY4MHNkZTdXc2p3UUUtTDQ2aUc2LTZMZ1kweUlQOHZnbmFULUJTaXZfMjhCMXFId1dtVnFNTThqRVBuVkpNR20xMG82dDBJR2laOA?oc=5",
+          "source": "ET EnergyWorld",
           "date": "02 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "खंडणीच्या टोळ्या भारताच्या अक्षय-ऊर्जा बूममध्ये व्यत्यय आणत आहेत - Bloomberg.com",
-          "summary": "खंडणीखोर टोळ्या भारताच्या अक्षय-ऊर्जा बूममध्ये व्यत्यय आणत आहेत Bloomberg.com",
+          "title": "बदमाश टोळ्या भारताच्या अक्षय ऊर्जा क्षेत्राच्या भरभराटीत अडथळा आणत आहेत - Bloomberg.com",
+          "summary": "बदमाश टोळ्या भारताच्या अक्षय ऊर्जा क्षेत्राच्या भरभराटीत अडथळा आणत आहेत Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRDVnSDR0Z1YtQV9EUnIxaXhCV1pjZFNqbHlmU0pOYlB4RUlUQnVIWnNjS3dMbWVLdVh3NUw3ajVUOWJvQjA2NFczMWhGSDg4S3ZoR0h3dmVaYjNsSzdmWFlwTDdaaDlNSnBjS3JYUmlFS3J4VmdPYk01TmhkUl9uSGdBNW4yLVdZZVI5UTlGQVBPaXJrb3p5Z1RZanRpdXFNVlhmcnhiX3RpcW1YZ2hjOU1WdmxtVmZ0ZTlB?oc=5",
           "source": "Bloomberg.com",
           "date": "02 Jan 2027"
         },
         {
-          "title": "2026 मध्ये भारताने विक्रमी 44.7 गिगावॅट सौर क्षमता जोडली; अदानी ग्रीन बॅटरी स्टोरेज विस्तारात आघाडीवर आहे - इंडियन केमिकल न्यूज",
-          "summary": "2026 मध्ये भारताने विक्रमी 44.7 गिगावॅट सौर क्षमता जोडली; अदानी ग्रीन बॅटरी स्टोरेज विस्तारात आघाडीवर आहे इंडियन केमिकल न्यूज",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUFLMk1xeDctT29NZ3NIVTB0RHZNZTVtbFY1ZExhNUpjLVhQQ1lsZWRoRFZmQkFnalplZDYwbjdaVWRyQXdtbWRoNDN1N3FHU2NhOWN5bGZMTHZJVlU2NDBSVC03NkJDTVBlVkJfRHZPMkV5b2s0MVNHWUR6QjFPaVVSQnlpcFRRTzk2RUdyakM5bXJ3dUdZNVpSS0pYWlZGZmtIVV9sM0h6QV9xZDdRMHcwaWpkdklqSDhOcG5xMTVYT1dyY3RIclVpdDBCZU5xNVN0aE5IeVhIbmRZWEHSAeQBQVVfeXFMTU95N2ZxN2prSU9PejhxRk1VRHRtem14WnNkU3d1NmMyLTZZSmhqT3pIMHZHOEZXaTB4U01KVjlydnZzV0RlS3RaelAwYmZhOXltVFpmZHNqX3RKNkFKTDRTS2dFS1BtbkxVV0RJdmZER0Y2Y1pVWkg3WjhuX0hNVW5vUjQxRHhsZ1hEbXZtWXF4NmVEdllKdHFtUkpRXzJabVc5ZWZZWS1HWFhNT2M0VWRycHVHcE5yWFNvUjhnLTNpcnRHejljUUdPeXZHdTN5Q3R2UDV1dnJJRjVENnZxWWNTUExv?oc=5",
-          "source": "Indian Chemical News",
+          "title": "आर्थिक वर्ष 2031 पर्यंत भारताच्या 835-845 गिगावॅट क्षमतेच्या अर्ध्याहून अधिक वीज निर्मितीसाठी अक्षय ऊर्जा स्रोतांचा वापर केला जाईल: अहवाल - ET एनर्जीवर्ल्ड",
+          "summary": "FY2031 पर्यंत भारताच्या 835-845 GW वीज क्षमतेच्या अर्ध्याहून अधिक भागासाठी अक्षय ऊर्जा जबाबदार असेल: रिपोर्ट ET EnergyWorld",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYWFhZDR1WlRzVk9nVTNyUmZlZjhxZWd6dU1zR0FSd25KMlVjLS1rTG94R0M1OG50UFBqZkpkQlIxeDQ2b0RXZm9iSHVlT0Y3WHFiSDI4TlhmaUZSN0VlU04wQTFyeVVockZ2U29iclpyakM2eWJkU2hnOTFtajYtaThPV1FKVEJCa0tUWWREa3JrcHN5dFdQb3VwUXFSYVNqMXM2Q0Y2RDhlZVNISmxxc2czNlJzZDRoWFJ6SWFBX1JSNUh3VXNLZHhGQmx5ZDk2eGt1T1R0WXlxUW5tSmlKQ3VPWU9CUEVNWlA4eHpn0gHzAUFVX3lxTE5hWFR6UGVtMHRBS2Q3ZFM1Q0xRQW1ZSGZtT1BlcFpFa1BrQzNiTVVyMUE2WVlIRnJSYnBsS1NnTEZ5Z2dLZjRUUWsycWFRZmJfT055eUJrYk0wdGZqclZJZlRUdXJGRDhrZWZNRzVxZkhiQkVZaTh6QnhOTFNHRnlCU0Y5SXY3aGFpcmpiRUR2VUFaVUxoVmFxak40blAta1o3T084NllQMTY4MHNkZTdXc2p3UUUtTDQ2aUc2LTZMZ1kweUlQOHZnbmFULUJTaXZfMjhCMXFId1dtVnFNTThqRVBuVkpNR20xMG82dDBJR2laOA?oc=5",
+          "source": "ET EnergyWorld",
           "date": "02 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "जबरन वसूली गिरोह भारत के नवीकरणीय-ऊर्जा बूम को बाधित कर रहे हैं - ब्लूमबर्ग.कॉम",
-          "summary": "जबरन वसूली गिरोह भारत के नवीकरणीय-ऊर्जा बूम ब्लूमबर्ग.कॉम को बाधित कर रहे हैं",
+          "title": "बदमाशों के गिरोह भारत के रिन्यूएबल एनर्जी सेक्टर में हो रहे तेज़ी से विकास में रुकावट पैदा कर रहे हैं - Bloomberg.com",
+          "summary": "ब्लैकमेल करने वाले गिरोह भारत के रिन्यूएबल एनर्जी सेक्टर में हो रहे तेज़ी से विकास में रुकावट पैदा कर रहे हैं Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRDVnSDR0Z1YtQV9EUnIxaXhCV1pjZFNqbHlmU0pOYlB4RUlUQnVIWnNjS3dMbWVLdVh3NUw3ajVUOWJvQjA2NFczMWhGSDg4S3ZoR0h3dmVaYjNsSzdmWFlwTDdaaDlNSnBjS3JYUmlFS3J4VmdPYk01TmhkUl9uSGdBNW4yLVdZZVI5UTlGQVBPaXJrb3p5Z1RZanRpdXFNVlhmcnhiX3RpcW1YZ2hjOU1WdmxtVmZ0ZTlB?oc=5",
           "source": "Bloomberg.com",
           "date": "02 Jan 2027"
         },
         {
-          "title": "भारत ने 2026 में रिकॉर्ड 44.7 गीगावॉट सौर क्षमता जोड़ी; अडानी ग्रीन बैटरी भंडारण विस्तार का नेतृत्व करता है - इंडियन केमिकल न्यूज़",
-          "summary": "भारत ने 2026 में रिकॉर्ड 44.7 गीगावॉट सौर क्षमता जोड़ी; अडानी ग्रीन बैटरी भंडारण विस्तार का नेतृत्व करता है इंडियन केमिकल न्यूज़",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUFLMk1xeDctT29NZ3NIVTB0RHZNZTVtbFY1ZExhNUpjLVhQQ1lsZWRoRFZmQkFnalplZDYwbjdaVWRyQXdtbWRoNDN1N3FHU2NhOWN5bGZMTHZJVlU2NDBSVC03NkJDTVBlVkJfRHZPMkV5b2s0MVNHWUR6QjFPaVVSQnlpcFRRTzk2RUdyakM5bXJ3dUdZNVpSS0pYWlZGZmtIVV9sM0h6QV9xZDdRMHcwaWpkdklqSDhOcG5xMTVYT1dyY3RIclVpdDBCZU5xNVN0aE5IeVhIbmRZWEHSAeQBQVVfeXFMTU95N2ZxN2prSU9PejhxRk1VRHRtem14WnNkU3d1NmMyLTZZSmhqT3pIMHZHOEZXaTB4U01KVjlydnZzV0RlS3RaelAwYmZhOXltVFpmZHNqX3RKNkFKTDRTS2dFS1BtbkxVV0RJdmZER0Y2Y1pVWkg3WjhuX0hNVW5vUjQxRHhsZ1hEbXZtWXF4NmVEdllKdHFtUkpRXzJabVc5ZWZZWS1HWFhNT2M0VWRycHVHcE5yWFNvUjhnLTNpcnRHejljUUdPeXZHdTN5Q3R2UDV1dnJJRjVENnZxWWNTUExv?oc=5",
-          "source": "Indian Chemical News",
+          "title": "वित्त वर्ष '31 तक भारत की 835-845 गीगावाट की बिजली उत्पादन क्षमता का आधा से ज़्यादा हिस्सा नवीकरणीय ऊर्जा का होगा: रिपोर्ट - ET EnergyWorld",
+          "summary": "वित्त वर्ष 2031 तक भारत की 835-845 गीगावाट की बिजली उत्पादन क्षमता का आधा से ज़्यादा हिस्सा नवीकरणीय ऊर्जा का होगा: रिपोर्ट ET EnergyWorld",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYWFhZDR1WlRzVk9nVTNyUmZlZjhxZWd6dU1zR0FSd25KMlVjLS1rTG94R0M1OG50UFBqZkpkQlIxeDQ2b0RXZm9iSHVlT0Y3WHFiSDI4TlhmaUZSN0VlU04wQTFyeVVockZ2U29iclpyakM2eWJkU2hnOTFtajYtaThPV1FKVEJCa0tUWWREa3JrcHN5dFdQb3VwUXFSYVNqMXM2Q0Y2RDhlZVNISmxxc2czNlJzZDRoWFJ6SWFBX1JSNUh3VXNLZHhGQmx5ZDk2eGt1T1R0WXlxUW5tSmlKQ3VPWU9CUEVNWlA4eHpn0gHzAUFVX3lxTE5hWFR6UGVtMHRBS2Q3ZFM1Q0xRQW1ZSGZtT1BlcFpFa1BrQzNiTVVyMUE2WVlIRnJSYnBsS1NnTEZ5Z2dLZjRUUWsycWFRZmJfT055eUJrYk0wdGZqclZJZlRUdXJGRDhrZWZNRzVxZkhiQkVZaTh6QnhOTFNHRnlCU0Y5SXY3aGFpcmpiRUR2VUFaVUxoVmFxak40blAta1o3T084NllQMTY4MHNkZTdXc2p3UUUtTDQ2aUc2LTZMZ1kweUlQOHZnbmFULUJTaXZfMjhCMXFId1dtVnFNTThqRVBuVkpNR20xMG82dDBJR2laOA?oc=5",
+          "source": "ET EnergyWorld",
           "date": "02 Jan 2027"
         }
       ]
@@ -304,49 +169,49 @@
     "aviation_marine": {
       "en": [
         {
-          "title": "Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies - www.pib.gov.in",
-          "summary": "Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies www.pib.gov.in",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzFtLWJQSUY3aFdhSk9kVVBRa3lEQ053SjVXVTVMSUhPVjhVbTBCSnhFQ1ZQRGRPTmk4Y0dKRjdRa3diNmpFdDNRdTM3NWN5cjRKa0t4Q3NJOFByTFVGaTN2aEg4eGNSb2Q5elZ5WVg4NUYwWWFUVVR5dzRYNnRvc2t4LTNXTFU?oc=5",
-          "source": "www.pib.gov.in",
+          "title": "Deepinder Goyal’s LAT Aerospace tests aircraft that takes off in under 10 metres - ThePrint",
+          "summary": "Deepinder Goyal’s LAT Aerospace tests aircraft that takes off in under 10 metres ThePrint",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2RHQXRaM1BwRzZ0SHQyTzdsbklJM2duaDhudmtQX0RBdmFDSmswa3lYQ05pdzVocE9vcEVTbXVZYVhYT3lWUk1pajk5Sk10OUYtTWY5emkxNVpneEJ6R3h5T05UQnQzdmlqYkpxLWRwRVA3bUZDM2R2cndJcFM5cnhtMEc5VjdZ0gGOAUFVX3lxTFBwTng3VjRKeXRiZE9lY3R0Vk56TUZPSFRLQTN2T0pIZWx4RDR2TGh2bkhndjZBWDB3Wl9IeTVPLUktMXJCakloakRXU0t3b1VTTVBpQXFJWm1lWFU1OW5GOVlEQXoyNXZBaFdwaV9yM2dPaHRrcHFyX3p6czRyUzFZUWxSMVVGQ0M1dUZ4cVE?oc=5",
+          "source": "ThePrint",
           "date": "02 Jan 2027"
         },
         {
-          "title": "Deepinder Goyal’s LAT Aerospace tests ‘blown wing’ aircraft that takes off in under 10 metres - Livemint",
-          "summary": "Deepinder Goyal’s LAT Aerospace tests ‘blown wing’ aircraft that takes off in under 10 metres Livemint",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU0l2d01BTDJDRG9YWV83V3Fnci14ZXJ6RkMtcUxESFd5OVg4MHNrb0dpTDM5VHhQZ24yRjRGclNUY25pcXZRS3RlYk13a3lkY3lFbDRDcl9qRkJ1YVBFTU1FckIwT0tVemY5bzBza0JsZWhWZmhnNVRtZWVLMEo4RzhMZzhwZEZlQkVjNGRlRkNsazdlYzZFWmZPTWJmWUJ5NTM2b1dUTFRiMVRhVTE0SVBJcTNrLVFLTHo0RHMxMWc0SEVDS0YxU05Ca2tSNmhscGtZQVV2cmxFaFdCcUhCSWRqazl0UdIB6wFBVV95cUxQNExiMGNTNGROd0oycVNIVzVOYm5qYmZrM1FpVG5ZekNrRVFfZUwwNnBHMENXUUllb2tObUJTN3NuVW5ZbVJuY3JyeEhUdlF4bVdGM2s2SjMyZ0ktUEtWcVo1VmZoeTJVRWltV1ZnNEpuM09IZVlwcUQxNGJFaHVUN245YTNRZzRRZ2ZGTlQ5STFJNjNPbWhuUE1iMHhsRklNQ2FwTnh6WXBCbTk5MzFVZnV1dXJjVkxlOFhSa3NoNTE3QTFoTDFQRC1aMlMxQWRNUThiMElNajZRb3I0aHM0MnZiRGJJLVBldG5z?oc=5",
-          "source": "Livemint",
+          "title": "IIM Ahmedabad graduate and former Zomato COO Surobhi Das is building aircraft with Deepinder Goyal - Education Times",
+          "summary": "IIM Ahmedabad graduate and former Zomato COO Surobhi Das is building aircraft with Deepinder Goyal Education Times",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSkdUdHZBUGNXZWFwel9rTkNBcEdTNE45ZXJVOHVzbzMwTDZlN2Z0dEpYQV8zNTBTcG1DNVpIb21oT25vWThSWi1qSFN1cW5Vbk81QkRZUUZLZXp6c0pKaW1LZ3lMQVZwTy1lZW9KVXlOZHZUbklfSFRqYmxSUDVseXJjeXVBRW02VTI3MlA0bnhlSjZKcTFmSERtNUcxUHpFQzRyMFB1UWhPRHlPY21odkIyR1VvZnI3WXFlWkF2SU9QRS1jem5vc0c0S3FTT2xCczYzZGYxRDJuTDA1UGpvYXliUVh3LWN6dThlUXdTcXN5MlZZRlU40gH8AUFVX3lxTFBCMGhXel8xVmcyaWwyWGhyZFU4TmpOaXQwWVZJRWU4REdtRV9aWVdDdHJYekxaMUFlZmY3VE8xTU1BODQ0b3ZMMVk4TXZkMlo4NlFuSExDUVI0X2pGY0lFaVpXbFoyRFExaGxoWXhsNGNUWGlYZVN4dm5NbDZlX2JqLWR6YzlBeVlnQXpyUndOeDJ4eFdNdUZOQ05CZk16aWxoZnZNZmdEUzlqVkpmRjNrSzZjZExweXk5VGZMV2lUSXJHVzFoZ3lZeEdYdHpGRHBrVkMxaS1nSW03UmxWcFBCZ0pZX0lWN3N2ZmVHUlQtVlVqMEhRR1ZWdzY2Yw?oc=5",
+          "source": "Education Times",
           "date": "02 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "भारतीय वायुयान नियम, 2026: भारताच्या आकाशासाठी एक आधुनिक नियम पुस्तिका - www.pib.gov.in",
-          "summary": "भारतीय वायुयान नियम, 2026: भारताच्या आकाशासाठी एक आधुनिक नियम पुस्तिका www.pib.gov.in",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzFtLWJQSUY3aFdhSk9kVVBRa3lEQ053SjVXVTVMSUhPVjhVbTBCSnhFQ1ZQRGRPTmk4Y0dKRjdRa3diNmpFdDNRdTM3NWN5cjRKa0t4Q3NJOFByTFVGaTN2aEg4eGNSb2Q5elZ5WVg4NUYwWWFUVVR5dzRYNnRvc2t4LTNXTFU?oc=5",
-          "source": "www.pib.gov.in",
+          "title": "दीपिंदर गोयल यांच्या LAT एरोस्पेसने 10 मीटरपेक्षा कमी अंतरावर टेकऑफ करणारे विमान चाचणीले - दप्रिंट",
+          "summary": "दीपिंदर गोयल यांच्या LAT एरोस्पेसने 10 मीटरपेक्षा कमी अंतरावर उड्डाण करणारे विमान चाचणीले ThePrint",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2RHQXRaM1BwRzZ0SHQyTzdsbklJM2duaDhudmtQX0RBdmFDSmswa3lYQ05pdzVocE9vcEVTbXVZYVhYT3lWUk1pajk5Sk10OUYtTWY5emkxNVpneEJ6R3h5T05UQnQzdmlqYkpxLWRwRVA3bUZDM2R2cndJcFM5cnhtMEc5VjdZ0gGOAUFVX3lxTFBwTng3VjRKeXRiZE9lY3R0Vk56TUZPSFRLQTN2T0pIZWx4RDR2TGh2bkhndjZBWDB3Wl9IeTVPLUktMXJCakloakRXU0t3b1VTTVBpQXFJWm1lWFU1OW5GOVlEQXoyNXZBaFdwaV9yM2dPaHRrcHFyX3p6czRyUzFZUWxSMVVGQ0M1dUZ4cVE?oc=5",
+          "source": "ThePrint",
           "date": "02 Jan 2027"
         },
         {
-          "title": "दीपिंदर गोयलच्या LAT एरोस्पेसने 10 मीटरच्या आत उडणाऱ्या ‘ब्लोन विंग’ विमानाची चाचणी केली – लाइव्हमिंट",
-          "summary": "दीपिंदर गोयल यांच्या LAT एरोस्पेसने 'ब्लोन विंग' विमानाची चाचणी केली जी 10 मीटरच्या आत लाइव्हमिंटमध्ये टेक ऑफ करते",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU0l2d01BTDJDRG9YWV83V3Fnci14ZXJ6RkMtcUxESFd5OVg4MHNrb0dpTDM5VHhQZ24yRjRGclNUY25pcXZRS3RlYk13a3lkY3lFbDRDcl9qRkJ1YVBFTU1FckIwT0tVemY5bzBza0JsZWhWZmhnNVRtZWVLMEo4RzhMZzhwZEZlQkVjNGRlRkNsazdlYzZFWmZPTWJmWUJ5NTM2b1dUTFRiMVRhVTE0SVBJcTNrLVFLTHo0RHMxMWc0SEVDS0YxU05Ca2tSNmhscGtZQVV2cmxFaFdCcUhCSWRqazl0UdIB6wFBVV95cUxQNExiMGNTNGROd0oycVNIVzVOYm5qYmZrM1FpVG5ZekNrRVFfZUwwNnBHMENXUUllb2tObUJTN3NuVW5ZbVJuY3JyeEhUdlF4bVdGM2s2SjMyZ0ktUEtWcVo1VmZoeTJVRWltV1ZnNEpuM09IZVlwcUQxNGJFaHVUN245YTNRZzRRZ2ZGTlQ5STFJNjNPbWhuUE1iMHhsRklNQ2FwTnh6WXBCbTk5MzFVZnV1dXJjVkxlOFhSa3NoNTE3QTFoTDFQRC1aMlMxQWRNUThiMElNajZRb3I0aHM0MnZiRGJJLVBldG5z?oc=5",
-          "source": "Livemint",
+          "title": "IIM अहमदाबादच्या पदवीधर आणि झोमॅटोच्या माजी सीओओ सुरोभि दास दीपेंद्र गोयल यांच्यासोबत विमान तयार करत आहेत - एज्युकेशन टाइम्स",
+          "summary": "IIM अहमदाबादच्या पदवीधर आणि झोमॅटोच्या माजी सीओओ सुरोभि दास या डीपिंदर गोयल यांच्यासोबत विमान तयार करत आहेत एज्युकेशन टाइम्स",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSkdUdHZBUGNXZWFwel9rTkNBcEdTNE45ZXJVOHVzbzMwTDZlN2Z0dEpYQV8zNTBTcG1DNVpIb21oT25vWThSWi1qSFN1cW5Vbk81QkRZUUZLZXp6c0pKaW1LZ3lMQVZwTy1lZW9KVXlOZHZUbklfSFRqYmxSUDVseXJjeXVBRW02VTI3MlA0bnhlSjZKcTFmSERtNUcxUHpFQzRyMFB1UWhPRHlPY21odkIyR1VvZnI3WXFlWkF2SU9QRS1jem5vc0c0S3FTT2xCczYzZGYxRDJuTDA1UGpvYXliUVh3LWN6dThlUXdTcXN5MlZZRlU40gH8AUFVX3lxTFBCMGhXel8xVmcyaWwyWGhyZFU4TmpOaXQwWVZJRWU4REdtRV9aWVdDdHJYekxaMUFlZmY3VE8xTU1BODQ0b3ZMMVk4TXZkMlo4NlFuSExDUVI0X2pGY0lFaVpXbFoyRFExaGxoWXhsNGNUWGlYZVN4dm5NbDZlX2JqLWR6YzlBeVlnQXpyUndOeDJ4eFdNdUZOQ05CZk16aWxoZnZNZmdEUzlqVkpmRjNrSzZjZExweXk5VGZMV2lUSXJHVzFoZ3lZeEdYdHpGRHBrVkMxaS1nSW03UmxWcFBCZ0pZX0lWN3N2ZmVHUlQtVlVqMEhRR1ZWdzY2Yw?oc=5",
+          "source": "Education Times",
           "date": "02 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "भारतीय वायुयान नियम, 2026: भारत के आसमान के लिए एक आधुनिक नियम पुस्तिका - www.pib.gov.in",
-          "summary": "भारतीय वायुयान नियम, 2026: भारत के आसमान के लिए एक आधुनिक नियम पुस्तिका www.pib.gov.in",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzFtLWJQSUY3aFdhSk9kVVBRa3lEQ053SjVXVTVMSUhPVjhVbTBCSnhFQ1ZQRGRPTmk4Y0dKRjdRa3diNmpFdDNRdTM3NWN5cjRKa0t4Q3NJOFByTFVGaTN2aEg4eGNSb2Q5elZ5WVg4NUYwWWFUVVR5dzRYNnRvc2t4LTNXTFU?oc=5",
-          "source": "www.pib.gov.in",
+          "title": "दीपिंदर गोयल की LAT एयरोस्पेस ने ऐसे विमान का परीक्षण किया, जो 10 मीटर से भी कम दूरी में टेकऑफ़ कर लेता है - दिप्रिंट",
+          "summary": "दीपिंदर गोयल की LAT एयरोस्पेस ने 10 मीटर से भी कम दूरी में टेकऑफ़ करने वाले विमान का परीक्षण किया ThePrint",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2RHQXRaM1BwRzZ0SHQyTzdsbklJM2duaDhudmtQX0RBdmFDSmswa3lYQ05pdzVocE9vcEVTbXVZYVhYT3lWUk1pajk5Sk10OUYtTWY5emkxNVpneEJ6R3h5T05UQnQzdmlqYkpxLWRwRVA3bUZDM2R2cndJcFM5cnhtMEc5VjdZ0gGOAUFVX3lxTFBwTng3VjRKeXRiZE9lY3R0Vk56TUZPSFRLQTN2T0pIZWx4RDR2TGh2bkhndjZBWDB3Wl9IeTVPLUktMXJCakloakRXU0t3b1VTTVBpQXFJWm1lWFU1OW5GOVlEQXoyNXZBaFdwaV9yM2dPaHRrcHFyX3p6czRyUzFZUWxSMVVGQ0M1dUZ4cVE?oc=5",
+          "source": "ThePrint",
           "date": "02 Jan 2027"
         },
         {
-          "title": "दीपिंदर गोयल के LAT एयरोस्पेस ने 10 मीटर से कम दूरी में उड़ान भरने वाले 'ब्लो विंग' विमान का परीक्षण किया - लाइवमिंट",
-          "summary": "दीपिंदर गोयल के LAT एयरोस्पेस ने 10 मीटर से कम दूरी में उड़ान भरने वाले 'ब्लो विंग' विमान का परीक्षण किया Livemint",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU0l2d01BTDJDRG9YWV83V3Fnci14ZXJ6RkMtcUxESFd5OVg4MHNrb0dpTDM5VHhQZ24yRjRGclNUY25pcXZRS3RlYk13a3lkY3lFbDRDcl9qRkJ1YVBFTU1FckIwT0tVemY5bzBza0JsZWhWZmhnNVRtZWVLMEo4RzhMZzhwZEZlQkVjNGRlRkNsazdlYzZFWmZPTWJmWUJ5NTM2b1dUTFRiMVRhVTE0SVBJcTNrLVFLTHo0RHMxMWc0SEVDS0YxU05Ca2tSNmhscGtZQVV2cmxFaFdCcUhCSWRqazl0UdIB6wFBVV95cUxQNExiMGNTNGROd0oycVNIVzVOYm5qYmZrM1FpVG5ZekNrRVFfZUwwNnBHMENXUUllb2tObUJTN3NuVW5ZbVJuY3JyeEhUdlF4bVdGM2s2SjMyZ0ktUEtWcVo1VmZoeTJVRWltV1ZnNEpuM09IZVlwcUQxNGJFaHVUN245YTNRZzRRZ2ZGTlQ5STFJNjNPbWhuUE1iMHhsRklNQ2FwTnh6WXBCbTk5MzFVZnV1dXJjVkxlOFhSa3NoNTE3QTFoTDFQRC1aMlMxQWRNUThiMElNajZRb3I0aHM0MnZiRGJJLVBldG5z?oc=5",
-          "source": "Livemint",
+          "title": "IIM अहमदाबाद की पूर्व छात्रा और ज़ोमैटो की पूर्व COO सुरोभि दास, दीपेंद्र गोयल के साथ मिलकर विमान बना रही हैं - एजुकेशन टाइम्स",
+          "summary": "IIM अहमदाबाद की पूर्व छात्रा और ज़ोमैटो की पूर्व COO सुरोभि दास एयरक्राफ़्ट बना रही हैं दीपेंद्र गोयल एजुकेशन टाइम्स",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSkdUdHZBUGNXZWFwel9rTkNBcEdTNE45ZXJVOHVzbzMwTDZlN2Z0dEpYQV8zNTBTcG1DNVpIb21oT25vWThSWi1qSFN1cW5Vbk81QkRZUUZLZXp6c0pKaW1LZ3lMQVZwTy1lZW9KVXlOZHZUbklfSFRqYmxSUDVseXJjeXVBRW02VTI3MlA0bnhlSjZKcTFmSERtNUcxUHpFQzRyMFB1UWhPRHlPY21odkIyR1VvZnI3WXFlWkF2SU9QRS1jem5vc0c0S3FTT2xCczYzZGYxRDJuTDA1UGpvYXliUVh3LWN6dThlUXdTcXN5MlZZRlU40gH8AUFVX3lxTFBCMGhXel8xVmcyaWwyWGhyZFU4TmpOaXQwWVZJRWU4REdtRV9aWVdDdHJYekxaMUFlZmY3VE8xTU1BODQ0b3ZMMVk4TXZkMlo4NlFuSExDUVI0X2pGY0lFaVpXbFoyRFExaGxoWXhsNGNUWGlYZVN4dm5NbDZlX2JqLWR6YzlBeVlnQXpyUndOeDJ4eFdNdUZOQ05CZk16aWxoZnZNZmdEUzlqVkpmRjNrSzZjZExweXk5VGZMV2lUSXJHVzFoZ3lZeEdYdHpGRHBrVkMxaS1nSW03UmxWcFBCZ0pZX0lWN3N2ZmVHUlQtVlVqMEhRR1ZWdzY2Yw?oc=5",
+          "source": "Education Times",
           "date": "02 Jan 2027"
         }
       ]
@@ -354,49 +219,49 @@
     "transport_metro": {
       "en": [
         {
-          "title": "India and ADB Expand Bihar Road Connectivity Programme - OpenGov Asia",
-          "summary": "India and ADB Expand Bihar Road Connectivity Programme OpenGov Asia",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1FVMnFHdVE4bXVNVWhqNm5SZUFrZmtjYUxQc3ZHa21za3lLMlV3MmtGWkVEWE5WdkhOa0dyRDVfM0dsajNkaTk3SExFWkxCVXdBTllTXzdqSzJRYU81TjJPWVNBWDlLbHBBb0ExdEdJMWFyWW1laFU5SG5kYUdUT3ZFdE9zUQ?oc=5",
-          "source": "OpenGov Asia",
+          "title": "A Delhi roundabout that handles traffic towards Sena Bhawan, Rail Bhawan and India Gate could get a major - The Times of India",
+          "summary": "A Delhi roundabout that handles traffic towards Sena Bhawan, Rail Bhawan and India Gate could get a major The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPZzdjV0VHNjNneXVLd2JkVkpnZ0ZYUEdCUmNqT3g3OHNlekhsNmJxT2dhb0hycHZISGFTd00xOWNzYW40RTBMZTY1T2VCLURsUDBhQkhmSGgyMXJLTGV3SDIwM3REZXQxeE1sOHlaVGs1eXJ4VlpjeGZud2pNTkdYdkVrWE5VZGhUZmhwN05iYmRfZW1yQkcta29WVGdZM2FmZzlDSGdSTWZHMXZxNG9NYi1EWTA0OGEzNkhHNmFDeURNak1ST3ZxQ1IyNTlYVDNDZ2dLb1cwVlhOQW1fNjltR2luSXlGS0l6VXVzNWJ0a3JLLWRQMHJFbXRCVVZfYVFLUTBYYnlHQ05LaG9TY3R5cWU4U1MwUVBBOGFYN3ZVbkF2NklYR1BIaG9IN2hoQ2QxSnBIT3V6MmxfNFZYb3lhd3d3cC1BMm03UUZlQW1ydXBzX3l0V3VHVk5TVGFvZzBHN3dRV3hMMTNhRk5yaGVjYmdIaXDSAfoCQVVfeXFMTVFLYzlYX3NVdGVLRGoyaERhQjRhd09HUkpjZzkzbUNFN1FXQlVYQnNyVzBLOFhhTXVEUkVJM3UtTEY5dkY4aTBHZVNqd2dCZU9QOG1QdUMwNEtJUkVlZnNYYVlUYXk4V3JRNENja2Nfb1hibUhSRHJaRHNNNnhiR09CUUJBYTJVWTZ0d0gtNUV4LWc5UVhDZV9JS3QwVWZWTUpTa01QQ3VzT29oYzBpNWt3elBZTkpYamoteDl3aWx3TE5VN0ZzajRkRTUyTWpqVzYteWE2YjRha3JNUHBjbmhkNEtHNGlaOWt3WTNseWlNYmI3anRVbXBFNWphcEJYLWdqY0t6TFp3bVVhNm00aHpNd0ltc0ZDRHRmNk56UFhmZXNoQWdPYWxwRTZ6VWl3TWE2VmRoMno4aHQweDZXcFZSVUxQS1RJc2Jhb1ctS0tWdE1ZTVNhRHljNnZLY0dUUmVBR0dhdVItandrcktmNGdFX1l1MkhyOWZR?oc=5",
+          "source": "The Times of India",
           "date": "02 Jan 2027"
         },
         {
-          "title": "Bullet train trials, new flight routes and shorter drives: How India could move in 2027 - The Times of India",
-          "summary": "Bullet train trials, new flight routes and shorter drives: How India could move in 2027 The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM2pjNXMtVDVRSkxnb0hvd2VMNmJCeXNvaDVmT25xVmZxdzZaOGM0Z0NkTm0xTzlveEI1U3ZOeVpkdW5kYXVZcHVDTkc0eGllcEM1M3Y4QnQyQTVFQzdybVlkWVhsZU5DZGJXZ3FVb1M5XzgxU3JGQzRqZ09TX1dITktGS05kVnJmWjMwcTRUeDR4NGc2Q0FYZkNYZEpud0xkb09CVXUyel9oV2hiZkpVal9fTEJOV2VnX1V2RndJYkpvdWRnQW05Mm5qTnN3Vkx0eGNNbHNCMmVKVEtSc3l4V2JWWEVETWFG0gHuAUFVX3lxTE56TXBGVGdHdWJ1VmJNWVVRQ1dTUEotZHZpRjNtNklndEJUd1ZPamJKRjZGWWc2TGZ3TWF3NzhRVWpSRjNOT1d0VWVxc2JkUFFmSEwwdXVLWFlwS3pzY2pCdHZjb1N3M2ctWG9jN3REdHRYb0MydmpNVVM2T1h2czZmdmFTQURwUWI5clEwZHZpWWtrR0xRcGNtalJ0ZDg5WUpzSEpwa1dORzVDRDRrUlc4SHRUSzdoenZmdFBONnhKWHg1STlNTzdJcGZPOFEyQ0VPSmlGVWRHSkdjTmxiaTRNYmxlYUFIMlUxQmZpbXc?oc=5",
-          "source": "The Times of India",
+          "title": "India produces over 1,000 locomotives and 16,500 freight wagons in eight months - RAILMARKET.com",
+          "summary": "India produces over 1,000 locomotives and 16,500 freight wagons in eight months RAILMARKET.com",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGw5VDM4VnVEb3RVbWRyWGpFUEQ3U1FzVGFtemloTjNYSVQtRnh4NjVhX2k3U3gyRm5xQkcwV3BXdUJpdkx5TlNwblM0Rjh3T1ZNUTVSeTlCbHRxYk9CaDhTb0pCRkxDZ1JYRml5VlkzYVM2djVIX0c2SmtyUnZNWUJyakltOWx2LXNzendsM1paWmY5ZEFuUHBTWjl1c0dOdG9vRU5PR2QxVkNEM0k1cWFoS0VIUExnclpZbFhsWUNTdUgtV2c?oc=5",
+          "source": "RAILMARKET.com",
           "date": "02 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "भारत आणि ADB विस्तारित बिहार रोड कनेक्टिव्हिटी कार्यक्रम - OpenGov Asia",
-          "summary": "भारत आणि ADB विस्तारित बिहार रोड कनेक्टिव्हिटी कार्यक्रम OpenGov Asia",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1FVMnFHdVE4bXVNVWhqNm5SZUFrZmtjYUxQc3ZHa21za3lLMlV3MmtGWkVEWE5WdkhOa0dyRDVfM0dsajNkaTk3SExFWkxCVXdBTllTXzdqSzJRYU81TjJPWVNBWDlLbHBBb0ExdEdJMWFyWW1laFU5SG5kYUdUT3ZFdE9zUQ?oc=5",
-          "source": "OpenGov Asia",
+          "title": "सेना भवन, रेल भवन आणि इंडिया गेटच्या दिशेने जाणारी वाहतूक हाताळणाऱ्या दिल्लीच्या एका चौकात मोठा बदल होऊ शकतो - द टाइम्स ऑफ इंडिया",
+          "summary": "सेना भवन, रेल भवन आणि इंडिया गेटच्या दिशेने ये-जा करणाऱ्या वाहनांसाठी दिल्लीतील हा चौकोन महत्त्वाचा ठरू शकतो द टाइम्स ऑफ इंडिया",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPZzdjV0VHNjNneXVLd2JkVkpnZ0ZYUEdCUmNqT3g3OHNlekhsNmJxT2dhb0hycHZISGFTd00xOWNzYW40RTBMZTY1T2VCLURsUDBhQkhmSGgyMXJLTGV3SDIwM3REZXQxeE1sOHlaVGs1eXJ4VlpjeGZud2pNTkdYdkVrWE5VZGhUZmhwN05iYmRfZW1yQkcta29WVGdZM2FmZzlDSGdSTWZHMXZxNG9NYi1EWTA0OGEzNkhHNmFDeURNak1ST3ZxQ1IyNTlYVDNDZ2dLb1cwVlhOQW1fNjltR2luSXlGS0l6VXVzNWJ0a3JLLWRQMHJFbXRCVVZfYVFLUTBYYnlHQ05LaG9TY3R5cWU4U1MwUVBBOGFYN3ZVbkF2NklYR1BIaG9IN2hoQ2QxSnBIT3V6MmxfNFZYb3lhd3d3cC1BMm03UUZlQW1ydXBzX3l0V3VHVk5TVGFvZzBHN3dRV3hMMTNhRk5yaGVjYmdIaXDSAfoCQVVfeXFMTVFLYzlYX3NVdGVLRGoyaERhQjRhd09HUkpjZzkzbUNFN1FXQlVYQnNyVzBLOFhhTXVEUkVJM3UtTEY5dkY4aTBHZVNqd2dCZU9QOG1QdUMwNEtJUkVlZnNYYVlUYXk4V3JRNENja2Nfb1hibUhSRHJaRHNNNnhiR09CUUJBYTJVWTZ0d0gtNUV4LWc5UVhDZV9JS3QwVWZWTUpTa01QQ3VzT29oYzBpNWt3elBZTkpYamoteDl3aWx3TE5VN0ZzajRkRTUyTWpqVzYteWE2YjRha3JNUHBjbmhkNEtHNGlaOWt3WTNseWlNYmI3anRVbXBFNWphcEJYLWdqY0t6TFp3bVVhNm00aHpNd0ltc0ZDRHRmNk56UFhmZXNoQWdPYWxwRTZ6VWl3TWE2VmRoMno4aHQweDZXcFZSVUxQS1RJc2Jhb1ctS0tWdE1ZTVNhRHljNnZLY0dUUmVBR0dhdVItandrcktmNGdFX1l1MkhyOWZR?oc=5",
+          "source": "The Times of India",
           "date": "02 Jan 2027"
         },
         {
-          "title": "बुलेट ट्रेन चाचण्या, नवीन उड्डाण मार्ग आणि लहान ड्राइव्हस्: भारत 2027 मध्ये कसा पुढे जाऊ शकतो - टाइम्स ऑफ इंडिया",
-          "summary": "बुलेट ट्रेनच्या चाचण्या, नवीन उड्डाण मार्ग आणि लहान ड्राईव्ह: 2027 मध्ये भारत कसा पुढे जाऊ शकेल? टाइम्स ऑफ इंडिया",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM2pjNXMtVDVRSkxnb0hvd2VMNmJCeXNvaDVmT25xVmZxdzZaOGM0Z0NkTm0xTzlveEI1U3ZOeVpkdW5kYXVZcHVDTkc0eGllcEM1M3Y4QnQyQTVFQzdybVlkWVhsZU5DZGJXZ3FVb1M5XzgxU3JGQzRqZ09TX1dITktGS05kVnJmWjMwcTRUeDR4NGc2Q0FYZkNYZEpud0xkb09CVXUyel9oV2hiZkpVal9fTEJOV2VnX1V2RndJYkpvdWRnQW05Mm5qTnN3Vkx0eGNNbHNCMmVKVEtSc3l4V2JWWEVETWFG0gHuAUFVX3lxTE56TXBGVGdHdWJ1VmJNWVVRQ1dTUEotZHZpRjNtNklndEJUd1ZPamJKRjZGWWc2TGZ3TWF3NzhRVWpSRjNOT1d0VWVxc2JkUFFmSEwwdXVLWFlwS3pzY2pCdHZjb1N3M2ctWG9jN3REdHRYb0MydmpNVVM2T1h2czZmdmFTQURwUWI5clEwZHZpWWtrR0xRcGNtalJ0ZDg5WUpzSEpwa1dORzVDRDRrUlc4SHRUSzdoenZmdFBONnhKWHg1STlNTzdJcGZPOFEyQ0VPSmlGVWRHSkdjTmxiaTRNYmxlYUFIMlUxQmZpbXc?oc=5",
-          "source": "The Times of India",
+          "title": "भारताने आठ महिन्यांत 1,000 हून अधिक लोकोमोटिव्ह्ज आणि 16,500 मालवाहतूक डबे तयार केले - RAILMARKET.com",
+          "summary": "भारताने आठ महिन्यांत 1,000 हून अधिक लोकोमोटिव्ह्ज आणि 16,500 मालवाहतूक डबे तयार केले RAILMARKET.com",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGw5VDM4VnVEb3RVbWRyWGpFUEQ3U1FzVGFtemloTjNYSVQtRnh4NjVhX2k3U3gyRm5xQkcwV3BXdUJpdkx5TlNwblM0Rjh3T1ZNUTVSeTlCbHRxYk9CaDhTb0pCRkxDZ1JYRml5VlkzYVM2djVIX0c2SmtyUnZNWUJyakltOWx2LXNzendsM1paWmY5ZEFuUHBTWjl1c0dOdG9vRU5PR2QxVkNEM0k1cWFoS0VIUExnclpZbFhsWUNTdUgtV2c?oc=5",
+          "source": "RAILMARKET.com",
           "date": "02 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "भारत और एडीबी ने बिहार सड़क कनेक्टिविटी कार्यक्रम का विस्तार किया - ओपनगॉव एशिया",
-          "summary": "भारत और एडीबी ने बिहार रोड कनेक्टिविटी प्रोग्राम ओपनगॉव एशिया का विस्तार किया",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1FVMnFHdVE4bXVNVWhqNm5SZUFrZmtjYUxQc3ZHa21za3lLMlV3MmtGWkVEWE5WdkhOa0dyRDVfM0dsajNkaTk3SExFWkxCVXdBTllTXzdqSzJRYU81TjJPWVNBWDlLbHBBb0ExdEdJMWFyWW1laFU5SG5kYUdUT3ZFdE9zUQ?oc=5",
-          "source": "OpenGov Asia",
+          "title": "दिल्ली के एक गोल चक्कर पर सेना भवन, रेल भवन और इंडिया गेट की ओर जाने वाले ट्रैफ़िक का दबाव रहता है। इस गोल चक्कर को एक बड़ा - द टाइम्स ऑफ़ इंडिया",
+          "summary": "सेना भवन, रेल भवन और इंडिया गेट की ओर जाने वाले ट्रैफ़िक को संभालने वाला दिल्ली का एक गोल चक्कर एक बड़ा बन सकता है। द टाइम्स ऑफ़ इंडिया",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPZzdjV0VHNjNneXVLd2JkVkpnZ0ZYUEdCUmNqT3g3OHNlekhsNmJxT2dhb0hycHZISGFTd00xOWNzYW40RTBMZTY1T2VCLURsUDBhQkhmSGgyMXJLTGV3SDIwM3REZXQxeE1sOHlaVGs1eXJ4VlpjeGZud2pNTkdYdkVrWE5VZGhUZmhwN05iYmRfZW1yQkcta29WVGdZM2FmZzlDSGdSTWZHMXZxNG9NYi1EWTA0OGEzNkhHNmFDeURNak1ST3ZxQ1IyNTlYVDNDZ2dLb1cwVlhOQW1fNjltR2luSXlGS0l6VXVzNWJ0a3JLLWRQMHJFbXRCVVZfYVFLUTBYYnlHQ05LaG9TY3R5cWU4U1MwUVBBOGFYN3ZVbkF2NklYR1BIaG9IN2hoQ2QxSnBIT3V6MmxfNFZYb3lhd3d3cC1BMm03UUZlQW1ydXBzX3l0V3VHVk5TVGFvZzBHN3dRV3hMMTNhRk5yaGVjYmdIaXDSAfoCQVVfeXFMTVFLYzlYX3NVdGVLRGoyaERhQjRhd09HUkpjZzkzbUNFN1FXQlVYQnNyVzBLOFhhTXVEUkVJM3UtTEY5dkY4aTBHZVNqd2dCZU9QOG1QdUMwNEtJUkVlZnNYYVlUYXk4V3JRNENja2Nfb1hibUhSRHJaRHNNNnhiR09CUUJBYTJVWTZ0d0gtNUV4LWc5UVhDZV9JS3QwVWZWTUpTa01QQ3VzT29oYzBpNWt3elBZTkpYamoteDl3aWx3TE5VN0ZzajRkRTUyTWpqVzYteWE2YjRha3JNUHBjbmhkNEtHNGlaOWt3WTNseWlNYmI3anRVbXBFNWphcEJYLWdqY0t6TFp3bVVhNm00aHpNd0ltc0ZDRHRmNk56UFhmZXNoQWdPYWxwRTZ6VWl3TWE2VmRoMno4aHQweDZXcFZSVUxQS1RJc2Jhb1ctS0tWdE1ZTVNhRHljNnZLY0dUUmVBR0dhdVItandrcktmNGdFX1l1MkhyOWZR?oc=5",
+          "source": "The Times of India",
           "date": "02 Jan 2027"
         },
         {
-          "title": "बुलेट ट्रेन परीक्षण, नए उड़ान मार्ग और छोटी यात्राएँ: 2027 में भारत कैसे आगे बढ़ सकता है - द टाइम्स ऑफ़ इण्डिया",
-          "summary": "बुलेट ट्रेन का परीक्षण, नए उड़ान मार्ग और छोटी यात्राएँ: 2027 में भारत कैसे आगे बढ़ सकता है द टाइम्स ऑफ़ इण्डिया",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM2pjNXMtVDVRSkxnb0hvd2VMNmJCeXNvaDVmT25xVmZxdzZaOGM0Z0NkTm0xTzlveEI1U3ZOeVpkdW5kYXVZcHVDTkc0eGllcEM1M3Y4QnQyQTVFQzdybVlkWVhsZU5DZGJXZ3FVb1M5XzgxU3JGQzRqZ09TX1dITktGS05kVnJmWjMwcTRUeDR4NGc2Q0FYZkNYZEpud0xkb09CVXUyel9oV2hiZkpVal9fTEJOV2VnX1V2RndJYkpvdWRnQW05Mm5qTnN3Vkx0eGNNbHNCMmVKVEtSc3l4V2JWWEVETWFG0gHuAUFVX3lxTE56TXBGVGdHdWJ1VmJNWVVRQ1dTUEotZHZpRjNtNklndEJUd1ZPamJKRjZGWWc2TGZ3TWF3NzhRVWpSRjNOT1d0VWVxc2JkUFFmSEwwdXVLWFlwS3pzY2pCdHZjb1N3M2ctWG9jN3REdHRYb0MydmpNVVM2T1h2czZmdmFTQURwUWI5clEwZHZpWWtrR0xRcGNtalJ0ZDg5WUpzSEpwa1dORzVDRDRrUlc4SHRUSzdoenZmdFBONnhKWHg1STlNTzdJcGZPOFEyQ0VPSmlGVWRHSkdjTmxiaTRNYmxlYUFIMlUxQmZpbXc?oc=5",
-          "source": "The Times of India",
+          "title": "भारत ने आठ महीनों में 1,000 से ज़्यादा लोकोमोटिव और 16,500 मालगाड़ी वैगन्स का उत्पादन किया - RAILMARKET.com",
+          "summary": "भारत ने आठ महीनों में 1,000 से ज़्यादा लोकोमोटिव और 16,500 मालगाड़ी वैगनों का उत्पादन किया RAILMARKET.com",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGw5VDM4VnVEb3RVbWRyWGpFUEQ3U1FzVGFtemloTjNYSVQtRnh4NjVhX2k3U3gyRm5xQkcwV3BXdUJpdkx5TlNwblM0Rjh3T1ZNUTVSeTlCbHRxYk9CaDhTb0pCRkxDZ1JYRml5VlkzYVM2djVIX0c2SmtyUnZNWUJyakltOWx2LXNzendsM1paWmY5ZEFuUHBTWjl1c0dOdG9vRU5PR2QxVkNEM0k1cWFoS0VIUExnclpZbFhsWUNTdUgtV2c?oc=5",
+          "source": "RAILMARKET.com",
           "date": "02 Jan 2027"
         }
       ]
@@ -404,149 +269,104 @@
     "construction_smartcity": {
       "en": [
         {
-          "title": "First driverless Mumbai Metro Lines 4 and 4A trainset rolls out - Projects Today",
-          "summary": "First driverless Mumbai Metro Lines 4 and 4A trainset rolls out Projects Today",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcWt2TTVtX3VxaExXREVsUWNoczQzMFFIbUlvcGJZN3Bmd2x4UGZLWUxJUTNPLTY1eE1iTDhTYy1EalkxTHhfWjZyZVhIM3hmb1RZTC1xX2xHZkNiVmxDSlV4S05uYTZJWko3MFRqWk4wUlNxTVotNHRuMWVnTV9PNE1mM2pIaXlvclpKYkl3S3hCZmljaDJsMlZUUXRobndBV0Iw?oc=5",
-          "source": "Projects Today",
+          "title": "65 Smart City projects worth Rs 581.7 crore completed; Tripura advancing towards modern, planned urbanisation: CM - Cityairnews",
+          "summary": "65 Smart City projects worth Rs 581.7 crore completed; Tripura advancing towards modern, planned urbanisation: CM Cityairnews",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaDNRZGJRQ2NCTGZiZTJIYk1GYl80YzlXLVVrejQ1OWwwWGNWeEZfaG42VmNrS0FYNVRYMnlRcjhEQnVqMjBvdXpyMkFxUzdxVk1qNENhQUFCaGZTY3BzcmNRMnRGS3ZUaWlJbTd1eUIwTHR5VTBncWgyVFZRcUdNRHlWTGtUM3RjQ3FDRmR3SzlWd3IzYWk1cVhBNVJRYW40aUVqRnV0X2kxYjhSTXVndUlpenl6bTExdDZsWE5teTVqdC14UkpwX0pfYVJhUGF6Q1g4NHNoLXBBcWJYREE?oc=5",
+          "source": "Cityairnews",
           "date": "02 Jan 2027"
         },
         {
-          "title": "Tour the world’s new cities, from Indonesia to Qatar – and even Mars - Wallpaper*",
-          "summary": "Tour the world’s new cities, from Indonesia to Qatar – and even Mars Wallpaper*",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNUUpUT3hKTkRQY1VkSjhIUTlqc2RMZjh3dnUxS3JPSnVYbkVOZFVoeWI4SWxUZjNpMEVHamI3S1Z3ZkkwZ3Z1UkJQcVRHUHJuM3FpNFI1Z3NnQjFXdUpleEV1N3VlS1NxLUtfLWdFSQ?oc=5",
-          "source": "Wallpaper*",
+          "title": "Odisha presents budget for 2016-17 - Projects Today",
+          "summary": "Odisha presents budget for 2016-17 Projects Today",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYNU9IYW5aS085bURFU3FkUzZiTlFvUWMtbWw0YnhHY3ZkeE5SWmx6R00yakkyaTM5S2ZvWnBxM3NKS2NMR1E3RHk3bFoyT0pMNlBGNTlfY2xKS2swS2VkQ2NXZGFUODhXQXZSTEkzWGw0OGN1ZWhDS0lNY0k?oc=5",
+          "source": "Projects Today",
           "date": "02 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "पहिली ड्रायव्हरलेस मुंबई मेट्रो लाईन्स 4 आणि 4A ट्रेनसेट रोल आउट - प्रोजेक्ट्स टुडे",
-          "summary": "प्रथम ड्रायव्हरलेस मुंबई मेट्रो लाईन्स 4 आणि 4A ट्रेनसेट आज प्रोजेक्ट्स आणत आहे",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcWt2TTVtX3VxaExXREVsUWNoczQzMFFIbUlvcGJZN3Bmd2x4UGZLWUxJUTNPLTY1eE1iTDhTYy1EalkxTHhfWjZyZVhIM3hmb1RZTC1xX2xHZkNiVmxDSlV4S05uYTZJWko3MFRqWk4wUlNxTVotNHRuMWVnTV9PNE1mM2pIaXlvclpKYkl3S3hCZmljaDJsMlZUUXRobndBV0Iw?oc=5",
-          "source": "Projects Today",
+          "title": "65 स्मार्ट सिटी प्रकल्प 581.7 कोटी रुपयांच्या खर्चात पूर्ण झाले; त्रिपुरा आधुनिक, नियोजित शहरीकरणाच्या दिशेने वाटचाल करत आहे: मुख्यमंत्री - सिटी एअर न्यूज",
+          "summary": "581.7 कोटी रुपयांच्या 65 स्मार्ट सिटी प्रकल्पांचे काम पूर्ण; त्रिपुरा आधुनिक, नियोजित शहरीकरणाच्या दिशेने वाटचाल करत आहे: मुख्यमंत्री Cityairnews",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaDNRZGJRQ2NCTGZiZTJIYk1GYl80YzlXLVVrejQ1OWwwWGNWeEZfaG42VmNrS0FYNVRYMnlRcjhEQnVqMjBvdXpyMkFxUzdxVk1qNENhQUFCaGZTY3BzcmNRMnRGS3ZUaWlJbTd1eUIwTHR5VTBncWgyVFZRcUdNRHlWTGtUM3RjQ3FDRmR3SzlWd3IzYWk1cVhBNVJRYW40aUVqRnV0X2kxYjhSTXVndUlpenl6bTExdDZsWE5teTVqdC14UkpwX0pfYVJhUGF6Q1g4NHNoLXBBcWJYREE?oc=5",
+          "source": "Cityairnews",
           "date": "02 Jan 2027"
         },
         {
-          "title": "इंडोनेशिया ते कतार - आणि अगदी मंगळ - वॉलपेपर*, जगातील नवीन शहरांना भेट द्या",
-          "summary": "इंडोनेशिया ते कतार पर्यंत जगातील नवीन शहरांना भेट द्या - आणि अगदी मार्स वॉलपेपर*",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNUUpUT3hKTkRQY1VkSjhIUTlqc2RMZjh3dnUxS3JPSnVYbkVOZFVoeWI4SWxUZjNpMEVHamI3S1Z3ZkkwZ3Z1UkJQcVRHUHJuM3FpNFI1Z3NnQjFXdUpleEV1N3VlS1NxLUtfLWdFSQ?oc=5",
-          "source": "Wallpaper*",
+          "title": "ओडिशाने 2016-17 साठी अर्थसंकल्प सादर केला - प्रोजेक्ट्स टुडे",
+          "summary": "ओडिशाने आज 2016-17 या वर्षासाठीचा अर्थसंकल्प सादर केला",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYNU9IYW5aS085bURFU3FkUzZiTlFvUWMtbWw0YnhHY3ZkeE5SWmx6R00yakkyaTM5S2ZvWnBxM3NKS2NMR1E3RHk3bFoyT0pMNlBGNTlfY2xKS2swS2VkQ2NXZGFUODhXQXZSTEkzWGw0OGN1ZWhDS0lNY0k?oc=5",
+          "source": "Projects Today",
           "date": "02 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "पहली चालक रहित मुंबई मेट्रो लाइन 4 और 4ए ट्रेनसेट शुरू - प्रोजेक्ट टुडे",
-          "summary": "पहली चालक रहित मुंबई मेट्रो लाइन 4 और 4ए ट्रेनसेट परियोजना आज शुरू हो गई है",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcWt2TTVtX3VxaExXREVsUWNoczQzMFFIbUlvcGJZN3Bmd2x4UGZLWUxJUTNPLTY1eE1iTDhTYy1EalkxTHhfWjZyZVhIM3hmb1RZTC1xX2xHZkNiVmxDSlV4S05uYTZJWko3MFRqWk4wUlNxTVotNHRuMWVnTV9PNE1mM2pIaXlvclpKYkl3S3hCZmljaDJsMlZUUXRobndBV0Iw?oc=5",
-          "source": "Projects Today",
+          "title": "65 स्मार्ट सिटी प्रोजेक्ट पूरे हुए, जिनकी कीमत 581.7 करोड़ रुपये है; त्रिपुरा आधुनिक, नियोजित शहरीकरण की ओर बढ़ रहा है: मुख्यमंत्री - सिटीएयरन्यूज़",
+          "summary": "65 स्मार्ट सिटी प्रोजेक्ट पूरे हुए, जिनकी कीमत 581.7 करोड़ रुपये है; त्रिपुरा आधुनिक, नियोजित शहरीकरण की ओर बढ़ रहा है: मुख्यमंत्री Cityairnews",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaDNRZGJRQ2NCTGZiZTJIYk1GYl80YzlXLVVrejQ1OWwwWGNWeEZfaG42VmNrS0FYNVRYMnlRcjhEQnVqMjBvdXpyMkFxUzdxVk1qNENhQUFCaGZTY3BzcmNRMnRGS3ZUaWlJbTd1eUIwTHR5VTBncWgyVFZRcUdNRHlWTGtUM3RjQ3FDRmR3SzlWd3IzYWk1cVhBNVJRYW40aUVqRnV0X2kxYjhSTXVndUlpenl6bTExdDZsWE5teTVqdC14UkpwX0pfYVJhUGF6Q1g4NHNoLXBBcWJYREE?oc=5",
+          "source": "Cityairnews",
           "date": "02 Jan 2027"
         },
         {
-          "title": "दुनिया के नए शहरों का भ्रमण करें, इंडोनेशिया से कतर तक - और यहां तक ​​कि मंगल ग्रह तक - वॉलपेपर*",
-          "summary": "दुनिया के नए शहरों का भ्रमण करें, इंडोनेशिया से कतर तक - और यहां तक ​​कि मंगल वॉलपेपर*",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNUUpUT3hKTkRQY1VkSjhIUTlqc2RMZjh3dnUxS3JPSnVYbkVOZFVoeWI4SWxUZjNpMEVHamI3S1Z3ZkkwZ3Z1UkJQcVRHUHJuM3FpNFI1Z3NnQjFXdUpleEV1N3VlS1NxLUtfLWdFSQ?oc=5",
-          "source": "Wallpaper*",
+          "title": "ओडिशा ने 2016-17 का बजट पेश किया - प्रोजेक्ट्स टुडे",
+          "summary": "ओडिशा ने आज वर्ष 2016-17 के लिए बजट पेश किया",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYNU9IYW5aS085bURFU3FkUzZiTlFvUWMtbWw0YnhHY3ZkeE5SWmx6R00yakkyaTM5S2ZvWnBxM3NKS2NMR1E3RHk3bFoyT0pMNlBGNTlfY2xKS2swS2VkQ2NXZGFUODhXQXZSTEkzWGw0OGN1ZWhDS0lNY0k?oc=5",
+          "source": "Projects Today",
           "date": "02 Jan 2027"
         }
       ]
     },
     "edtech_psychology_media": {
-      "en": [
-        {
-          "title": "Govt expands digital media outreach through OTT regulations, AI skilling and regional radio services - The Statesman",
-          "summary": "Govt expands digital media outreach through OTT regulations, AI skilling and regional radio services The Statesman",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEFlR1dTVEhJaWZTcDJOdm1SRXZrZGFTeVRhbVFZQnpVMy1YN0V3WXBhcF83M0t2ZkdUX3ZWTkpQcHUwd1hKVDNGV2g2MHQ5cUFWMDNQMXYxZjZFZUNrYTM3ZVJiNzctQjhPMktFRkNaMW1fTDNVQmdwU2hEVm5GbkpTUUNQTUJoSU9uSGJmb0JDZUFvM1RzQnVXVlFhclBrRnRqbm4tWW5uUlFRTnNBQTJWS1lyalVneEVoTEhibldFMjgtQmo0eEhiZUN2bEZCM1lPVXBZUVVrbm8waG9mUm1EN1fSAeoBQVVfeXFMTS1LNVMxQmVOSDAwVXBSN2tYMkxVbFpZSnR1YmhCV21aX3RueThtQzNkSTRPdXVUZFBxZUhhV0NqNzRkRWs5S1lHNWhGNnN4dldYVGRLdzZ5SnMySFgyU2VhekFYQjVaaGhWeVExUVVranRUOEhEM1pvVVBRSnVTSmswekoycmZOYlRDTENCTnhUemI0MjN2RmVITFRVZzQzZmI3NlFUZjVKRUdJR0VKRXN5Ql9xQVQwbXBMNEZ5akJtbnJvaVNLUnoxMzNuRGp4amNwNHNhY3hub1lWQ1pFbHRlTjdrT3RpYzln?oc=5",
-          "source": "The Statesman",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "Avengers: Doomsday OTT release: When and where will Robert Downey Jr's MCU movie stream online after theat - The Economic Times",
-          "summary": "Avengers: Doomsday OTT release: When and where will Robert Downey Jr's MCU movie stream online after theat The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeGprei15OEZkbVRDVUQ0NzE4ZkpsSS0zc3N6MFRPd0FzWS05RTQwOWdtVXBpZGJ4OUlGcV9ZRVp6Y0tZNk9VUTYyTnJ4ZTRGbDUwWkt5ZlhYeTZNNFllTGhmN2lGaVc2VXBRM0RMYzNMRklzSVEwSS1sRkVZMEZkT0c4aHdQUXdWZWkxYU1yak1qcjBreHhIVWE4d2otemxlZjVwczlkTTdaVVdMdkhuRFhueV9WMWxMbWNQTTRXTUJjTUVvNWxiUzNRTHBOS0F4dkRybVNxY3piTGh6NWF5SFlGUVotYlBUcW9jYU5GM09tOC1XS0ZLWmt1V214d01YOW5lMmM4ZzBfdmhhZDZYaDdfZzlkM0ZFUFHSAZ8CQVVfeXFMT0hoUXEyTXhyQlVzYkhBSllRYkNfWlYza0lUdHdmU0JvWGRjQkNOd2pGa0ZZTHNSTEFVcHFHcTJXeHZTQjZ2eDZ4Xzc1QUVaV0cwOE9tTUFXdjhsUjN0VTZyc0hYSE9rdzNOMVNoMF9mWFFjXzFVMkYyOWs5ZEVTcjR2NlhyLWVDTXRpU1Vxd3ZtTWVHamY5Z0dPcXB2dDhqUVROaDFFYVNBaDBCMHFRanpCTnkteFVUR2xYcVFRR1lVSTFLUFlmS0o0Q3hGaU4yWFcwLTB5VnR6X3YxSGVseGZCZmFnM1JpWGpIMlFMYlYwZWFQa1c4cVM0MFFCdVFtdUlnS1pWdjB5cmphX19DNDdWZmVPSVRpbzNZUEJDUEk?oc=5",
-          "source": "The Economic Times",
-          "date": "02 Jan 2027"
-        }
-      ],
-      "mr": [
-        {
-          "title": "सरकारने OTT नियम, AI कौशल्य आणि प्रादेशिक रेडिओ सेवांद्वारे डिजिटल मीडिया पोहोचण्याचा विस्तार केला - द स्टेट्समन",
-          "summary": "सरकारने OTT नियम, AI कौशल्य आणि प्रादेशिक रेडिओ सेवांद्वारे डिजिटल मीडिया आउटरीचचा विस्तार केला. द स्टेट्समन",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEFlR1dTVEhJaWZTcDJOdm1SRXZrZGFTeVRhbVFZQnpVMy1YN0V3WXBhcF83M0t2ZkdUX3ZWTkpQcHUwd1hKVDNGV2g2MHQ5cUFWMDNQMXYxZjZFZUNrYTM3ZVJiNzctQjhPMktFRkNaMW1fTDNVQmdwU2hEVm5GbkpTUUNQTUJoSU9uSGJmb0JDZUFvM1RzQnVXVlFhclBrRnRqbm4tWW5uUlFRTnNBQTJWS1lyalVneEVoTEhibldFMjgtQmo0eEhiZUN2bEZCM1lPVXBZUVVrbm8waG9mUm1EN1fSAeoBQVVfeXFMTS1LNVMxQmVOSDAwVXBSN2tYMkxVbFpZSnR1YmhCV21aX3RueThtQzNkSTRPdXVUZFBxZUhhV0NqNzRkRWs5S1lHNWhGNnN4dldYVGRLdzZ5SnMySFgyU2VhekFYQjVaaGhWeVExUVVranRUOEhEM1pvVVBRSnVTSmswekoycmZOYlRDTENCTnhUemI0MjN2RmVITFRVZzQzZmI3NlFUZjVKRUdJR0VKRXN5Ql9xQVQwbXBMNEZ5akJtbnJvaVNLUnoxMzNuRGp4amNwNHNhY3hub1lWQ1pFbHRlTjdrT3RpYzln?oc=5",
-          "source": "The Statesman",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "ॲव्हेंजर्स: डूम्सडे ओटीटी रिलीझ: रॉबर्ट डाउनी ज्युनियरचा एमसीयू चित्रपट कधी आणि कुठे थिएटनंतर ऑनलाइन प्रवाहित होईल - द इकॉनॉमिक टाइम्स",
-          "summary": "एव्हेंजर्स: डूम्सडे ओटीटी रिलीज: द इकॉनॉमिक टाइम्स थिएटरनंतर रॉबर्ट डाउनी ज्युनियरचा एमसीयू चित्रपट कधी आणि कुठे ऑनलाइन प्रवाहित होईल",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeGprei15OEZkbVRDVUQ0NzE4ZkpsSS0zc3N6MFRPd0FzWS05RTQwOWdtVXBpZGJ4OUlGcV9ZRVp6Y0tZNk9VUTYyTnJ4ZTRGbDUwWkt5ZlhYeTZNNFllTGhmN2lGaVc2VXBRM0RMYzNMRklzSVEwSS1sRkVZMEZkT0c4aHdQUXdWZWkxYU1yak1qcjBreHhIVWE4d2otemxlZjVwczlkTTdaVVdMdkhuRFhueV9WMWxMbWNQTTRXTUJjTUVvNWxiUzNRTHBOS0F4dkRybVNxY3piTGh6NWF5SFlGUVotYlBUcW9jYU5GM09tOC1XS0ZLWmt1V214d01YOW5lMmM4ZzBfdmhhZDZYaDdfZzlkM0ZFUFHSAZ8CQVVfeXFMT0hoUXEyTXhyQlVzYkhBSllRYkNfWlYza0lUdHdmU0JvWGRjQkNOd2pGa0ZZTHNSTEFVcHFHcTJXeHZTQjZ2eDZ4Xzc1QUVaV0cwOE9tTUFXdjhsUjN0VTZyc0hYSE9rdzNOMVNoMF9mWFFjXzFVMkYyOWs5ZEVTcjR2NlhyLWVDTXRpU1Vxd3ZtTWVHamY5Z0dPcXB2dDhqUVROaDFFYVNBaDBCMHFRanpCTnkteFVUR2xYcVFRR1lVSTFLUFlmS0o0Q3hGaU4yWFcwLTB5VnR6X3YxSGVseGZCZmFnM1JpWGpIMlFMYlYwZWFQa1c4cVM0MFFCdVFtdUlnS1pWdjB5cmphX19DNDdWZmVPSVRpbzNZUEJDUEk?oc=5",
-          "source": "The Economic Times",
-          "date": "02 Jan 2027"
-        }
-      ],
-      "hi": [
-        {
-          "title": "सरकार ने ओटीटी नियमों, एआई कौशल और क्षेत्रीय रेडियो सेवाओं के माध्यम से डिजिटल मीडिया आउटरीच का विस्तार किया - द स्टेट्समैन",
-          "summary": "सरकार ने ओटीटी नियमों, एआई कौशल और क्षेत्रीय रेडियो सेवाओं के माध्यम से डिजिटल मीडिया आउटरीच का विस्तार किया द स्टेट्समैन",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEFlR1dTVEhJaWZTcDJOdm1SRXZrZGFTeVRhbVFZQnpVMy1YN0V3WXBhcF83M0t2ZkdUX3ZWTkpQcHUwd1hKVDNGV2g2MHQ5cUFWMDNQMXYxZjZFZUNrYTM3ZVJiNzctQjhPMktFRkNaMW1fTDNVQmdwU2hEVm5GbkpTUUNQTUJoSU9uSGJmb0JDZUFvM1RzQnVXVlFhclBrRnRqbm4tWW5uUlFRTnNBQTJWS1lyalVneEVoTEhibldFMjgtQmo0eEhiZUN2bEZCM1lPVXBZUVVrbm8waG9mUm1EN1fSAeoBQVVfeXFMTS1LNVMxQmVOSDAwVXBSN2tYMkxVbFpZSnR1YmhCV21aX3RueThtQzNkSTRPdXVUZFBxZUhhV0NqNzRkRWs5S1lHNWhGNnN4dldYVGRLdzZ5SnMySFgyU2VhekFYQjVaaGhWeVExUVVranRUOEhEM1pvVVBRSnVTSmswekoycmZOYlRDTENCTnhUemI0MjN2RmVITFRVZzQzZmI3NlFUZjVKRUdJR0VKRXN5Ql9xQVQwbXBMNEZ5akJtbnJvaVNLUnoxMzNuRGp4amNwNHNhY3hub1lWQ1pFbHRlTjdrT3RpYzln?oc=5",
-          "source": "The Statesman",
-          "date": "02 Jan 2027"
-        },
-        {
-          "title": "एवेंजर्स: डूम्सडे ओटीटी रिलीज: रॉबर्ट डाउनी जूनियर की एमसीयू फिल्म थिएटर के बाद ऑनलाइन कब और कहां स्ट्रीम होगी - इकोनॉमिक टाइम्स",
-          "summary": "एवेंजर्स: डूम्सडे ओटीटी रिलीज: रॉबर्ट डाउनी जूनियर की एमसीयू फिल्म थिएटर के बाद ऑनलाइन कब और कहां स्ट्रीम होगी द इकोनॉमिक टाइम्स",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeGprei15OEZkbVRDVUQ0NzE4ZkpsSS0zc3N6MFRPd0FzWS05RTQwOWdtVXBpZGJ4OUlGcV9ZRVp6Y0tZNk9VUTYyTnJ4ZTRGbDUwWkt5ZlhYeTZNNFllTGhmN2lGaVc2VXBRM0RMYzNMRklzSVEwSS1sRkVZMEZkT0c4aHdQUXdWZWkxYU1yak1qcjBreHhIVWE4d2otemxlZjVwczlkTTdaVVdMdkhuRFhueV9WMWxMbWNQTTRXTUJjTUVvNWxiUzNRTHBOS0F4dkRybVNxY3piTGh6NWF5SFlGUVotYlBUcW9jYU5GM09tOC1XS0ZLWmt1V214d01YOW5lMmM4ZzBfdmhhZDZYaDdfZzlkM0ZFUFHSAZ8CQVVfeXFMT0hoUXEyTXhyQlVzYkhBSllRYkNfWlYza0lUdHdmU0JvWGRjQkNOd2pGa0ZZTHNSTEFVcHFHcTJXeHZTQjZ2eDZ4Xzc1QUVaV0cwOE9tTUFXdjhsUjN0VTZyc0hYSE9rdzNOMVNoMF9mWFFjXzFVMkYyOWs5ZEVTcjR2NlhyLWVDTXRpU1Vxd3ZtTWVHamY5Z0dPcXB2dDhqUVROaDFFYVNBaDBCMHFRanpCTnkteFVUR2xYcVFRR1lVSTFLUFlmS0o0Q3hGaU4yWFcwLTB5VnR6X3YxSGVseGZCZmFnM1JpWGpIMlFMYlYwZWFQa1c4cVM0MFFCdVFtdUlnS1pWdjB5cmphX19DNDdWZmVPSVRpbzNZUEJDUEk?oc=5",
-          "source": "The Economic Times",
-          "date": "02 Jan 2027"
-        }
-      ]
+      "en": [],
+      "mr": [],
+      "hi": []
     },
     "sports_esports": {
       "en": [
         {
-          "title": "Jonathan, Dynamo and the world that MS Dhoni stepped into: The business of building careers in Indian esp - The Times of India",
-          "summary": "Jonathan, Dynamo and the world that MS Dhoni stepped into: The business of building careers in Indian esp The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQLTNEUWRmcE9UejlobjhwQjE3VmhuY0ctcEZJM0dORFJJZnlab245UW1MYVNFQ1M4T1htZ29DX0FsLWRGWVpZWXNxWWtHTTFWSkQ1a1VDNXh6QjM3aU1haG9UUWhCZi1STE9CaW9LREhNYndQRS0yZElHRVNpMFRRUWVKOGZpNmlCbkhBZ1B5eXA0X2RiVllfZVJQX0hIX1htRDZZSmMwM0FTc21sVHRuZk14MWNxcHNsZWlaalF1QjAyUHBDdmZidnlwN0t4Ukt1akJaSHhpUnlqRlhnWjV0WDJHYW53c1JKbGNVUWpZMU5NNmxBMzNORFNfWG82OEFBVVRYaG5zMnFQbUN3UnVrTUNUejFHUEwy0gGeAkFVX3lxTE5wUWNyQWFTSkVGSlpjZUhFSnJCNm9oUFFoLUhYaHFXcWowbjJxVDk4TDZPVU9xTVR4YVI0UGFsUTBEcXRaT2E3ZVVEdllOOHB2Qm1QUGRleUxRM0pxbkx3cW1kbjhfSHRmRGpOeEUtTVVFRERLb2k1UTBzeEZCRm4wWERtdmtXdGZfT3NXOFF0OVd2RjEyUnhRdlBJc29Md1NJaE4tVnVpQXl6OVdYTy1aX3dQQmhKaHhaR09rd3VvRnRPbW05dGhMWEF3U0l4ZFRObDdMSzVJdkdQMENhekxWWi0xdkVMUldJY1JJR010YjdDcFJpZ0dQbWNVek9vb2ZNdFRMVlhfV1BDM2RqM0JDVGMtaVlNSnBWYU1EclE?oc=5",
+          "title": "Jonathan, Dynamo and the world that MS Dhoni stepped into: The business of building careers in Indian esports - The Times of India",
+          "summary": "Jonathan, Dynamo and the world that MS Dhoni stepped into: The business of building careers in Indian esports The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQLTNEUWRmcE9UejlobjhwQjE3VmhuY0ctcEZJM0dORFJJZnlab245UW1MYVNFQ1M4T1htZ29DX0FsLWRGWVpZWXNxWWtHTTFWSkQ1a1VDNXh6QjM3aU1haG9UUWhCZi1STE9CaW9LREhNYndQRS0yZElHRVNpMFRRUWVKOGZpNmlCbkhBZ1B5eXA0X2RiVllfZVJQX0hIX1htRDZZSmMwM0FTc21sVHRuZk14MWNxcHNsZWlaalF1QjAyUHBDdmZidnlwN0t4Ukt1akJaSHhpUnlqRlhnWjV0WDJHYW53c1JKbGNVUWpZMU5NNmxBMzNORFNfWG82OEFBVVRYaG5zMnFQbUN3UnVrTUNUejFHUEwy?oc=5",
           "source": "The Times of India",
           "date": "02 Jan 2027"
         },
         {
-          "title": "Indian Gaming Industry Reacts To 2026’s Biggest Moments | Outlook Respawn - Outlook Respawn",
-          "summary": "Indian Gaming Industry Reacts To 2026’s Biggest Moments | Outlook Respawn Outlook Respawn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWJPYndSczRsY1hVZHo4Wms2aG5NZG5Qa2djUXdWTTRVcE1tYXphbGc4S3U4VFkxVDJkM2o2X3k2OWNhSmpnclRTdzdQNWZKZmtubHNqV1lMVnNKTTBKMjZNWDk2SXpuTS1rUVM4RjRESXJyN3VONWs1c0J6MDN0bC02SVQ0ZEFacVlJdjdTLS1ic0NqcnBWbDM1NXo3UkZmN1UzMXNhRngwbHVNSXhZUNIBvgFBVV95cUxNbTZMdlhpZmNrcXZ5N0tUbDJsbnhnVWlQUThmVG1fV2ZVcF9iOFlCU1J3NWJtbmVTVFRlNW04RkhBSzBYNW5vNFppS0lwdHFXVU1fYmIwQzRtNlZkQTBXX3hFbGNlNDVIU2NlNlBvLUZxTUE3VmE4VElISkpqZUlwRHBfRDJrRHdTYmZFem0teHlFSE9sTnpyRUxRVGlVaS11WXNldWhoTy11bS10WEpMeXY0U2VoT2s1ZDZ2MlNB?oc=5",
-          "source": "Outlook Respawn",
+          "title": "Global Esports Games ignite Mumbai, eyes turn to LA 2028 Olympics - Mumbai Mirror",
+          "summary": "Global Esports Games ignite Mumbai, eyes turn to LA 2028 Olympics Mumbai Mirror",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmpRMHo0eDE0UUNFSlk2OU5JR1pySW9yZGx4TExUQk1sVGFGVmQ3Q2N5d0NseV9UNHEyOUZfSmhDb011MGlJamlGMVpwa0J4cTNhblFTa29vOW1kYzV6NC1JcUtFU29YYlp0OUI4V21xU0Y1SFFzaXU3OHBwSkN1Slk0U1pKZFQ0VTBOS0lLSm9fazRscWZ5aG5JdGJVanU0c1dLUVJfVmxhMFU?oc=5",
+          "source": "Mumbai Mirror",
           "date": "02 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "जोनाथन, डायनॅमो आणि एमएस धोनीने पाऊल टाकलेले जग: भारतीय विशेषत: करिअर बनवण्याचा व्यवसाय - टाइम्स ऑफ इंडिया",
-          "summary": "जोनाथन, डायनॅमो आणि एमएस धोनीने पाऊल टाकलेले जग: भारतीय विशेषत: टाइम्स ऑफ इंडियामध्ये करिअर तयार करण्याचा व्यवसाय",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQLTNEUWRmcE9UejlobjhwQjE3VmhuY0ctcEZJM0dORFJJZnlab245UW1MYVNFQ1M4T1htZ29DX0FsLWRGWVpZWXNxWWtHTTFWSkQ1a1VDNXh6QjM3aU1haG9UUWhCZi1STE9CaW9LREhNYndQRS0yZElHRVNpMFRRUWVKOGZpNmlCbkhBZ1B5eXA0X2RiVllfZVJQX0hIX1htRDZZSmMwM0FTc21sVHRuZk14MWNxcHNsZWlaalF1QjAyUHBDdmZidnlwN0t4Ukt1akJaSHhpUnlqRlhnWjV0WDJHYW53c1JKbGNVUWpZMU5NNmxBMzNORFNfWG82OEFBVVRYaG5zMnFQbUN3UnVrTUNUejFHUEwy0gGeAkFVX3lxTE5wUWNyQWFTSkVGSlpjZUhFSnJCNm9oUFFoLUhYaHFXcWowbjJxVDk4TDZPVU9xTVR4YVI0UGFsUTBEcXRaT2E3ZVVEdllOOHB2Qm1QUGRleUxRM0pxbkx3cW1kbjhfSHRmRGpOeEUtTVVFRERLb2k1UTBzeEZCRm4wWERtdmtXdGZfT3NXOFF0OVd2RjEyUnhRdlBJc29Md1NJaE4tVnVpQXl6OVdYTy1aX3dQQmhKaHhaR09rd3VvRnRPbW05dGhMWEF3U0l4ZFRObDdMSzVJdkdQMENhekxWWi0xdkVMUldJY1JJR010YjdDcFJpZ0dQbWNVek9vb2ZNdFRMVlhfV1BDM2RqM0JDVGMtaVlNSnBWYU1EclE?oc=5",
+          "title": "जोनाथन, डायनॅमो आणि एमएस धोनी ज्या जगात पाऊल टाकले: भारतीय ईस्पोर्ट्समध्ये करिअर घडवण्याचा व्यवसाय - द टाइम्स ऑफ इंडिया",
+          "summary": "जोनाथन, डायनॅमो आणि एमएस धोनी ज्या जगात प्रवेशले: भारतीय ईस्पोर्ट्समध्ये करिअर घडवण्याचा व्यवसाय द टाइम्स ऑफ इंडिया",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQLTNEUWRmcE9UejlobjhwQjE3VmhuY0ctcEZJM0dORFJJZnlab245UW1MYVNFQ1M4T1htZ29DX0FsLWRGWVpZWXNxWWtHTTFWSkQ1a1VDNXh6QjM3aU1haG9UUWhCZi1STE9CaW9LREhNYndQRS0yZElHRVNpMFRRUWVKOGZpNmlCbkhBZ1B5eXA0X2RiVllfZVJQX0hIX1htRDZZSmMwM0FTc21sVHRuZk14MWNxcHNsZWlaalF1QjAyUHBDdmZidnlwN0t4Ukt1akJaSHhpUnlqRlhnWjV0WDJHYW53c1JKbGNVUWpZMU5NNmxBMzNORFNfWG82OEFBVVRYaG5zMnFQbUN3UnVrTUNUejFHUEwy?oc=5",
           "source": "The Times of India",
           "date": "02 Jan 2027"
         },
         {
-          "title": "2026 च्या सर्वात मोठ्या क्षणांवर भारतीय गेमिंग उद्योगाची प्रतिक्रिया | Outlook Respawn - Outlook Respawn",
-          "summary": "2026 च्या सर्वात मोठ्या क्षणांवर भारतीय गेमिंग उद्योगाची प्रतिक्रिया | Outlook Respawn Outlook Respawn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWJPYndSczRsY1hVZHo4Wms2aG5NZG5Qa2djUXdWTTRVcE1tYXphbGc4S3U4VFkxVDJkM2o2X3k2OWNhSmpnclRTdzdQNWZKZmtubHNqV1lMVnNKTTBKMjZNWDk2SXpuTS1rUVM4RjRESXJyN3VONWs1c0J6MDN0bC02SVQ0ZEFacVlJdjdTLS1ic0NqcnBWbDM1NXo3UkZmN1UzMXNhRngwbHVNSXhZUNIBvgFBVV95cUxNbTZMdlhpZmNrcXZ5N0tUbDJsbnhnVWlQUThmVG1fV2ZVcF9iOFlCU1J3NWJtbmVTVFRlNW04RkhBSzBYNW5vNFppS0lwdHFXVU1fYmIwQzRtNlZkQTBXX3hFbGNlNDVIU2NlNlBvLUZxTUE3VmE4VElISkpqZUlwRHBfRDJrRHdTYmZFem0teHlFSE9sTnpyRUxRVGlVaS11WXNldWhoTy11bS10WEpMeXY0U2VoT2s1ZDZ2MlNB?oc=5",
-          "source": "Outlook Respawn",
+          "title": "ग्लोबल ईस्पोर्ट्स गेम्सने मुंबईला वेड लावले, सर्वांचे लक्ष आता लॉस एंजेलिस 2028 ऑलिम्पिककडे वळले - मुंबई मिरर",
+          "summary": "ग्लोबल ईस्पोर्ट्स गेम्सने मुंबईला उत्साहात भरले, सर्वांचे लक्ष आता लॉस एंजेलिस 2028 ऑलिम्पिककडे वळले आहे मुंबई मिरर",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmpRMHo0eDE0UUNFSlk2OU5JR1pySW9yZGx4TExUQk1sVGFGVmQ3Q2N5d0NseV9UNHEyOUZfSmhDb011MGlJamlGMVpwa0J4cTNhblFTa29vOW1kYzV6NC1JcUtFU29YYlp0OUI4V21xU0Y1SFFzaXU3OHBwSkN1Slk0U1pKZFQ0VTBOS0lLSm9fazRscWZ5aG5JdGJVanU0c1dLUVJfVmxhMFU?oc=5",
+          "source": "Mumbai Mirror",
           "date": "02 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "जोनाथन, डायनेमो और वह दुनिया जहां एमएस धोनी ने कदम रखा: भारतीय विशेष में करियर बनाने का व्यवसाय - द टाइम्स ऑफ इंडिया",
-          "summary": "जोनाथन, डायनेमो और वह दुनिया जिसमें एमएस धोनी ने कदम रखा: भारतीय विशेष रूप से करियर बनाने का व्यवसाय द टाइम्स ऑफ़ इण्डिया",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQLTNEUWRmcE9UejlobjhwQjE3VmhuY0ctcEZJM0dORFJJZnlab245UW1MYVNFQ1M4T1htZ29DX0FsLWRGWVpZWXNxWWtHTTFWSkQ1a1VDNXh6QjM3aU1haG9UUWhCZi1STE9CaW9LREhNYndQRS0yZElHRVNpMFRRUWVKOGZpNmlCbkhBZ1B5eXA0X2RiVllfZVJQX0hIX1htRDZZSmMwM0FTc21sVHRuZk14MWNxcHNsZWlaalF1QjAyUHBDdmZidnlwN0t4Ukt1akJaSHhpUnlqRlhnWjV0WDJHYW53c1JKbGNVUWpZMU5NNmxBMzNORFNfWG82OEFBVVRYaG5zMnFQbUN3UnVrTUNUejFHUEwy0gGeAkFVX3lxTE5wUWNyQWFTSkVGSlpjZUhFSnJCNm9oUFFoLUhYaHFXcWowbjJxVDk4TDZPVU9xTVR4YVI0UGFsUTBEcXRaT2E3ZVVEdllOOHB2Qm1QUGRleUxRM0pxbkx3cW1kbjhfSHRmRGpOeEUtTVVFRERLb2k1UTBzeEZCRm4wWERtdmtXdGZfT3NXOFF0OVd2RjEyUnhRdlBJc29Md1NJaE4tVnVpQXl6OVdYTy1aX3dQQmhKaHhaR09rd3VvRnRPbW05dGhMWEF3U0l4ZFRObDdMSzVJdkdQMENhekxWWi0xdkVMUldJY1JJR010YjdDcFJpZ0dQbWNVek9vb2ZNdFRMVlhfV1BDM2RqM0JDVGMtaVlNSnBWYU1EclE?oc=5",
+          "title": "जोनाथन, डायनेमो और वह दुनिया जिसमें एमएस धोनी ने कदम रखा: भारतीय ईस्पोर्ट्स में करियर बनाने का व्यवसाय - द टाइम्स ऑफ़ इंडिया",
+          "summary": "जोनाथन, डायनेमो और वह दुनिया, जिसमें MS धोनी ने कदम रखा: भारतीय ईस्पोर्ट्स में करियर बनाने का व्यवसाय द टाइम्स ऑफ़ इंडिया",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQLTNEUWRmcE9UejlobjhwQjE3VmhuY0ctcEZJM0dORFJJZnlab245UW1MYVNFQ1M4T1htZ29DX0FsLWRGWVpZWXNxWWtHTTFWSkQ1a1VDNXh6QjM3aU1haG9UUWhCZi1STE9CaW9LREhNYndQRS0yZElHRVNpMFRRUWVKOGZpNmlCbkhBZ1B5eXA0X2RiVllfZVJQX0hIX1htRDZZSmMwM0FTc21sVHRuZk14MWNxcHNsZWlaalF1QjAyUHBDdmZidnlwN0t4Ukt1akJaSHhpUnlqRlhnWjV0WDJHYW53c1JKbGNVUWpZMU5NNmxBMzNORFNfWG82OEFBVVRYaG5zMnFQbUN3UnVrTUNUejFHUEwy?oc=5",
           "source": "The Times of India",
           "date": "02 Jan 2027"
         },
         {
-          "title": "भारतीय गेमिंग उद्योग ने 2026 के सबसे बड़े क्षणों पर प्रतिक्रिया दी | आउटलुक रिस्पॉन - आउटलुक रिस्पॉन",
-          "summary": "भारतीय गेमिंग उद्योग ने 2026 के सबसे बड़े क्षणों पर प्रतिक्रिया दी | आउटलुक रिस्पॉन आउटलुक रिस्पॉन",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWJPYndSczRsY1hVZHo4Wms2aG5NZG5Qa2djUXdWTTRVcE1tYXphbGc4S3U4VFkxVDJkM2o2X3k2OWNhSmpnclRTdzdQNWZKZmtubHNqV1lMVnNKTTBKMjZNWDk2SXpuTS1rUVM4RjRESXJyN3VONWs1c0J6MDN0bC02SVQ0ZEFacVlJdjdTLS1ic0NqcnBWbDM1NXo3UkZmN1UzMXNhRngwbHVNSXhZUNIBvgFBVV95cUxNbTZMdlhpZmNrcXZ5N0tUbDJsbnhnVWlQUThmVG1fV2ZVcF9iOFlCU1J3NWJtbmVTVFRlNW04RkhBSzBYNW5vNFppS0lwdHFXVU1fYmIwQzRtNlZkQTBXX3hFbGNlNDVIU2NlNlBvLUZxTUE3VmE4VElISkpqZUlwRHBfRDJrRHdTYmZFem0teHlFSE9sTnpyRUxRVGlVaS11WXNldWhoTy11bS10WEpMeXY0U2VoT2s1ZDZ2MlNB?oc=5",
-          "source": "Outlook Respawn",
+          "title": "ग्लोबल ईस्पोर्ट्स गेम्स ने मुंबई में धूम मचा दी, अब सभी की नज़रें LA 2028 ओलंपिक पर हैं - मुंबई मिरर",
+          "summary": "ग्लोबल ईस्पोर्ट्स गेम्स ने मुंबई में धूम मचा दी, अब सभी की नज़रें LA 2028 ओलंपिक पर हैं मुंबई मिरर",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmpRMHo0eDE0UUNFSlk2OU5JR1pySW9yZGx4TExUQk1sVGFGVmQ3Q2N5d0NseV9UNHEyOUZfSmhDb011MGlJamlGMVpwa0J4cTNhblFTa29vOW1kYzV6NC1JcUtFU29YYlp0OUI4V21xU0Y1SFFzaXU3OHBwSkN1Slk0U1pKZFQ0VTBOS0lLSm9fazRscWZ5aG5JdGJVanU0c1dLUVJfVmxhMFU?oc=5",
+          "source": "Mumbai Mirror",
           "date": "02 Jan 2027"
         }
       ]
@@ -561,8 +381,8 @@
           "date": "02 Jan 2027"
         },
         {
-          "title": "UKSSSC Recruitment 2026: 297 Vacancies, Apply Online - FreeJobAlert.Com",
-          "summary": "UKSSSC Recruitment 2026: 297 Vacancies, Apply Online FreeJobAlert.Com",
+          "title": "UKSSSC Recruitment 2026-27 – Apply Online for 297 Instructor Electrician, Instructor and More Posts - FreeJobAlert.Com",
+          "summary": "UKSSSC Recruitment 2026-27 – Apply Online for 297 Instructor Electrician, Instructor and More Posts FreeJobAlert.Com",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTzg5TVNON3hSZTd0X2xSRmNaTnAtS243Z2wxalRzWmN5RF9Wa3hJNXk0RzZnYm51NDZYWXVHQk5kRFRJSHZMS29qTXlVX3ozSVZoNFc1czFSR1lDSVFjQ2ZVV1NkUGFBRXE1c2RpbGM3aVExZzREODhaX3M5V3VYSXh4ckJHQ2F1UlhGWnpBeHFVb29YaHpZ?oc=5",
           "source": "FreeJobAlert.Com",
           "date": "02 Jan 2027"
@@ -570,15 +390,15 @@
       ],
       "mr": [
         {
-          "title": "दिल्लीच्या माणसाने एकदा उदरनिर्वाहासाठी रिक्षा चालवली, 15 व्या वर्षी टीव्ही दुरुस्त करायला सुरुवात केली; दशकांनंतर, त्याची कंपनी बनवते - द इकॉनॉमिक टाइम्स",
-          "summary": "दिल्लीच्या माणसाने एकदा उदरनिर्वाहासाठी रिक्षा चालवली, 15 व्या वर्षी टीव्ही दुरुस्त करायला सुरुवात केली; दशकांनंतर, त्याची कंपनी द इकॉनॉमिक टाइम्स बनवते",
+          "title": "दिल्लीच्या या व्यक्तीने एकेकाळी रोजीरोटीसाठी रिक्षा चालवली, 15 व्या वर्षी टीव्ही दुरुस्त करणे सुरू केले; दशकानंतर, त्यांची कंपनी बनवते - द इकॉनॉमिक टाइम्स",
+          "summary": "दिल्लीतील एका व्यक्तीने एकेकाळी रोजीरोटीसाठी रिक्षा चालवली, 15 व्या वर्षी टीव्ही दुरुस्त करण्यास सुरुवात केली; दशकानंतर, त्यांची कंपनी 'द इकॉनॉमिक टाईम्स'मध्ये आली",
           "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOWXhwTWlHNGk3S3dZMnY4MHViMjE1V3JTZmRuYlJVM2QydktETVkySzVhZ1g0elZaS3BoWXJLN1haVENhOHJlcHhkZnd5YTJGQjhrMkFBZ25nb2I0bjJIVGFDLTFabGRFbEdKR2JzZTF5Q1BlSEhXS1g2c2tCVW4yQkM2OU9WRm9rdjRBb092cF9sQWhWaFNUNkx0STR2SGlnMGI5WFhET2V4SUgwLVBzMnNNQTFFWUVJSU12aUZyQzEwZkRPXzMyUWhHTFdGajNQd1NwQkI1eUNGa1NZSUlIaV9mZ2ZCZERfbXNoNldYMXh0c0doak5MNTY4d3lGWjF6NjBZaG50cVBhZFRzMDNPT0NtWFdSSm1PTFU0c1N5Zi13VmtwQjZFX3o0Q25leUFvWjJhZEwwZEZlYXQ3eEY4QmpWcEIyZFAxRGJINGxUeFRfX0nSAdgCQVVfeXFMTU1aZXZJSXBSSU42eU10Tnc5OEFZbF96WU5yaTE2SE5Xd00tdWtId1kzTkw4ZUFDWVRDRko0M0x5djVZckY5YnphRXlvUXVYaExQRVp6SUhYa0s4UldpaTJ4RDVVWHVXcnJreGM3TE9GRHRmcFNTZXhxSktqTE5Tb1BJek5Yd05Ya0FFNlVMTGN1R044UHRHTjNXU09Eb25qejU5WVR1RnlNZkM0UGlkUmJBVHUyUnpId0hXSHRmbTlKXzVndFBLdy1CM0p4NVgxYnVfRE1NQWxNU1lEUzBYRV9KdUhCTVNXcUtvOVhsRnhJVGszSUQ5Sm1rdWxkRWV2QmhoNGNwVmJlV3lRWUhRTi1Od3IyTHBRc1p2RTM1emVWRExRNFNmYkYyTzJQXzUwNTI1UTNSWGhPbWMyQWtBUGZFaTFkczFjYWNVMWlfMEp1emdYUDhyOUY?oc=5",
           "source": "The Economic Times",
           "date": "02 Jan 2027"
         },
         {
-          "title": "UKSSSC भर्ती 2026: 297 रिक्त जागा, ऑनलाइन अर्ज करा - FreeJobAlert.Com",
-          "summary": "UKSSSC भर्ती 2026: 297 रिक्त जागा, ऑनलाईन अर्ज करा FreeJobAlert.Com",
+          "title": "UKSSSC भरती 2026-27 – इन्स्ट्रक्टर इलेक्ट्रिशियन, इन्स्ट्रक्टर आणि इतर पदांसाठी ऑनलाईन अर्ज करा - FreeJobAlert.Com",
+          "summary": "UKSSSC भरती 2026-27 – इन्स्ट्रक्टर इलेक्ट्रिशियन, इन्स्ट्रक्टर आणि इतर पदांसाठी ऑनलाईन अर्ज करा FreeJobAlert.Com",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTzg5TVNON3hSZTd0X2xSRmNaTnAtS243Z2wxalRzWmN5RF9Wa3hJNXk0RzZnYm51NDZYWXVHQk5kRFRJSHZMS29qTXlVX3ozSVZoNFc1czFSR1lDSVFjQ2ZVV1NkUGFBRXE1c2RpbGM3aVExZzREODhaX3M5V3VYSXh4ckJHQ2F1UlhGWnpBeHFVb29YaHpZ?oc=5",
           "source": "FreeJobAlert.Com",
           "date": "02 Jan 2027"
@@ -586,15 +406,15 @@
       ],
       "hi": [
         {
-          "title": "दिल्ली के इस शख्स ने आजीविका के लिए चलाया रिक्शा, 15 साल की उम्र में शुरू किया टीवी रिपेयर करना; दशकों बाद, उनकी कंपनी बनी - द इकोनॉमिक टाइम्स",
-          "summary": "दिल्ली के इस शख्स ने आजीविका के लिए चलाया रिक्शा, 15 साल की उम्र में शुरू किया टीवी रिपेयर करना; दशकों बाद, उनकी कंपनी द इकोनॉमिक टाइम्स बनी",
+          "title": "दिल्ली के इस व्यक्ति ने कभी आजीविका के लिए रिक्शा चलाया था, 15 साल की उम्र में टीवी की मरम्मत का काम शुरू किया; दशकों बाद, उनकी कंपनी... - द इकोनॉमिक टाइम्स",
+          "summary": "दिल्ली के इस व्यक्ति ने एक समय अपनी आजीविका के लिए रिक्शा चलाया था, 15 साल की उम्र में टीवी की मरम्मत का काम शुरू किया; दशकों बाद, उनकी कंपनी ने द इकोनॉमिक टाइम्स में जगह बनाई",
           "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOWXhwTWlHNGk3S3dZMnY4MHViMjE1V3JTZmRuYlJVM2QydktETVkySzVhZ1g0elZaS3BoWXJLN1haVENhOHJlcHhkZnd5YTJGQjhrMkFBZ25nb2I0bjJIVGFDLTFabGRFbEdKR2JzZTF5Q1BlSEhXS1g2c2tCVW4yQkM2OU9WRm9rdjRBb092cF9sQWhWaFNUNkx0STR2SGlnMGI5WFhET2V4SUgwLVBzMnNNQTFFWUVJSU12aUZyQzEwZkRPXzMyUWhHTFdGajNQd1NwQkI1eUNGa1NZSUlIaV9mZ2ZCZERfbXNoNldYMXh0c0doak5MNTY4d3lGWjF6NjBZaG50cVBhZFRzMDNPT0NtWFdSSm1PTFU0c1N5Zi13VmtwQjZFX3o0Q25leUFvWjJhZEwwZEZlYXQ3eEY4QmpWcEIyZFAxRGJINGxUeFRfX0nSAdgCQVVfeXFMTU1aZXZJSXBSSU42eU10Tnc5OEFZbF96WU5yaTE2SE5Xd00tdWtId1kzTkw4ZUFDWVRDRko0M0x5djVZckY5YnphRXlvUXVYaExQRVp6SUhYa0s4UldpaTJ4RDVVWHVXcnJreGM3TE9GRHRmcFNTZXhxSktqTE5Tb1BJek5Yd05Ya0FFNlVMTGN1R044UHRHTjNXU09Eb25qejU5WVR1RnlNZkM0UGlkUmJBVHUyUnpId0hXSHRmbTlKXzVndFBLdy1CM0p4NVgxYnVfRE1NQWxNU1lEUzBYRV9KdUhCTVNXcUtvOVhsRnhJVGszSUQ5Sm1rdWxkRWV2QmhoNGNwVmJlV3lRWUhRTi1Od3IyTHBRc1p2RTM1emVWRExRNFNmYkYyTzJQXzUwNTI1UTNSWGhPbWMyQWtBUGZFaTFkczFjYWNVMWlfMEp1emdYUDhyOUY?oc=5",
           "source": "The Economic Times",
           "date": "02 Jan 2027"
         },
         {
-          "title": "यूकेएसएसएससी भर्ती 2026: 297 रिक्तियां, ऑनलाइन आवेदन करें - FreeJobAlert.Com",
-          "summary": "यूकेएसएसएससी भर्ती 2026: 297 रिक्तियां, FreeJobAlert.Com पर ऑनलाइन आवेदन करें",
+          "title": "UKSSSC भर्ती 2026-27 – प्रशिक्षक इलेक्ट्रीशियन, प्रशिक्षक और अन्य पदों के लिए ऑनलाइन आवेदन करें - FreeJobAlert.Com",
+          "summary": "UKSSSC भर्ती 2026-27 – प्रशिक्षक इलेक्ट्रीशियन, प्रशिक्षक और अन्य पदों के लिए ऑनलाइन आवेदन करें FreeJobAlert.Com",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTzg5TVNON3hSZTd0X2xSRmNaTnAtS243Z2wxalRzWmN5RF9Wa3hJNXk0RzZnYm51NDZYWXVHQk5kRFRJSHZMS29qTXlVX3ozSVZoNFc1czFSR1lDSVFjQ2ZVV1NkUGFBRXE1c2RpbGM3aVExZzREODhaX3M5V3VYSXh4ckJHQ2F1UlhGWnpBeHFVb29YaHpZ?oc=5",
           "source": "FreeJobAlert.Com",
           "date": "02 Jan 2027"
@@ -604,49 +424,49 @@
     "defence_security": {
       "en": [
         {
-          "title": "YEAR END REVIEW 2026: MINISTRY OF DEFENCE - www.pib.gov.in",
-          "summary": "YEAR END REVIEW 2026: MINISTRY OF DEFENCE www.pib.gov.in",
+          "title": "YEAR END REVIEW 2026: MINISTRY OF DEFENCE - Press Information Bureau",
+          "summary": "YEAR END REVIEW 2026: MINISTRY OF DEFENCE Press Information Bureau",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43Rkx6TndnVFlCSGJKZFZsN1pBX3lnUjNTRjZXeEdRU0VzbVlQenVwR1JkeGlxekFNMjFRUmJBNXZ0aUJpN012c3JJbUlPR0pVZkxwQWwyN1NRVzNudG9MZnZZck0tak9TRk1N?oc=5",
-          "source": "www.pib.gov.in",
+          "source": "Press Information Bureau",
           "date": "02 Jan 2027"
         },
         {
-          "title": "As India’s military modernisation quickens in 2027, is self-reliance in sight? - South China Morning Post",
-          "summary": "As India’s military modernisation quickens in 2027, is self-reliance in sight? South China Morning Post",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2FVck84MHowSHplekJBajBRX185OU9jX29UbWFaeEo1MHJzSWRaR3NqV0xSQ2V1MmFwTWpjY2JtUFlOc2thQlRVOWh1aWxPMXFyUzJzQTdSVERKZFZDWlFkNlZyMjUxbS1fLUNlR0hxR2NsQWVpMUxKZkQ2bHpBSkJaaHdIZko3SE9sVHRkTzNWNzc4TGkwb1I3VkpGazRGSS1YVWpGREVzOElBVTZnMG5nVndYRlMyeU5j0gG7AUFVX3lxTE9hbkNlV2dYTUxFSnFjcmtWR0ZiSFhyYlZOVFBEazQ3bmNReGVTTzJRandjVVhxQXIyd1k2bm5MOFZTTlVqRmZOZ1dlZEl1V1FzQ0l1cmRoNVBVVnBsMzg1cEJJOHZURVBaNDU2bllYM3FKaWZ0VFJpM0h4Qnd5eUU3QmRmSTVjdnF5Qm1ENFlFRF9ETm8wWFZ3cHlXb0lSMGZXYk8yNnlLU09qT2VNbEE2NGdJN0FUT0xOZlU?oc=5",
-          "source": "South China Morning Post",
+          "title": "Weekly Defence Dispatch: China Tightens the Ring Around India, Pinaka Hits Maximum Range, Army Day Heads to... - Firstpost",
+          "summary": "Weekly Defence Dispatch: China Tightens the Ring Around India, Pinaka Hits Maximum Range, Army Day Heads to... Firstpost",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeEF3U0R2RF9idG9reWxFV1RTWGJkbTNBOGtFY1QtbDQ5MzNOeGkzTW82NUdISzNzdXpFbDBfTXFzZXVsOW1mZHVDMUpCMnpLN1JDNzRNNTZVdWc1NE5kblNqVDZSSWdYQWhOME13SU5rVkZfdy1nQlZRUUtjTjRFN2hoOUxEdHJZZnEyUGZyRExGTDlZUlJoN3c3U3JPeXR1UlFsRmpHYkVmNE9tV3k1V1BsVHh6c0NFVHNzYW13V3RHanZnMjhhbkdYb0VHOXFsODFXT2VWdXI5aE5NbV9KRHFWR25iOUR4RmFOX1ViWGFVblhoNFMxb2hOUDXSAYICQVVfeXFMTUlUUDB1TXVvaEl1a3pzbmdPM0lRZ1dPQXdnYzFzOG82bDRWN0dNZ2dMTVJxV2w2dENHQ2s4am1IbmUzNlJMRUVQdWxONGZSQ2UzUERPODhJN0Z2QnhlYWtCeXB1SE9mSmFxUXYzU3FKMzZvaEtrUnpWa25uMVVLTjRfZllTdHV4VUx0WmQ1ZDRfQ3lrQjk5YzJSYmNQRV9ETXpjb0d3cjM1X29INU9UcEROWm41M1hYNDdTdm1rMEQ4M3U2cjRMSF93ZkhGYWJDTDIySi1BZ0JINS1LanN6V0hwWFJxZXNrLW5CYkluSUtXZnVsMU5MZlc2b3pMRUgxQ21B?oc=5",
+          "source": "Firstpost",
           "date": "02 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "वर्षाच्या शेवटी पुनरावलोकन 2026: संरक्षण मंत्रालय - www.pib.gov.in",
-          "summary": "वर्षाच्या शेवटी पुनरावलोकन 2026: संरक्षण मंत्रालय www.pib.gov.in",
+          "title": "वर्षअखेरीचा आढावा 2026: संरक्षण मंत्रालय - पत्र सूचना कार्यालय",
+          "summary": "वर्षअखेरीचा आढावा 2026: संरक्षण मंत्रालय पत्र सूचना कार्यालय",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43Rkx6TndnVFlCSGJKZFZsN1pBX3lnUjNTRjZXeEdRU0VzbVlQenVwR1JkeGlxekFNMjFRUmJBNXZ0aUJpN012c3JJbUlPR0pVZkxwQWwyN1NRVzNudG9MZnZZck0tak9TRk1N?oc=5",
-          "source": "www.pib.gov.in",
+          "source": "Press Information Bureau",
           "date": "02 Jan 2027"
         },
         {
-          "title": "2027 मध्ये भारताचे लष्करी आधुनिकीकरण वेगाने होत असताना, स्वावलंबन दृष्टीक्षेपात आहे का? - साउथ चायना मॉर्निंग पोस्ट",
-          "summary": "2027 मध्ये भारताचे लष्करी आधुनिकीकरण वेगाने होत असताना, स्वावलंबन दृष्टीक्षेपात आहे का? साउथ चायना मॉर्निंग पोस्ट",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2FVck84MHowSHplekJBajBRX185OU9jX29UbWFaeEo1MHJzSWRaR3NqV0xSQ2V1MmFwTWpjY2JtUFlOc2thQlRVOWh1aWxPMXFyUzJzQTdSVERKZFZDWlFkNlZyMjUxbS1fLUNlR0hxR2NsQWVpMUxKZkQ2bHpBSkJaaHdIZko3SE9sVHRkTzNWNzc4TGkwb1I3VkpGazRGSS1YVWpGREVzOElBVTZnMG5nVndYRlMyeU5j0gG7AUFVX3lxTE9hbkNlV2dYTUxFSnFjcmtWR0ZiSFhyYlZOVFBEazQ3bmNReGVTTzJRandjVVhxQXIyd1k2bm5MOFZTTlVqRmZOZ1dlZEl1V1FzQ0l1cmRoNVBVVnBsMzg1cEJJOHZURVBaNDU2bllYM3FKaWZ0VFJpM0h4Qnd5eUU3QmRmSTVjdnF5Qm1ENFlFRF9ETm8wWFZ3cHlXb0lSMGZXYk8yNnlLU09qT2VNbEE2NGdJN0FUT0xOZlU?oc=5",
-          "source": "South China Morning Post",
+          "title": "साप्ताहिक संरक्षण डिस्पॅच: चीनने भारताभोवती घट्ट केले वेढा, पिनाकने गाठली कमाल मर्यादा, लष्कर दिन... - फर्स्टपोस्ट",
+          "summary": "साप्ताहिक संरक्षण डिस्पॅच: चीनने भारताभोवती घट्ट केले वेढा, पिनाकने गाठली कमाल मर्यादा, लष्कर दिन... फर्स्टपोस्ट",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeEF3U0R2RF9idG9reWxFV1RTWGJkbTNBOGtFY1QtbDQ5MzNOeGkzTW82NUdISzNzdXpFbDBfTXFzZXVsOW1mZHVDMUpCMnpLN1JDNzRNNTZVdWc1NE5kblNqVDZSSWdYQWhOME13SU5rVkZfdy1nQlZRUUtjTjRFN2hoOUxEdHJZZnEyUGZyRExGTDlZUlJoN3c3U3JPeXR1UlFsRmpHYkVmNE9tV3k1V1BsVHh6c0NFVHNzYW13V3RHanZnMjhhbkdYb0VHOXFsODFXT2VWdXI5aE5NbV9KRHFWR25iOUR4RmFOX1ViWGFVblhoNFMxb2hOUDXSAYICQVVfeXFMTUlUUDB1TXVvaEl1a3pzbmdPM0lRZ1dPQXdnYzFzOG82bDRWN0dNZ2dMTVJxV2w2dENHQ2s4am1IbmUzNlJMRUVQdWxONGZSQ2UzUERPODhJN0Z2QnhlYWtCeXB1SE9mSmFxUXYzU3FKMzZvaEtrUnpWa25uMVVLTjRfZllTdHV4VUx0WmQ1ZDRfQ3lrQjk5YzJSYmNQRV9ETXpjb0d3cjM1X29INU9UcEROWm41M1hYNDdTdm1rMEQ4M3U2cjRMSF93ZkhGYWJDTDIySi1BZ0JINS1LanN6V0hwWFJxZXNrLW5CYkluSUtXZnVsMU5MZlc2b3pMRUgxQ21B?oc=5",
+          "source": "Firstpost",
           "date": "02 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "वर्षांत समीक्षा 2026: रक्षा मंत्रालय - www.pib.gov.in",
-          "summary": "वर्षांत समीक्षा 2026: रक्षा मंत्रालय www.pib.gov.in",
+          "title": "वर्ष-अंत समीक्षा 2026: रक्षा मंत्रालय - पत्र सूचना कार्यालय",
+          "summary": "वर्ष-अंत समीक्षा 2026: रक्षा मंत्रालय पत्र सूचना कार्यालय",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43Rkx6TndnVFlCSGJKZFZsN1pBX3lnUjNTRjZXeEdRU0VzbVlQenVwR1JkeGlxekFNMjFRUmJBNXZ0aUJpN012c3JJbUlPR0pVZkxwQWwyN1NRVzNudG9MZnZZck0tak9TRk1N?oc=5",
-          "source": "www.pib.gov.in",
+          "source": "Press Information Bureau",
           "date": "02 Jan 2027"
         },
         {
-          "title": "जैसे-जैसे 2027 में भारत का सैन्य आधुनिकीकरण तेज़ होगा, क्या आत्मनिर्भरता नज़र आ रही है? - साउथ चाइना मॉर्निंग पोस्ट",
-          "summary": "जैसे-जैसे 2027 में भारत का सैन्य आधुनिकीकरण तेज़ होगा, क्या आत्मनिर्भरता नज़र आ रही है? साउथ चाइना मॉर्निंग पोस्ट",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2FVck84MHowSHplekJBajBRX185OU9jX29UbWFaeEo1MHJzSWRaR3NqV0xSQ2V1MmFwTWpjY2JtUFlOc2thQlRVOWh1aWxPMXFyUzJzQTdSVERKZFZDWlFkNlZyMjUxbS1fLUNlR0hxR2NsQWVpMUxKZkQ2bHpBSkJaaHdIZko3SE9sVHRkTzNWNzc4TGkwb1I3VkpGazRGSS1YVWpGREVzOElBVTZnMG5nVndYRlMyeU5j0gG7AUFVX3lxTE9hbkNlV2dYTUxFSnFjcmtWR0ZiSFhyYlZOVFBEazQ3bmNReGVTTzJRandjVVhxQXIyd1k2bm5MOFZTTlVqRmZOZ1dlZEl1V1FzQ0l1cmRoNVBVVnBsMzg1cEJJOHZURVBaNDU2bllYM3FKaWZ0VFJpM0h4Qnd5eUU3QmRmSTVjdnF5Qm1ENFlFRF9ETm8wWFZ3cHlXb0lSMGZXYk8yNnlLU09qT2VNbEE2NGdJN0FUT0xOZlU?oc=5",
-          "source": "South China Morning Post",
+          "title": "साप्ताहिक रक्षा डिस्पैच: चीन ने भारत के इर्द-गिर्द घेरा कसा, पिनाक ने अधिकतम रेंज तक निशाना साधा, सेना दिवस का आयोजन... - फर्स्टपोस्ट",
+          "summary": "वीकली डिफ़ेंस डिस्पैच: चीन ने भारत को और भी कसकर घेरा, पिनाका ने अधिकतम रेंज तक निशाना साधा, सेना दिवस का आयोजन... फ़र्स्टपोस्ट",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeEF3U0R2RF9idG9reWxFV1RTWGJkbTNBOGtFY1QtbDQ5MzNOeGkzTW82NUdISzNzdXpFbDBfTXFzZXVsOW1mZHVDMUpCMnpLN1JDNzRNNTZVdWc1NE5kblNqVDZSSWdYQWhOME13SU5rVkZfdy1nQlZRUUtjTjRFN2hoOUxEdHJZZnEyUGZyRExGTDlZUlJoN3c3U3JPeXR1UlFsRmpHYkVmNE9tV3k1V1BsVHh6c0NFVHNzYW13V3RHanZnMjhhbkdYb0VHOXFsODFXT2VWdXI5aE5NbV9KRHFWR25iOUR4RmFOX1ViWGFVblhoNFMxb2hOUDXSAYICQVVfeXFMTUlUUDB1TXVvaEl1a3pzbmdPM0lRZ1dPQXdnYzFzOG82bDRWN0dNZ2dMTVJxV2w2dENHQ2s4am1IbmUzNlJMRUVQdWxONGZSQ2UzUERPODhJN0Z2QnhlYWtCeXB1SE9mSmFxUXYzU3FKMzZvaEtrUnpWa25uMVVLTjRfZllTdHV4VUx0WmQ1ZDRfQ3lrQjk5YzJSYmNQRV9ETXpjb0d3cjM1X29INU9UcEROWm41M1hYNDdTdm1rMEQ4M3U2cjRMSF93ZkhGYWJDTDIySi1BZ0JINS1LanN6V0hwWFJxZXNrLW5CYkluSUtXZnVsMU5MZlc2b3pMRUgxQ21B?oc=5",
+          "source": "Firstpost",
           "date": "02 Jan 2027"
         }
       ]
@@ -670,15 +490,15 @@
       ],
       "mr": [
         {
-          "title": "जानेवारी 2027 साठी भारतात खरेदी करण्यासाठी 8 सर्वोत्तम ड्रोन स्टॉक्स - Samco",
-          "summary": "जानेवारी 2027 Samco साठी भारतात खरेदी करण्यासाठी 8 सर्वोत्तम ड्रोन स्टॉक",
+          "title": "जानेवारी 2027 मध्ये भारतात खरेदी करण्यासाठी 8 सर्वोत्तम ड्रोन स्टॉक्स - सॅमको",
+          "summary": "जानेवारी 2027 साठी भारतात खरेदी करण्यासाठी 8 सर्वोत्तम ड्रोन स्टॉक्स सॅमको",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWkNrYml5YmhUSVJ2Y2pDNkFZYmg5dTJwOGxoYjczRGptT2dFeTFzQmczeFNXeXBLNm5OeWkxYjBaaHp6SERLVlg3cXhXS0dkYnJNTkV2M0cyNkxybVBrc283WlBMMlFUSmJlVWhvX2F0UVFu?oc=5",
           "source": "Samco",
           "date": "02 Jan 2027"
         },
         {
-          "title": "हैदराबाद, भारत आणि मार्केट ट्रेंडमधील 86 ड्रोन स्टार्टअपची यादी (डिसेंबर 2026) - Tracxn",
-          "summary": "हैदराबाद, भारत आणि मार्केट ट्रेंडमधील 86 ड्रोन स्टार्टअपची यादी (डिसेंबर 2026) Tracxn",
+          "title": "हैदराबाद, भारतमधील 86 ड्रोन स्टार्टअप्सची यादी आणि बाजारपेठेतील ट्रेंड्स (डिसेंबर 2026) - Tracxn",
+          "summary": "हैदराबाद, भारतमधील 86 ड्रोन स्टार्टअप्सची यादी आणि मार्केट ट्रेंड्स (डिसेंबर 2026) Tracxn",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjB2WHVxSVFyTjVoREg0ZXVsR3p5bk1GeHRyVWVRXzVPWVMzZFMzYmtnZmMwV2tfcXBBd0pzR0dJVFVGMzhiMHU1RGl2ZHpQMVZvUGtaVmd2T0l1SzJ4UmcxMXBGaEttdmdpVVlPaGI0d0NJaUZveE5ESEU3c1VkTF9vX283Nk9DalZxXzEtVjB5ZUkwaXNOdzBsQ1pBSUtmYzc2YU1sSi1FcGtsRHc?oc=5",
           "source": "Tracxn",
           "date": "02 Jan 2027"
@@ -686,15 +506,15 @@
       ],
       "hi": [
         {
-          "title": "जनवरी 2027 में भारत में खरीदने के लिए 8 सर्वश्रेष्ठ ड्रोन स्टॉक - सैमको",
-          "summary": "जनवरी 2027 सैमको के लिए भारत में खरीदने के लिए 8 सर्वश्रेष्ठ ड्रोन स्टॉक",
+          "title": "जनवरी 2027 में भारत में खरीदने के लिए 8 सबसे अच्छे ड्रोन स्टॉक - Samco",
+          "summary": "जनवरी 2027 में भारत में खरीदने के लिए 8 सबसे अच्छे ड्रोन स्टॉक | Samco",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWkNrYml5YmhUSVJ2Y2pDNkFZYmg5dTJwOGxoYjczRGptT2dFeTFzQmczeFNXeXBLNm5OeWkxYjBaaHp6SERLVlg3cXhXS0dkYnJNTkV2M0cyNkxybVBrc283WlBMMlFUSmJlVWhvX2F0UVFu?oc=5",
           "source": "Samco",
           "date": "02 Jan 2027"
         },
         {
-          "title": "हैदराबाद, भारत में 86 ड्रोन स्टार्टअप की सूची और बाज़ार के रुझान (दिसंबर 2026) - ट्रैक्सन",
-          "summary": "हैदराबाद, भारत में 86 ड्रोन स्टार्टअप की सूची और बाज़ार के रुझान (दिसंबर 2026) ट्रैक्सन",
+          "title": "हैदराबाद, भारत में 86 ड्रोन स्टार्टअप्स की सूची और मार्केट रुझान (दिसंबर 2026) - Tracxn",
+          "summary": "हैदराबाद, भारत में 86 ड्रोन स्टार्टअप की सूची और मार्केट रुझान (दिसंबर 2026) Tracxn",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjB2WHVxSVFyTjVoREg0ZXVsR3p5bk1GeHRyVWVRXzVPWVMzZFMzYmtnZmMwV2tfcXBBd0pzR0dJVFVGMzhiMHU1RGl2ZHpQMVZvUGtaVmd2T0l1SzJ4UmcxMXBGaEttdmdpVVlPaGI0d0NJaUZveE5ESEU3c1VkTF9vX283Nk9DalZxXzEtVjB5ZUkwaXNOdzBsQ1pBSUtmYzc2YU1sSi1FcGtsRHc?oc=5",
           "source": "Tracxn",
           "date": "02 Jan 2027"
@@ -704,49 +524,49 @@
     "fashion_design_tech": {
       "en": [
         {
-          "title": "Russell Wilson and Ciara make an unexpected move into health technology as QALO reports 400% growth in we - The Times of India",
-          "summary": "Russell Wilson and Ciara make an unexpected move into health technology as QALO reports 400% growth in we The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQYm52bnAtSk5vRWh3V0JEWlVzS0lpNlR6a1Vna1JGMms0Um93RDhCUkV6WGZwQ241M0JraFhEMjZuZ0M1QjBKYW5lMlByQWdOVUN0MXpQYUpTR2dHcjFzQk9ObFFfeE5UNkt0ZUJ5c0dLRGQ4SVpyX2gwQzBwZ0I3MHRfMXZKS0JTNjg1OV81YlI5LVRqb0V6VTcxV0k3XzZzUENWaXdzT1JiZHEzMXNwNHlxRHRPMDNhOVNYRUpLZ1RySFlwa0VHMWJsbWJwZUhmQ2Vud21SYVFnRHZJN043Q1EweFU3MnNaWThmWkF1NUhYZWhXVDF0Zm45WDI4ZHhBZ1ZKRFNFM3hvbFhmX1dCc0M4SFFqdnJmaXl2dVJKWnFISFQ3STR3QjhnbVBVdkloWmtCZlVsdFJTdEh6V2RkR0Fn0gHHAkFVX3lxTE5PSC0za2NTakxHcDhHS3ZjS0VLT1FycmxHWTJLZVJ5cDZsSXNkM1luUDMwLUpkdzN0Rm9rQTh4SnNiSXNBMTI0eTZpdjJocF9oOW91Y3RHRWRHV2hZdzVyczJjbUttZmVkbWxFbGo5eTZnbkg4S09MdDA5R1ZMOEwxOFdSbkx3akhEd21zRnBucFB0Q0Y2M0xPNkEyeXQwZEhkLWc5ZUNMdWwwWDZiend2b0t3c2N4QU1IV0ctdFZrUGxETXhMNFY5VEc5VVAzd0dZY2pnNERIVWd6V292ZFBmM1pLOWt2YTJpSjlkLVFlZEpaaFNVR3ZvQ0FWcDlQTzdHVWM0Mk5EZnJsUjZfR040NDd4aktEMUJwMXU2TGNBYUF4WjlvZUdHYzgzek5uakQtam50aGhtb1JnS0pHS0dUTGVUZmU4bw?oc=5",
-          "source": "The Times of India",
+          "title": "No, women don't need another ‘new year, new me’ makeover - Harper's Bazaar India",
+          "summary": "No, women don't need another ‘new year, new me’ makeover Harper's Bazaar India",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaFVhZEN0MlBaOU43UEtrQWZxUFR1R2lrUHRVXzNNRVAtb08xdlNtUzFFUUpFN0s0UURXRlEwallUMmk2RTNEVXBZNG02eUE0N0d6Q1JydjFrX3ZaVTlNakRMdUFUcUZXelpUenJ2cEpWb1BYQkhNVERVRGQ2c0RkNE54X0RFSE4zX1FQLXZUQUNfX0drTlVBLWNZbDN1bnZiWVJtTEthY25KNnRuUHJwSHZ2SdIBuAFBVV95cUxPVGtoQ1hqd2UzN1ZmNVpFNWQ4TklLWTFVR0hQd2ZBM2NFNVdaRnNjc1d6czZiTE1KZFRVS0k4NDdJTVdzX01qV1k4ejN1SUlTLTFiZEk1WWo2aVJQcGU5Q2o0VERBT3lDejloM2FqQ25KUS1mMXgzS3Jqa2JqUEQ3emc5Vy1Xa3dEQ243ZnhCNU0zVGZlZEFmX0FCNW13bnFaTzd1cTg5SlRPb3B5T19vSGQ5YU5TWFp4?oc=5",
+          "source": "Harper's Bazaar India",
           "date": "02 Jan 2027"
         },
         {
-          "title": "The Changing Face of Beauty: From Perfection to Authenticity - :: India News Calling ::",
-          "summary": "The Changing Face of Beauty: From Perfection to Authenticity :: India News Calling ::",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeW94c2VPZzhaXy0tZlVDUDlaaURVWHhRbEtGcXZQNTczTEdHcW9vZkhSUHBuUkIzUUE5MUNIdFdicVl5T25mVzRTWTN0eFJfSDd6WXJqZ2ZnMWYzY2ZFUWhheDNEbFJWdVlhaXpQN3pzSkJ5ZXlKUGVVeV96ZEdpZTMwOEdPd3dDbjlMQzJfc1FVeEk5a3R0cUpkOHF0R3MxX1l5U2FVcVNlTDJSYVE?oc=5",
-          "source": ":: India News Calling ::",
+          "title": "Naagin Expands Beyond D2C, Builds Food-Service Business with KFC India - Indian Retailer",
+          "summary": "Naagin Expands Beyond D2C, Builds Food-Service Business with KFC India Indian Retailer",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTA3NVg3Vk1PMmNWOUctQ0dYZ2YxbE4tZ09tZng5QUx3S1B2TTNWYW9HdGNiZmhKeVVIM19hM3lrSkJjRmZIbVVTNWNKVkJncDd6UzhqUm1jZUJ5cG5QdnZxaVNSa2JrcmxLWGVTSGRNaE1od05VYVhxc1lJRlBESnBUcGdsUEFZVk9TWkpTLWNiNXBuQWh6Sk5ma25POG1UQ3c?oc=5",
+          "source": "Indian Retailer",
           "date": "02 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "रसेल विल्सन आणि सियारा यांनी आरोग्य तंत्रज्ञानामध्ये अनपेक्षित पाऊल टाकले कारण QALO ने आमच्यामध्ये 400% वाढ नोंदवली - टाइम्स ऑफ इंडिया",
-          "summary": "रसेल विल्सन आणि सियारा यांनी आरोग्य तंत्रज्ञानामध्ये अनपेक्षित पाऊल टाकले कारण QALO ने आमच्यामध्ये 400% वाढ नोंदवली आहे टाइम्स ऑफ इंडिया",
-          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQYm52bnAtSk5vRWh3V0JEWlVzS0lpNlR6a1Vna1JGMms0Um93RDhCUkV6WGZwQ241M0JraFhEMjZuZ0M1QjBKYW5lMlByQWdOVUN0MXpQYUpTR2dHcjFzQk9ObFFfeE5UNkt0ZUJ5c0dLRGQ4SVpyX2gwQzBwZ0I3MHRfMXZKS0JTNjg1OV81YlI5LVRqb0V6VTcxV0k3XzZzUENWaXdzT1JiZHEzMXNwNHlxRHRPMDNhOVNYRUpLZ1RySFlwa0VHMWJsbWJwZUhmQ2Vud21SYVFnRHZJN043Q1EweFU3MnNaWThmWkF1NUhYZWhXVDF0Zm45WDI4ZHhBZ1ZKRFNFM3hvbFhmX1dCc0M4SFFqdnJmaXl2dVJKWnFISFQ3STR3QjhnbVBVdkloWmtCZlVsdFJTdEh6V2RkR0Fn0gHHAkFVX3lxTE5PSC0za2NTakxHcDhHS3ZjS0VLT1FycmxHWTJLZVJ5cDZsSXNkM1luUDMwLUpkdzN0Rm9rQTh4SnNiSXNBMTI0eTZpdjJocF9oOW91Y3RHRWRHV2hZdzVyczJjbUttZmVkbWxFbGo5eTZnbkg4S09MdDA5R1ZMOEwxOFdSbkx3akhEd21zRnBucFB0Q0Y2M0xPNkEyeXQwZEhkLWc5ZUNMdWwwWDZiend2b0t3c2N4QU1IV0ctdFZrUGxETXhMNFY5VEc5VVAzd0dZY2pnNERIVWd6V292ZFBmM1pLOWt2YTJpSjlkLVFlZEpaaFNVR3ZvQ0FWcDlQTzdHVWM0Mk5EZnJsUjZfR040NDd4aktEMUJwMXU2TGNBYUF4WjlvZUdHYzgzek5uakQtam50aGhtb1JnS0pHS0dUTGVUZmU4bw?oc=5",
-          "source": "The Times of India",
+          "title": "नाही, महिलांना आणखी एक ‘नवीन वर्ष, नवीन मी’ मेकओव्हरची गरज नाही - हार्पर'स बाजार इंडिया",
+          "summary": "नाही, महिलांना आणखी एक ‘नवीन वर्ष, नवीन मी’ मेकओव्हरची गरज नाही हार्पर'स बाजार इंडिया",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaFVhZEN0MlBaOU43UEtrQWZxUFR1R2lrUHRVXzNNRVAtb08xdlNtUzFFUUpFN0s0UURXRlEwallUMmk2RTNEVXBZNG02eUE0N0d6Q1JydjFrX3ZaVTlNakRMdUFUcUZXelpUenJ2cEpWb1BYQkhNVERVRGQ2c0RkNE54X0RFSE4zX1FQLXZUQUNfX0drTlVBLWNZbDN1bnZiWVJtTEthY25KNnRuUHJwSHZ2SdIBuAFBVV95cUxPVGtoQ1hqd2UzN1ZmNVpFNWQ4TklLWTFVR0hQd2ZBM2NFNVdaRnNjc1d6czZiTE1KZFRVS0k4NDdJTVdzX01qV1k4ejN1SUlTLTFiZEk1WWo2aVJQcGU5Q2o0VERBT3lDejloM2FqQ25KUS1mMXgzS3Jqa2JqUEQ3emc5Vy1Xa3dEQ243ZnhCNU0zVGZlZEFmX0FCNW13bnFaTzd1cTg5SlRPb3B5T19vSGQ5YU5TWFp4?oc=5",
+          "source": "Harper's Bazaar India",
           "date": "02 Jan 2027"
         },
         {
-          "title": "सौंदर्याचा बदलता चेहरा: परिपूर्णतेकडून सत्यतेकडे - :: इंडिया न्यूज कॉलिंग ::",
-          "summary": "सौंदर्याचा बदलता चेहरा: परिपूर्णतेपासून सत्यतेकडे :: इंडिया न्यूज कॉलिंग ::",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeW94c2VPZzhaXy0tZlVDUDlaaURVWHhRbEtGcXZQNTczTEdHcW9vZkhSUHBuUkIzUUE5MUNIdFdicVl5T25mVzRTWTN0eFJfSDd6WXJqZ2ZnMWYzY2ZFUWhheDNEbFJWdVlhaXpQN3pzSkJ5ZXlKUGVVeV96ZEdpZTMwOEdPd3dDbjlMQzJfc1FVeEk5a3R0cUpkOHF0R3MxX1l5U2FVcVNlTDJSYVE?oc=5",
-          "source": ":: India News Calling ::",
+          "title": "नागिनचा D2C च्या पलीकडे विस्तार, KFC इंडियासोबत फूड-सर्व्हिस बिझनेसची उभारणी - इंडियन रिटेलर",
+          "summary": "नागिनचा D2C च्या पलीकडे विस्तार, KFC इंडिया भारतीय रिटेलरसह फूड-सर्व्हिस बिझनेसची उभारणी",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTA3NVg3Vk1PMmNWOUctQ0dYZ2YxbE4tZ09tZng5QUx3S1B2TTNWYW9HdGNiZmhKeVVIM19hM3lrSkJjRmZIbVVTNWNKVkJncDd6UzhqUm1jZUJ5cG5QdnZxaVNSa2JrcmxLWGVTSGRNaE1od05VYVhxc1lJRlBESnBUcGdsUEFZVk9TWkpTLWNiNXBuQWh6Sk5ma25POG1UQ3c?oc=5",
+          "source": "Indian Retailer",
           "date": "02 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "रसेल विल्सन और सियारा ने स्वास्थ्य प्रौद्योगिकी में एक अप्रत्याशित कदम उठाया है क्योंकि QALO ने हमारे यहां 400% की वृद्धि दर्ज की है - द टाइम्स ऑफ़ इण्डिया",
-          "summary": "रसेल विल्सन और सियारा ने स्वास्थ्य प्रौद्योगिकी में अप्रत्याशित कदम उठाया है क्योंकि QALO ने हमारे यहां 400% की वृद्धि दर्ज की है द टाइम्स ऑफ़ इण्डिया",
-          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQYm52bnAtSk5vRWh3V0JEWlVzS0lpNlR6a1Vna1JGMms0Um93RDhCUkV6WGZwQ241M0JraFhEMjZuZ0M1QjBKYW5lMlByQWdOVUN0MXpQYUpTR2dHcjFzQk9ObFFfeE5UNkt0ZUJ5c0dLRGQ4SVpyX2gwQzBwZ0I3MHRfMXZKS0JTNjg1OV81YlI5LVRqb0V6VTcxV0k3XzZzUENWaXdzT1JiZHEzMXNwNHlxRHRPMDNhOVNYRUpLZ1RySFlwa0VHMWJsbWJwZUhmQ2Vud21SYVFnRHZJN043Q1EweFU3MnNaWThmWkF1NUhYZWhXVDF0Zm45WDI4ZHhBZ1ZKRFNFM3hvbFhmX1dCc0M4SFFqdnJmaXl2dVJKWnFISFQ3STR3QjhnbVBVdkloWmtCZlVsdFJTdEh6V2RkR0Fn0gHHAkFVX3lxTE5PSC0za2NTakxHcDhHS3ZjS0VLT1FycmxHWTJLZVJ5cDZsSXNkM1luUDMwLUpkdzN0Rm9rQTh4SnNiSXNBMTI0eTZpdjJocF9oOW91Y3RHRWRHV2hZdzVyczJjbUttZmVkbWxFbGo5eTZnbkg4S09MdDA5R1ZMOEwxOFdSbkx3akhEd21zRnBucFB0Q0Y2M0xPNkEyeXQwZEhkLWc5ZUNMdWwwWDZiend2b0t3c2N4QU1IV0ctdFZrUGxETXhMNFY5VEc5VVAzd0dZY2pnNERIVWd6V292ZFBmM1pLOWt2YTJpSjlkLVFlZEpaaFNVR3ZvQ0FWcDlQTzdHVWM0Mk5EZnJsUjZfR040NDd4aktEMUJwMXU2TGNBYUF4WjlvZUdHYzgzek5uakQtam50aGhtb1JnS0pHS0dUTGVUZmU4bw?oc=5",
-          "source": "The Times of India",
+          "title": "नहीं, महिलाओं को एक और ‘नया साल, नया मैं’ मेकओवर की ज़रूरत नहीं है - हार्पर्स बाज़ार इंडिया",
+          "summary": "नहीं, महिलाओं को एक और ‘नया साल, नया मैं’ मेकओवर की ज़रूरत नहीं है Harper's Bazaar India",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaFVhZEN0MlBaOU43UEtrQWZxUFR1R2lrUHRVXzNNRVAtb08xdlNtUzFFUUpFN0s0UURXRlEwallUMmk2RTNEVXBZNG02eUE0N0d6Q1JydjFrX3ZaVTlNakRMdUFUcUZXelpUenJ2cEpWb1BYQkhNVERVRGQ2c0RkNE54X0RFSE4zX1FQLXZUQUNfX0drTlVBLWNZbDN1bnZiWVJtTEthY25KNnRuUHJwSHZ2SdIBuAFBVV95cUxPVGtoQ1hqd2UzN1ZmNVpFNWQ4TklLWTFVR0hQd2ZBM2NFNVdaRnNjc1d6czZiTE1KZFRVS0k4NDdJTVdzX01qV1k4ejN1SUlTLTFiZEk1WWo2aVJQcGU5Q2o0VERBT3lDejloM2FqQ25KUS1mMXgzS3Jqa2JqUEQ3emc5Vy1Xa3dEQ243ZnhCNU0zVGZlZEFmX0FCNW13bnFaTzd1cTg5SlRPb3B5T19vSGQ5YU5TWFp4?oc=5",
+          "source": "Harper's Bazaar India",
           "date": "02 Jan 2027"
         },
         {
-          "title": "सुंदरता का बदलता चेहरा: पूर्णता से प्रामाणिकता तक - :: इंडिया न्यूज़ कॉलिंग ::",
-          "summary": "सुंदरता का बदलता चेहरा: पूर्णता से प्रामाणिकता तक :: इंडिया न्यूज़ कॉलिंग ::",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeW94c2VPZzhaXy0tZlVDUDlaaURVWHhRbEtGcXZQNTczTEdHcW9vZkhSUHBuUkIzUUE5MUNIdFdicVl5T25mVzRTWTN0eFJfSDd6WXJqZ2ZnMWYzY2ZFUWhheDNEbFJWdVlhaXpQN3pzSkJ5ZXlKUGVVeV96ZEdpZTMwOEdPd3dDbjlMQzJfc1FVeEk5a3R0cUpkOHF0R3MxX1l5U2FVcVNlTDJSYVE?oc=5",
-          "source": ":: India News Calling ::",
+          "title": "नागिन ने D2C से आगे बढ़कर KFC इंडिया के साथ फ़ूड-सर्विस बिज़नेस शुरू किया - इंडियन रिटेलर",
+          "summary": "नागिन ने D2C से आगे बढ़कर KFC इंडिया के साथ फ़ूड-सर्विस व्यवसाय स्थापित किया",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTA3NVg3Vk1PMmNWOUctQ0dYZ2YxbE4tZ09tZng5QUx3S1B2TTNWYW9HdGNiZmhKeVVIM19hM3lrSkJjRmZIbVVTNWNKVkJncDd6UzhqUm1jZUJ5cG5QdnZxaVNSa2JrcmxLWGVTSGRNaE1od05VYVhxc1lJRlBESnBUcGdsUEFZVk9TWkpTLWNiNXBuQWh6Sk5ma25POG1UQ3c?oc=5",
+          "source": "Indian Retailer",
           "date": "02 Jan 2027"
         }
       ]
@@ -754,49 +574,49 @@
     "food_tech_hospitality": {
       "en": [
         {
-          "title": "English Releases - Press Information Bureau",
-          "summary": "English Releases Press Information Bureau",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LNENPTHlReEFTY0g5LUx1R2FxMmVoVmNMU01RV1NDNW9ISmd0czVKcnhaZHBSXzVBZ2pXOHhEcFkxamFHSnZ1LWFLeFhKdHU4ckd0dEljM1NPVUNfYm1qb2tpY0luOHZCYUdTdVp0Mm8?oc=5",
-          "source": "Press Information Bureau",
+          "title": "How much does it cost to dine at Vikas Khanna's New York City restaurant, Bungalow? Indian-origin woman sh - The Economic Times",
+          "summary": "How much does it cost to dine at Vikas Khanna's New York City restaurant, Bungalow? Indian-origin woman sh The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOWmFYc2daSjlUYmEtT1VRdmVEYllNQlBLSWVTWkpQdlFma3owa2IxT04tSzhuVXc2VnBXSFI1OVhNMWNLMENjZnVPaDMwQ2FnTFFCc2UwRHNxVU5MTDBrN2R1MC1Ta2ZUZS1EOU1LNkg2dmpDOVp3bGlMMzRYNVZBamtEWmFHUVBLLThZRVlpM2tBRW44MFBSTUlOYzdEX2Z5QlNTbzBDd1ZKNm1qdHd2RjdIblhHNGNMS25KZU1qdl9ZNWg0Z21zNTV0VGt3YXNoOURHVlBZS3hLQ21WT3VTeFF0d1hKcHBIQ2laS3hSQXR6UlBRUVlkdDY4RXFHSUJ1aDZjSW9XamlVQ2pCYzc4ODNLMXI1RDlkLTZ0a1RUSDJONFNhazhOR0RnRdIBsAJBVV95cUxOdHYxZFMwRTU0MDlxV04ta185akhHcXZvOFdrTndMc19wZmRPbWhaeUFwczZId3h2aHNTS3N1M0NOYndDdjJmYkdqV3dwVGw5Y0ZhNHdfd2tWYi01dnBvY1lvLVQ0dlZUSngxYXhrajVUOGtyQnQ1Y3Q0U3MtMU9wT3dIbU43Y2xJQUgzZHA0VVFhQUNodE56VUt3al9NOWE4VVBsb2x2UTdXNFktOFFfbWlOM2Y3SHNnVmNGal9ieEpSbVhMazZTdHU3NjBUVV9FbURrSUg5T0liSHAzWUREblV1YzM5ZUFYRm9qQzdINGdyTXVVbHd4dGVtRmpzSW9QTmxzajRXeHlZYTB0dkVfYzJQamIwNTBPMXBpSGgtSFZUaW44Wlg5U1Bxb2xuS2NJ?oc=5",
+          "source": "The Economic Times",
           "date": "02 Jan 2027"
         },
         {
-          "title": "₹100 Notes to Get Protective Coating; Existing Notes Remain Valid - India Business Trade",
-          "summary": "₹100 Notes to Get Protective Coating; Existing Notes Remain Valid India Business Trade",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzJELXFHdnhadUR4aFc0YU1TR0JPc1J3OVBmUGwzSi04SWQ3RjNoSzMtVk91MUp4aU9LNW9jM0xLSlZrSWRLVGZIekRVQW5Xa0RUVWpFZEV5WUF4TjdOSmU2akxtblpJNDFRems2QzVuZzg4akhmR2FqWF9nZGRnMkNVenZReHJ3dW1tZ1VyQjRSWEtHR3Nwd2FYbnR6X0NjQUJQcW9PRWxEZw?oc=5",
-          "source": "India Business Trade",
+          "title": "Start small, grow on evidence: how India's food entrepreneurs are building differently - food.economictimes.indiatimes.com",
+          "summary": "Start small, grow on evidence: how India's food entrepreneurs are building differently food.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRkJFS0hidUpvcnZBeTZQbHhCYlVCMVA2Rlk3MXA4Y3ozZVcybnZNaFRaM2oxcGVHc0R0Sm1lMkctckhSRC1LRHdNR01MOG55WlpIQnAxdE5vZXBBc0hPaGNHUFhPbUZFWlNIZzVJRVJ5WTB0TDAxTkxMVFh4dDlWUlQ1aWFfWGxTTGM3MVZwaVNQeWRpVlZjQWVsTHpIcFBiRkpQblp1TG4tWFNxSVktZHVmTEZtbHNaOW5WYTNxSjlxOXJ5TWZXX0U2TXVkbjVhTzBIb2wzTGJhQmJRdXhFX1FiQkZYZ1dLbUI00gHwAUFVX3lxTE4yZ0V0T3NyX3pXaGtKQWwxc050ZnhwVVdjOHcxYjRTRjFPTm14ZU54alY2Zl9YRDRUeGFoaWZfLTVhSUVSejVUaEg0M3JHZ29qaXVqdXRPQ0lxcnpMWDhEc3FObURlX3RnaUNlNFRyRWFsOEZ1aElEeEpsYlpzcVFvcmtUTk9Kak9aNEN0bXN4OERTTXdkdlo2Y1d1NHFhbjdyUTlpN19ZUVBLbDBlUEtGNXdaRXpEMDJTZlN1Z2hpd1Z4Z2ZLZVFhS3U5dmVNYm55UHB6SEZaekpFQ0k2Z2JzRUV6Z1UzRFdIM3djVEMtRw?oc=5",
+          "source": "food.economictimes.indiatimes.com",
           "date": "02 Jan 2027"
         }
       ],
       "mr": [
         {
-          "title": "इंग्रजी प्रकाशन - प्रेस इन्फॉर्मेशन ब्युरो",
-          "summary": "इंग्रजी प्रेस इन्फॉर्मेशन ब्युरो प्रकाशन",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LNENPTHlReEFTY0g5LUx1R2FxMmVoVmNMU01RV1NDNW9ISmd0czVKcnhaZHBSXzVBZ2pXOHhEcFkxamFHSnZ1LWFLeFhKdHU4ckd0dEljM1NPVUNfYm1qb2tpY0luOHZCYUdTdVp0Mm8?oc=5",
-          "source": "Press Information Bureau",
+          "title": "विकास खन्ना यांच्या न्यूयॉर्क शहरातील रेस्टॉरंट, बंगलोमध्ये जेवणाची किंमत किती आहे? भारतीय वंशाची महिला - द इकॉनॉमिक टाइम्स",
+          "summary": "विकास खन्ना यांच्या न्यूयॉर्क शहरातील रेस्टॉरंट, बंगलोमध्ये जेवण्याचा खर्च किती आहे? भारतीय वंशाची महिला sh द इकॉनॉमिक टाइम्स",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOWmFYc2daSjlUYmEtT1VRdmVEYllNQlBLSWVTWkpQdlFma3owa2IxT04tSzhuVXc2VnBXSFI1OVhNMWNLMENjZnVPaDMwQ2FnTFFCc2UwRHNxVU5MTDBrN2R1MC1Ta2ZUZS1EOU1LNkg2dmpDOVp3bGlMMzRYNVZBamtEWmFHUVBLLThZRVlpM2tBRW44MFBSTUlOYzdEX2Z5QlNTbzBDd1ZKNm1qdHd2RjdIblhHNGNMS25KZU1qdl9ZNWg0Z21zNTV0VGt3YXNoOURHVlBZS3hLQ21WT3VTeFF0d1hKcHBIQ2laS3hSQXR6UlBRUVlkdDY4RXFHSUJ1aDZjSW9XamlVQ2pCYzc4ODNLMXI1RDlkLTZ0a1RUSDJONFNhazhOR0RnRdIBsAJBVV95cUxOdHYxZFMwRTU0MDlxV04ta185akhHcXZvOFdrTndMc19wZmRPbWhaeUFwczZId3h2aHNTS3N1M0NOYndDdjJmYkdqV3dwVGw5Y0ZhNHdfd2tWYi01dnBvY1lvLVQ0dlZUSngxYXhrajVUOGtyQnQ1Y3Q0U3MtMU9wT3dIbU43Y2xJQUgzZHA0VVFhQUNodE56VUt3al9NOWE4VVBsb2x2UTdXNFktOFFfbWlOM2Y3SHNnVmNGal9ieEpSbVhMazZTdHU3NjBUVV9FbURrSUg5T0liSHAzWUREblV1YzM5ZUFYRm9qQzdINGdyTXVVbHd4dGVtRmpzSW9QTmxzajRXeHlZYTB0dkVfYzJQamIwNTBPMXBpSGgtSFZUaW44Wlg5U1Bxb2xuS2NJ?oc=5",
+          "source": "The Economic Times",
           "date": "02 Jan 2027"
         },
         {
-          "title": "संरक्षणात्मक कोटिंग मिळवण्यासाठी ₹100 च्या नोटा; विद्यमान नोट्स वैध राहतील - भारत व्यापार व्यापार",
-          "summary": "संरक्षणात्मक कोटिंग मिळवण्यासाठी ₹100 च्या नोटा; विद्यमान नोट्स वैध भारत व्यापार व्यापार राहतील",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzJELXFHdnhadUR4aFc0YU1TR0JPc1J3OVBmUGwzSi04SWQ3RjNoSzMtVk91MUp4aU9LNW9jM0xLSlZrSWRLVGZIekRVQW5Xa0RUVWpFZEV5WUF4TjdOSmU2akxtblpJNDFRems2QzVuZzg4akhmR2FqWF9nZGRnMkNVenZReHJ3dW1tZ1VyQjRSWEtHR3Nwd2FYbnR6X0NjQUJQcW9PRWxEZw?oc=5",
-          "source": "India Business Trade",
+          "title": "लहान सुरुवात करा, पुराव्यांवर आधारित वाढ करा: भारतातील खाद्य उद्योजक कसे वेगळ्या पद्धतीने व्यवसाय उभारत आहेत - food.economictimes.indiatimes.com",
+          "summary": "लहान सुरुवात करा, पुराव्यांवरून वाढ करा: भारतातील खाद्य उद्योजक कसे वेगळ्या पद्धतीने अन्न तयार करत आहेत. food.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRkJFS0hidUpvcnZBeTZQbHhCYlVCMVA2Rlk3MXA4Y3ozZVcybnZNaFRaM2oxcGVHc0R0Sm1lMkctckhSRC1LRHdNR01MOG55WlpIQnAxdE5vZXBBc0hPaGNHUFhPbUZFWlNIZzVJRVJ5WTB0TDAxTkxMVFh4dDlWUlQ1aWFfWGxTTGM3MVZwaVNQeWRpVlZjQWVsTHpIcFBiRkpQblp1TG4tWFNxSVktZHVmTEZtbHNaOW5WYTNxSjlxOXJ5TWZXX0U2TXVkbjVhTzBIb2wzTGJhQmJRdXhFX1FiQkZYZ1dLbUI00gHwAUFVX3lxTE4yZ0V0T3NyX3pXaGtKQWwxc050ZnhwVVdjOHcxYjRTRjFPTm14ZU54alY2Zl9YRDRUeGFoaWZfLTVhSUVSejVUaEg0M3JHZ29qaXVqdXRPQ0lxcnpMWDhEc3FObURlX3RnaUNlNFRyRWFsOEZ1aElEeEpsYlpzcVFvcmtUTk9Kak9aNEN0bXN4OERTTXdkdlo2Y1d1NHFhbjdyUTlpN19ZUVBLbDBlUEtGNXdaRXpEMDJTZlN1Z2hpd1Z4Z2ZLZVFhS3U5dmVNYm55UHB6SEZaekpFQ0k2Z2JzRUV6Z1UzRFdIM3djVEMtRw?oc=5",
+          "source": "food.economictimes.indiatimes.com",
           "date": "02 Jan 2027"
         }
       ],
       "hi": [
         {
-          "title": "अंग्रेजी विज्ञप्ति - प्रेस सूचना ब्यूरो",
-          "summary": "अंग्रेजी विज्ञप्ति प्रेस सूचना ब्यूरो",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LNENPTHlReEFTY0g5LUx1R2FxMmVoVmNMU01RV1NDNW9ISmd0czVKcnhaZHBSXzVBZ2pXOHhEcFkxamFHSnZ1LWFLeFhKdHU4ckd0dEljM1NPVUNfYm1qb2tpY0luOHZCYUdTdVp0Mm8?oc=5",
-          "source": "Press Information Bureau",
+          "title": "विकास खन्ना के न्यूयॉर्क सिटी रेस्टोरेंट, बँगलो में खाना खाने का खर्च कितना आता है? भारतीय मूल की महिला - द इकोनॉमिक टाइम्स",
+          "summary": "विकास खन्ना के न्यूयॉर्क सिटी के रेस्टोरेंट, बँगलो में खाना खाने का खर्च कितना आता है? भारतीय मूल की महिला sh The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOWmFYc2daSjlUYmEtT1VRdmVEYllNQlBLSWVTWkpQdlFma3owa2IxT04tSzhuVXc2VnBXSFI1OVhNMWNLMENjZnVPaDMwQ2FnTFFCc2UwRHNxVU5MTDBrN2R1MC1Ta2ZUZS1EOU1LNkg2dmpDOVp3bGlMMzRYNVZBamtEWmFHUVBLLThZRVlpM2tBRW44MFBSTUlOYzdEX2Z5QlNTbzBDd1ZKNm1qdHd2RjdIblhHNGNMS25KZU1qdl9ZNWg0Z21zNTV0VGt3YXNoOURHVlBZS3hLQ21WT3VTeFF0d1hKcHBIQ2laS3hSQXR6UlBRUVlkdDY4RXFHSUJ1aDZjSW9XamlVQ2pCYzc4ODNLMXI1RDlkLTZ0a1RUSDJONFNhazhOR0RnRdIBsAJBVV95cUxOdHYxZFMwRTU0MDlxV04ta185akhHcXZvOFdrTndMc19wZmRPbWhaeUFwczZId3h2aHNTS3N1M0NOYndDdjJmYkdqV3dwVGw5Y0ZhNHdfd2tWYi01dnBvY1lvLVQ0dlZUSngxYXhrajVUOGtyQnQ1Y3Q0U3MtMU9wT3dIbU43Y2xJQUgzZHA0VVFhQUNodE56VUt3al9NOWE4VVBsb2x2UTdXNFktOFFfbWlOM2Y3SHNnVmNGal9ieEpSbVhMazZTdHU3NjBUVV9FbURrSUg5T0liSHAzWUREblV1YzM5ZUFYRm9qQzdINGdyTXVVbHd4dGVtRmpzSW9QTmxzajRXeHlZYTB0dkVfYzJQamIwNTBPMXBpSGgtSFZUaW44Wlg5U1Bxb2xuS2NJ?oc=5",
+          "source": "The Economic Times",
           "date": "02 Jan 2027"
         },
         {
-          "title": "₹100 के नोटों पर लगेगी सुरक्षात्मक कोटिंग; मौजूदा नोट वैध बने रहेंगे - भारत व्यापार व्यापार",
-          "summary": "₹100 के नोटों पर लगेगी सुरक्षात्मक कोटिंग; मौजूदा नोट भारत में वैध व्यापार व्यापार बने रहेंगे",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzJELXFHdnhadUR4aFc0YU1TR0JPc1J3OVBmUGwzSi04SWQ3RjNoSzMtVk91MUp4aU9LNW9jM0xLSlZrSWRLVGZIekRVQW5Xa0RUVWpFZEV5WUF4TjdOSmU2akxtblpJNDFRems2QzVuZzg4akhmR2FqWF9nZGRnMkNVenZReHJ3dW1tZ1VyQjRSWEtHR3Nwd2FYbnR6X0NjQUJQcW9PRWxEZw?oc=5",
-          "source": "India Business Trade",
+          "title": "शुरुआत छोटी करें, सबूतों के आधार पर आगे बढ़ें: भारत के खाद्य उद्यमी किस तरह अलग तरीके से आगे बढ़ रहे हैं - food.economictimes.indiatimes.com",
+          "summary": "छोटी शुरुआत करें, सबूतों के आधार पर आगे बढ़ें: भारत के खाद्य उद्यमी किस तरह से अलग तरीके से खाद्य पदार्थ बना रहे हैं।economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRkJFS0hidUpvcnZBeTZQbHhCYlVCMVA2Rlk3MXA4Y3ozZVcybnZNaFRaM2oxcGVHc0R0Sm1lMkctckhSRC1LRHdNR01MOG55WlpIQnAxdE5vZXBBc0hPaGNHUFhPbUZFWlNIZzVJRVJ5WTB0TDAxTkxMVFh4dDlWUlQ1aWFfWGxTTGM3MVZwaVNQeWRpVlZjQWVsTHpIcFBiRkpQblp1TG4tWFNxSVktZHVmTEZtbHNaOW5WYTNxSjlxOXJ5TWZXX0U2TXVkbjVhTzBIb2wzTGJhQmJRdXhFX1FiQkZYZ1dLbUI00gHwAUFVX3lxTE4yZ0V0T3NyX3pXaGtKQWwxc050ZnhwVVdjOHcxYjRTRjFPTm14ZU54alY2Zl9YRDRUeGFoaWZfLTVhSUVSejVUaEg0M3JHZ29qaXVqdXRPQ0lxcnpMWDhEc3FObURlX3RnaUNlNFRyRWFsOEZ1aElEeEpsYlpzcVFvcmtUTk9Kak9aNEN0bXN4OERTTXdkdlo2Y1d1NHFhbjdyUTlpN19ZUVBLbDBlUEtGNXdaRXpEMDJTZlN1Z2hpd1Z4Z2ZLZVFhS3U5dmVNYm55UHB6SEZaekpFQ0k2Z2JzRUV6Z1UzRFdIM3djVEMtRw?oc=5",
+          "source": "food.economictimes.indiatimes.com",
           "date": "02 Jan 2027"
         }
       ]
