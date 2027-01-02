@@ -4,7 +4,7 @@ import datetime
 import urllib.request
 
 API_KEY = str(os.environ.get("GEMINI_API_KEY", "")).strip()
-URL = "https" + "://generativelanguage." + "googleapis." + "com/v1beta/models/gemini-2.5-flash:generateContent?key=" + API_KEY
+URL = "https" + "://generativelanguage." + "googleapis." + "com/v1beta/models/gemini-flash-latest:generateContent?key=" + API_KEY
 today = datetime.date.today().isoformat()
 
 prompt = f"""
