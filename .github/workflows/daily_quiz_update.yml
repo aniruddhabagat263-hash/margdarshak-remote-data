@@ -1,0 +1,33 @@
+name: Auto Update Daily Quiz
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # दररोज सकाळी 5:30 IST वाजता चालेल
+  workflow_dispatch:      # मॅन्युअली टेस्ट करण्यासाठी बटण
+
+permissions:
+  contents: write
+
+jobs:
+  update-quiz:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Quiz Generator
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/generate_daily_quiz.py
+
+      - name: Commit and Push updated JSON
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add data/daily_quiz.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update daily quiz" && git push)
