@@ -1,341 +1,341 @@
 {
-  "updated_date": "2027-01-01",
+  "updated_date": "2027-01-02",
   "quests": {
     "1": {
-      "q_mr": "एका मोठ्या कॉर्पोरेट हॉस्पिटलमध्ये रात्रीच्या वेळी अचानक सायरन वाजतो आणि सर्व सर्वर क्रॅश होतात. डेटा सुरक्षित ठेवण्यासाठी तुम्ही प्रथम काय कराल?",
-      "q_en": "Late at night, sirens ring out as servers suddenly crash at a major multi-specialty hospital. What is your immediate priority to secure patient data?",
+      "q_mr": "एका मोठ्या कॉर्पोरेट हॉस्पिटलमध्ये आयसीयूचा मुख्य सर्व्हर अचानक क्रॅश झाला असून सर्व व्हेंटिलेटरची डिजिटल मॉनिटरिंग सिस्टीम ठप्प झाली आहे. बॅकअप जनरेटर सुरू आहे पण डेटा दिसत नाही, अशा वेळी तुम्ही तातडीने काय कराल?",
+      "q_en": "The main ICU server in a major corporate hospital suddenly crashes, freezing all digital ventilator monitoring systems. The backup generator is running but no patient data is visible, what is your immediate action?",
       "opt_mr": [
-        "पॉवर ऑन/ऑफ करून पाहावे",
-        "ऑफलाईन बॅकअप ड्राइव्ह सक्रिय करावे",
-        "पोलीस कंप्लेंट नोंदवावी",
-        "डॉक्टरांना मेसेज पाठवावा"
+        "संपूर्ण सिस्टीम रीबूट करा आणि थांबा",
+        "प्रत्येक बेडवर जाऊन मॅन्युअल व्हायटल मॉनिटरिंग सुरू करा आणि आयटी टीमला बोलवा",
+        "सर्व व्हेंटिलेटर तात्काळ बंद करून पुन्हा सुरू करा",
+        "पोलीस आणि मीडियाला कळवा"
       ],
       "opt_en": [
-        "Reboot the main server",
-        "Activate offline air-gapped backup drives",
-        "File a police complaint",
-        "Send text alerts to doctors"
-      ],
-      "ans": 2,
-      "hack_mr": "हेल्थ-टेक सायबर सुरक्षेत नेहमी 'एअर-गॅप' ऑफलाईन बॅकअप तुमचा जीव वाचवतो कारण रॅमसमवेअर ऑनलाइन ड्राइव्हला देखील एन्क्रिप्ट करू शकतो.",
-      "hack_en": "In health-tech cybersecurity, an offline 'air-gapped' backup saves lives as ransomware can easily traverse connected cloud systems.",
-      "teaser_mr": "उद्या, एक चुकीचा निर्णय आयसीयू मधील ऑक्सिजन पुरवठा खंडित करू शकतो!",
-      "teaser_en": "Tomorrow, one wrong diagnostic configuration could cut off ICU oxygen supply!"
-    },
-    "2": {
-      "q_mr": "टेस्ट ड्राईव्ह दरम्यान एका नवीन इलेक्ट्रिक स्कूटरची बॅटरी ओव्हरहिट होऊन धूर निघू लागतो. टीम लीड म्हणून तुम्ही ताबडतोब कोणती कृती कराल?",
-      "q_en": "During a final test drive, a prototype EV battery pack suddenly overheats and starts smoking. As the lead engineer, what is your immediate step?",
-      "opt_mr": [
-        "पाणी फेकून आग विझवावी",
-        " BMS (बॅटरी मॅनेजमेंट सिस्टीम) डिस्कनेक्ट करून थर्मल रनअवे रोखावा",
-        "गाडी पळवत न्यावी",
-        "इंजिन चेक करावे"
-      ],
-      "opt_en": [
-        "Pour cold water on it",
-        "Trip the master BMS cut-off switch to stop thermal runaway",
-        "Drive it away fast",
-        "Check the motor oil"
-      ],
-      "ans": 2,
-      "hack_mr": "इलेक्ट्रिक व्हेइकल डिझाइनमध्ये 'थर्मल रनअवे' रोखण्यासाठी BMS ट्रिपिंग सर्वात जलद उपाय आहे.",
-      "hack_en": "In EV safety design, instant BMS power isolation prevents catastrophic battery pack explosions.",
-      "teaser_mr": "उद्या, स्पेसक्राफ्टच्या लॉन्चिंगपूर्वी मुख्य हायड्रॉलिक व्हॉल्व्ह जाम होतो!",
-      "teaser_en": "Tomorrow, a cryogenic valve jams right before the orbital rocket launch countdown!"
-    },
-    "3": {
-      "q_mr": "एका फिनटेक कंपनीच्या क्लाउड सर्व्हरवर अचानक ट्रॅफिक १० पटीने वाढते आणि सिस्टम डाऊन होते. तुम्ही सर्व्हर क्रॅश कसा थांबवाल?",
-      "q_en": "A fintech cloud server experiences a massive 10x traffic spike causing an imminent crash. How do you mitigate the outage?",
-      "opt_mr": [
-        "सर्व्हर बंद करावा",
-        "ऑटो-स्केलिंग आणि लोड ब्‍लॅन्सर इनिशिएट करावे",
-        "ग्राहकांना कॉल करावा",
-        "डेटाबेस डिलीट करावा"
-      ],
-      "opt_en": [
-        "Shut down the platform",
-        "Trigger auto-scaling groups and dynamic load balancers",
-        "Call all customers",
-        "Delete cache logs"
-      ],
-      "ans": 2,
-      "hack_mr": "क्लाउड आर्किटेक्चरमध्ये ट्रॅफिक स्पाइक्स हाताळण्यासाठी ऑटो-स्केलिंग पॉलिसी नेहमी आधीच सेट ठेवावी.",
-      "hack_en": "Always configure predictive auto-scaling policies to handle sudden traffic surges seamlessly.",
-      "teaser_mr": "उद्या, क्लाउड युनिटमध्ये सायबर अटॅकचा अलर्ट येतो आणि पासवर्ड लॉक होतात!",
-      "teaser_en": "Tomorrow, an incoming zero-day exploit triggers total lockdown of root admin access!"
-    },
-    "4": {
-      "q_mr": "गेम डिझाइन करताना शेवटच्या क्षणी क्लायंटला पात्राचा 3D लूक पूर्णपणे बदल हवा आहे. कमी वेळात प्रोजेक्ट कसा पूर्ण कराल?",
-      "q_en": "During final render stages, a client demands a complete character shader overhaul. How do you save the delivery deadline?",
-      "opt_mr": [
-        "प्रोजेक्ट रद्द करावा",
-        "मॉड्युलर टेक्सचर्स आणि नोड-बेस्ड रीयुज मटेरियल वापरावे",
-        "फक्त ब्लॅक अँड व्हाईट ठेवावे",
-        "काम बंद करावे"
-      ],
-      "opt_en": [
-        "Cancel the contract",
-        "Leverage procedural texture nodes and material instancing",
-        "Deliver low-poly only",
-        "Sleep for a day"
-      ],
-      "ans": 2,
-      "hack_mr": "व्हीएफएक्स आणि गेमिंगमध्ये नोड-बेस्ड प्रोसिजरल वर्कफ्लाऊ वेळ आणि रेंडरिंग कॉस्ट दोन्ही वाचवतो.",
-      "hack_en": "In modern 3D pipelines, procedural shader graphs save hours of manual texture painting.",
-      "teaser_mr": "उद्या, गेमच्या मुख्य कटसीनची रेंडर फाईल करप्ट होते!",
-      "teaser_en": "Tomorrow, the master render file of the core cinematic sequence gets corrupted!"
-    },
-    "5": {
-      "q_mr": "दीपावली सेलच्या पहिल्याच तासात एका ई-कॉमर्स पोर्टलवर पेमेंट गेटवे फेल होतो. तात्काळ पाऊल काय उचलाल?",
-      "q_en": "During peak Diwali sale hours, the primary payment gateway crashes. What is your emergency action?",
-      "opt_mr": [
-        "वेबसाइट बंद करावी",
-        "सेकंडरी पेमेंट गेटवेवर राऊटिंग डायव्हर्ट करावे",
-        "कस्टमर केअर बंद करावे",
-        "सोशल मीडियावर जावे"
-      ],
-      "opt_en": [
-        "Take down the website",
-        "Instantly route traffic to the backup redundant payment gateway",
-        "Turn off customer support",
-        "Wait for maintenance"
-      ],
-      "ans": 2,
-      "hack_mr": "फिनटेक आणि ई-कॉमर्समध्ये नेहमी 'फेलर-सेफ रिडंडंट पेमेंट रूट्स' तयार ठेवावेत.",
-      "hack_en": "Always maintain pre-integrated secondary payment failover mechanisms to prevent revenue loss.",
-      "teaser_mr": "उद्या, एक बोगस युजर मोठ्या प्रमाणात डिस्काउंट कूपनचा गैरवापर करतो!",
-      "teaser_en": "Tomorrow, a malicious script exploits a loophole to drain clearance inventory!"
-    },
-    "6": {
-      "q_mr": "एका मोठ्या सोलर फार्ममध्ये एकाच वेळी ऊर्जा पुरवठा खंडित होतो आणि सायबर इन्ट्रूजनचे संकेत मिळतात. काय कराल?",
-      "q_en": "A large-scale solar farm experiences a sudden grid blackout accompanied by intrusion alerts. Your first move?",
-      "opt_mr": [
-        "काहीच करू नये",
-        "SCADA सिस्टम्स आयसोलेट करून मॅन्युअल ग्रिड ग्रीड मोडवर जावे",
-        "कंपनी विकून टाकावी",
-        "वीज मंडळाला फोन करावा"
-      ],
-      "opt_en": [
-        "Ignore the alert",
-        "Isolate SCADA industrial control systems and switch to manual islanding mode",
-        "Call the media",
-        "Reset the router"
-      ],
-      "ans": 2,
-      "hack_mr": "ग्रीन एनर्जी सायबर सुरक्षेत SCADA सिस्टीम आयसोलेट करणे क्रिटिकल इन्फ्रास्ट्रक्चर वाचवते.",
-      "hack_en": "Isolating SCADA networks during suspected cyber attacks prevents physical grid sabotage.",
-      "teaser_mr": "उद्या, कार्बन क्रेडिट्स ऑडिटमध्ये मोठा घोळ समोर येतो!",
-      "teaser_en": "Tomorrow, a sudden regulatory audit flags a severe compliance breach in carbon credits!"
-    },
-    "7": {
-      "q_mr": "विमानाचे लँडिंग गियर अडकले असताना पायलटला आपत्कालीन निर्णय घ्यावा लागतो. तुम्ही एटीसी (ATC) कंट्रोलर म्हणून काय सुचवाल?",
-      "q_en": "An incoming aircraft reports landing gear failure right before touchdown. As ATC, what is your priority instruction?",
-      "opt_mr": [
-        "विमान समुद्रात पाडावे",
-        "इमर्जन्सी फोम रनवे क्लियर करून फायर ब्रिगेड अलर्ट करावी",
-        "विमानाला परत पाठवावे",
-        "इंधन संपण्याची वाट पाहावी"
-      ],
-      "opt_en": [
-        "Ask them to eject",
-        "Clear foam-blanketed runway and dispatch crash rescue services",
-        "Tell them to climb higher",
-        "Ignore the warning"
-      ],
-      "ans": 2,
-      "hack_mr": "एव्हिएशन आपत्कालीन परिस्थितीत फोम रनवे रनवे फ्रिक्शन आणि स्पार्क रोखून आग लागण्याचा धोका टाळतो.",
-      "hack_en": "Foaming a runway reduces friction sparks and prevents post-landing ignition during gear-up emergencies.",
-      "teaser_mr": "उद्या, समुद्राच्या मध्यभागी एका कार्गो शिपचे जीपीएस नेव्हिगेशन हॅक होते!",
-      "teaser_en": "Tomorrow, a major cargo vessel loses GPS lock in the middle of a shipping lane storm!"
-    },
-    "8": {
-      "q_mr": "मेट्रोच्या मुख्य सिग्नलिंग सिस्टीममध्ये अचानक बिघाड होऊन दोन गाड्या एकाच ट्रॅकवर येण्याची शक्यता निर्माण होते. काय कराल?",
-      "q_en": "A sudden signal failure causes potential track convergence for two high-speed metro trains. What do you do?",
-      "opt_mr": [
-        "गाड्यांचा वेग वाढवावा",
-        "ऑटोमॅटिक ट्रेन प्रोटेक्शन (ATP) आणि इमर्जन्सी ब्रेकिंग ट्रिगर करावे",
-        "प्रवाशांना उडी मारण्यास सांगावे",
-        "काहीच करू नये"
-      ],
-      "opt_en": [
-        "Accelerate to pass quickly",
-        "Instantly trigger Automatic Train Protection (ATP) emergency brakes",
-        "Tell passengers to jump",
-        "Switch off lights"
+        "Reboot the entire system and wait",
+        "Deploy manual vital monitoring at each bedside immediately and alert the IT team",
+        "Shut down all ventilators and restart them instantly",
+        "Inform police and media immediately"
       ],
       "ans": 1,
-      "hack_mr": "स्मार्ट ट्रान्सपोर्टेशनमध्ये फेल-सेफ ATP सिस्टीम मानवी चुका आणि अपघात टाळण्यासाठी सर्वात महत्त्वाची असते.",
-      "hack_en": "In metro management, fail-safe ATP systems override manual errors to avert head-on collisions.",
-      "teaser_mr": "उद्या, पीक अवर्समध्ये ट्रॅफिक सिग्नल ग्रीड पूर्णपणे ब्लॅकआउट होते!",
-      "teaser_en": "Tomorrow, the entire city smart traffic grid goes dark during rush hour!"
+      "hack_mr": "क्रिटिकल केअरमध्ये डिजिटल बिघाड झाल्यास कधीही मॅन्युअल प्रोटोकॉल आणि मानवी सुरक्षिततेला पहिले प्राधान्य द्या.",
+      "hack_en": "In critical care tech failures, always prioritize manual fail-safe protocols and human oversight over waiting for system recovery.",
+      "teaser_mr": "उद्या, एका रोबोटिक सर्जरी दरम्यान जेव्हा कटिंग लेझरची पॉवर अचानक वाढते तेव्हा काय घडेल?",
+      "teaser_en": "Tomorrow, what happens when the cutting laser power surges unexpectedly during a live robotic surgery?"
+    },
+    "2": {
+      "q_mr": "एका इलेक्ट्रिक व्हेईकल (EV) च्या प्रोटोटाइपची रस्त्यावर चाचणी सुरू असताना अचानक बॅटरी पॅकमध्ये ओव्हरहीटिंग होऊन धूर निघू लागला आहे. आजूबाजूला गर्दी जमा होत आहे, तुम्ही काय कराल?",
+      "q_en": "During road testing of a new electric vehicle prototype, the battery pack suddenly overheats and starts emitting smoke. A crowd is gathering nearby, what will you do?",
+      "opt_mr": [
+        "कार तिथेच सोडून पळून जा",
+        "तात्काळ थर्मल आयसोलेशन सिस्टीम ट्रिगर करा आणि आपत्कालीन शटडाऊन प्रोटोकॉल लागू करा",
+        "पाणी ओतून बॅटरी थंड करण्याचा प्रयत्न करा",
+        "बॅटरी उघडून कनेक्शन तपासा"
+      ],
+      "opt_en": [
+        "Run away from the car immediately",
+        "Instantly trigger the thermal isolation system and execute the emergency shutdown protocol",
+        "Try to cool the battery by pouring water over it",
+        "Open the battery casing to check connections"
+      ],
+      "ans": 1,
+      "hack_mr": "ईव्ही बॅटरी थर्मल रनअवेच्या वेळी पाणी वापरणे टाळा; नेहमी आयसोलेशन आणि केमिकल फायर एक्सटिंग्विशर वापरा.",
+      "hack_en": "Avoid using water on EV battery thermal runaway; always rely on thermal isolation and class D fire extinguishers.",
+      "teaser_mr": "उद्या, अवकाशात झेपावणाऱ्या रॉकेटच्या फायनल काउंटडाउन वेळी जेव्हा मुख्य सेन्सर फेल होतो...",
+      "teaser_en": "Tomorrow, during a rocket's final countdown when the main sensor fails right before launch..."
+    },
+    "3": {
+      "q_mr": "एका आघाडीच्या फिनटेक कंपनीच्या क्लाउड सर्व्हरवर रॅमसमवेअर अटॅक झाला असून हॅकर्सनी सर्व युजर डेटा एन्क्रिप्ट करून ५ कोटी रुपयांची मागणी केली आहे. पुढील १० मिनिटांत सर्व्हर ब्लॉक होणार आहेत, तुम्ही काय कराल?",
+      "q_en": "A leading fintech company's cloud server faces a ransomware attack, and hackers demand 5 crore rupees, threatening to block servers in 10 minutes. What is your immediate technical move?",
+      "opt_mr": [
+        "हॅकर्सना पैसे देऊन डेटा परत मागवा",
+        "आयसोलेटेड कोल्ड बॅकअप सर्व्हर तात्काळ सक्रिय करा आणि मुख्य नेटवर्क डिस्कनेक्ट करा",
+        "सिस्टीमचे पॉवर बटण बंद करा",
+        "सोशल मीडियावर कंपनीची बदनामी झाल्याचे जाहीर करा"
+      ],
+      "opt_en": [
+        "Pay the hackers and ask for the data back",
+        "Activate the isolated cold backup server immediately and disconnect the main network",
+        "Turn off the main power button of the system",
+        "Announce on social media that the company is breached"
+      ],
+      "ans": 1,
+      "hack_mr": "रॅमसमवेअर हल्ल्यात कधीही वाटाघाटी करू नका; इम्यूडेबल (immutable) ऑफलाईन बॅकअप नेहमी तुमचा जीव वाचवतो.",
+      "hack_en": "Never negotiate with ransomware attackers; immutable offline backups are always your ultimate safety net.",
+      "teaser_mr": "उद्या, जेव्हा मायक्रोचीप फॅब्रिकेशन युनिटमधील एक लहानशी धूळ कोट्यवधी रुपयांची चिप नापास करते...",
+      "teaser_en": "Tomorrow, when a tiny dust particle ruins millions of dollars worth of microchips in a fabrication unit..."
+    },
+    "4": {
+      "q_mr": "एका मोठ्या गेमिंग स्टुडिओमध्ये रिलीजच्या बरोबर २४ तास आधी मुख्य गेम इन्जिनमधील 3D रेंडरिंग पाईपलाईन पूर्णपणे क्रॅश झाली आणि सर्व टेक्सचर्स ब्लॅक झाले. टिम घाबरली आहे, तुम्ही काय कराल?",
+      "q_en": "Just 24 hours before a major game studio launch, the core 3D rendering pipeline completely crashes and all textures turn black. The team is panicking, what do you do?",
+      "opt_mr": [
+        "गेम लाँच एक महिन्यासाठी पुढे ढकलून टाका",
+        "लो-रेझोल्यूशन फॉलबॅक शेडर्स आणि शेडो कॅशे तात्काळ रिस्टोअर करा",
+        "सर्व 3D आर्टिस्ट्सना नवीन मॉडेलिंग करण्यास सांगा",
+        "गेममधील ग्राफिक्स पूर्णपणे काढून टाका"
+      ],
+      "opt_en": [
+        "Postpone the game launch by one month",
+        "Instantly deploy low-resolution fallback shaders and restore the shadow cache",
+        "Ask all 3D artists to remodel from scratch",
+        "Remove all graphics from the game entirely"
+      ],
+      "ans": 1,
+      "hack_mr": "संकटाच्या वेळी अंतिम आउटपुट वाचवण्यासाठी હંમેशा कॅशे केलेले फॉलबॅक अ‍ॅसेट्स हाताशी ठेवा.",
+      "hack_en": "In a pipeline crisis, always rely on cached fallback assets to salvage the immediate visual output.",
+      "teaser_mr": "उद्या, जेव्हा लाइव्ह ब्रॉडकास्टदरम्यान व्हीएफएक्स (VFX) स्क्रीनवर अचानक चुकीची क्लिप प्ले होते...",
+      "teaser_en": "Tomorrow, when the wrong VFX layer accidentally broadcasts live on a national TV event..."
+    },
+    "5": {
+      "q_mr": "दीपावली सेलच्या सर्वोच्च क्षणी (Peak Traffic) ई-कॉमर्स प्लॅटफॉर्मचे पेमेंट गेटवे फेल झाले आणि लाखो युजर्सचे चेकआउट पेज अडकले. कंपनीचे करोडो रुपयांचे नुकसान होत आहे, तुम्ही काय निर्णय घ्याल?",
+      "q_en": "At the peak moment of a Diwali sale, the e-commerce payment gateway fails, trapping millions of user checkouts. The company is losing crores every minute, what is your decision?",
+      "opt_mr": [
+        "वेबसाइट तात्काळ बंद करा",
+        "त्वरित सेकंडरी पेमेंट गेटवेवर लोड डायव्हर्ट करा आणि फेलसेफ कॅश ऑन डिलिव्हरी ऑन करा",
+        "युजर्सना ईमेल पाठवून उद्या खरेदी करण्यास सांगा",
+        "बँकेशी संपर्क साधून सेल रद्द करा"
+      ],
+      "opt_en": [
+        "Shut down the website immediately",
+        "Instantly divert load to the secondary payment gateway and enable fail-safe Cash on Delivery",
+        "Email users asking them to shop tomorrow",
+        "Contact the bank and cancel the entire sale"
+      ],
+      "ans": 1,
+      "hack_mr": "हाय-ट्रॅफिक इव्हेंट्समध्ये नेहमी मल्टी-गेटवे रिडंडंसी (Multi-Gateway Redundancy) आधीच सेट करून ठेवा.",
+      "hack_en": "Always pre-configure multi-gateway redundancy for high-traffic digital sales events.",
+      "teaser_mr": "उद्या, जेव्हा एका मोठ्या ब्रँडची डिजिटल मार्केटिंग मोहीम आक्षेपार्ह कारणामुळे ट्रोला ट्रिगर करते...",
+      "teaser_en": "Tomorrow, when a major brand's automated digital marketing campaign triggers an accidental PR disaster..."
+    },
+    "6": {
+      "q_mr": "एका मोठ्या सोलर फार्म प्रकल्पात अचानक ग्रीड सिंक फेल झाल्यामुळे वीज निर्मिती आणि पुरवठा यात मोठा बिघाड झाला असून, ग्रिड ऑपरेटरकडून पेनल्टीची नोटीस आली आहे. तुम्ही तातडीने काय पाऊल उचलाल?",
+      "q_en": "A major solar farm project suffers a sudden grid synchronization failure, causing a massive power supply imbalance and triggering a penalty notice from the grid operator. What is your immediate step?",
+      "opt_mr": [
+        "सोलर पॅनल्स पूर्णपणे डिस्कनेक्ट करा",
+        "इन्व्हर्टरची फेज फ्रिक्वेन्सी मॅन्युअली कॅलिब्रेट करा आणि बॅटरी एनर्जी स्टोरेज सिस्टीम (BESS) वापरून लोड बॅलन्स करा",
+        "वीज पुरवठा पूर्णपणे थांबवून द्या",
+        "कायदेशीर नोटीसकडे दुर्लक्ष करा"
+      ],
+      "opt_en": [
+        "Disconnect all solar panels completely",
+        "Manually recalibrate inverter frequency and balance load using the Battery Energy Storage System (BESS)",
+        "Stop power generation completely",
+        "Ignore the legal notice"
+      ],
+      "ans": 1,
+      "hack_mr": "ग्रीड फेल्युअर वेळी, BESS (Battery Energy Storage) युनिट्स तात्काळ फ्रिक्वेन्सी स्टेबिलायझेशनसाठी वापरणे सर्वोत्तम ठरते.",
+      "hack_en": "During grid sync failures, instantly deploying BESS units for frequency stabilization prevents heavy penalties.",
+      "teaser_mr": "उद्या, जेव्हा कंपनीच्या एन्व्हायरमेंटल कंप्लायन्स रिपोर्टमध्ये एक मोठी कार्बन घोटाळा उघडकीस येतो...",
+      "teaser_en": "Tomorrow, when a critical audit reveals a massive carbon emission discrepancy in your company's compliance report..."
+    },
+    "7": {
+      "q_mr": "विमान हवेत असताना कॉकपिटमधील मुख्य नेव्हिगेशन सिस्टीम अचानक ब्लॅक आउट झाली आणि ग्राउंड कंट्रोलशी संपर्क तुटला. आजूबाजूला दाट धुके आहे, पायलट म्हणून तुमचा पहिला निर्णय काय असेल?",
+      "q_en": "Mid-air, the cockpit's primary navigation system blacks out completely and ground control contact is lost. Dense fog surrounds the aircraft, what is your primary decision as a pilot?",
+      "opt_mr": [
+        "विमानाचा ताबा ऑटोपायलट सोडून द्या",
+        "इन्स्ट्रुमेंट लँडिंग सिस्टीम (ILS) च्या बॅकअप मोडवर स्विच करा आणि स्टँडबाय कंपास वापरा",
+        "घाबरून इमर्जन्सी पॅराशूट बाहेर काढा",
+        "खालच्या दिशेने विमान वेगाने खाली आणा"
+      ],
+      "opt_en": [
+        "Abandon aircraft control completely",
+        "Switch to the Instrument Landing System (ILS) backup mode and use the standby magnetic compass",
+        "Panic and deploy emergency parachutes",
+        "Descend the aircraft rapidly in any direction"
+      ],
+      "ans": 1,
+      "hack_mr": "एव्हिएशन आपत्कालीन परिस्थितीत, नेहमी पारंपारिक बॅकअप इन्स्ट्रुमेंट्स आणि स्टँडबाय अनालॉग डायलवर भरोसा ठेवा.",
+      "hack_en": "In aviation emergencies, always fall back on primary analog backup instruments and standby compasses.",
+      "teaser_mr": "उद्या, समुद्रात एका मालवाहू जहाजाचा मुख्य रडार यंत्रणा बंद पडल्यास आणि समोर मोठे जहाज येत असताना...",
+      "teaser_en": "Tomorrow, when a cargo ship's marine radar fails in heavy shipping lanes with a collision course ahead..."
+    },
+    "8": {
+      "q_mr": "मेट्रो ट्रेनच्या सिग्नलिंग सिस्टीममध्ये सायबर अटॅक झाल्यामुळे दोन गाड्या एकाच ट्रॅकवर समोरासमोर आल्या आहेत. ऑटोमॅटिक ब्रेक्स काम करत नाहीत, तुम्ही ट्रेन ऑपरेटरला काय आदेश द्याल?",
+      "q_en": "A cyber attack on a metro train signaling system puts two trains on a collision course on the same track. Automatic brakes fail, what order do you give the train operator?",
+      "opt_mr": [
+        "ट्रेनचा वेग वाढवून सुरक्षित अंतरावर जाण्यास सांगा",
+        "तात्काळ इमर्जन्सी मॅन्युअल ट्रॅक ब्रेक (EFR) ओढण्यास सांगा आणि पॉवर ग्रिड ट्रिप करा",
+        "ट्रेनमधील प्रवाशांना उडी मारण्यास सांगा",
+        "काहीही न करता सिस्टम रिस्टोअर होण्याची वाट पहा"
+      ],
+      "opt_en": [
+        "Speed up to clear the track",
+        "Instantly engage emergency manual track brakes (EFR) and trip the power grid section",
+        "Ask passengers to jump off the train",
+        "Wait for the automated system to restore without action"
+      ],
+      "ans": 1,
+      "hack_mr": "स्मार्ट ट्रान्सपोर्ट आपत्तीमध्ये डिजिटल कंट्रोल फेल झाल्यास, इमर्जन्सी पॉवर ट्रिपिंग हा सर्वात वेगवान जीव वाचवणारा उपाय असतो.",
+      "hack_en": "In smart transport crises, instant emergency power grid tripping is the fastest fail-safe mechanism to prevent collisions.",
+      "teaser_mr": "उद्या, जेव्हा हाय-स्पीड ट्रेनच्या ट्रॅकवर अचानक मोठा दरड कोसळल्याची सिग्नल यंत्रणा डिटेक्ट करते...",
+      "teaser_en": "Tomorrow, when smart sensors detect a massive landslide blocking the high-speed rail track just seconds away..."
     },
     "9": {
-      "q_mr": "स्मार्ट सिटीच्या अंडरग्राउंड कंस्ट्रक्शन साइटवर अचानक वॉटर पाईपलाईन फुटते आणि बेसमेंटमध्ये पाणी शिरू लागते. पहिले पाऊल काय?",
-      "q_en": "During deep excavation for a smart city skyscraper, a major water main bursts, flooding the foundation. First action?",
+      "q_mr": "एका ५० मजली स्मार्ट कमर्शियल बिल्डिंगच्या कन्स्ट्रक्शन साईटवर अचानक फाऊंडेशन सेटलमेंटमध्ये बिघाड झाल्याने स्ट्रक्चरल कॉलमवर अतिरिक्त ताण आला आहे. तुम्ही मुख्य आर्किटेक्ट म्हणून काय कराल?",
+      "q_en": "At a 50-story smart building construction site, a sudden foundation settlement creates uneven stress on core structural columns. As lead architect, what is your action?",
       "opt_mr": [
-        "काम सुरू ठेवावे",
-        "मास्टर वॉटर व्हॉल्व्ह बंद करून हाय-कॅपेसिटी डि-वाटरिंग पंप सुरू करावेत",
-        "पळून जावे",
-        "फक्त फोटोग्राफी करावी"
+        "पुढील मजल्यांचे काम लगेच सुरू ठेवा",
+        "तात्काळ हायड्रॉलिक जॅक्स बसवून लोड रिडिस्ट्रिब्युट करा आणि सेन्सर मॉनिटरिंग वाढवा",
+        "इमारत पाडून टाका",
+        "कामगार बदलून नवीन टीम आणा"
       ],
       "opt_en": [
-        "Keep digging",
-        "Shut off master section valves and deploy high-capacity dewatering pumps",
-        "Run away",
-        "Call an architect"
+        "Continue building the next floors immediately",
+        "Instantly deploy hydraulic jacks to redistribute load and intensify smart sensor monitoring",
+        "Demolish the entire building",
+        "Replace the labor team with a new one"
       ],
-      "ans": 2,
-      "hack_mr": "अन्डरग्राउंड कंस्ट्रक्शनमध्ये वॉटर इनफ्लक्स रोखण्यासाठी जिओटेक्निकल मॉनिटरिंग आणि आपत्कालीन पंपिंग लाइफलाइन असते.",
-      "hack_en": "In deep construction, rapid dewatering and sectional valve isolation prevent foundation soil liquefaction.",
-      "teaser_mr": "उद्या, इमारतीच्या स्ट्रक्चरल बीममध्ये अचानक मायक्रो-क्रॅक्स दिसू लागतात!",
-      "teaser_en": "Tomorrow, structural sensors detect sudden stress fractures in the main load-bearing pillar!"
+      "ans": 1,
+      "hack_mr": "स्ट्रक्चरल फेल्युअरच्या वेळी, रिअल-टाइम सेन्सर डेटा वापरून तात्पुरते लोड डायव्हर्जन करणे अत्यंत आवश्यक असते.",
+      "hack_en": "During structural integrity threats, real-time sensor-guided load redistribution is critical to prevent collapse.",
+      "teaser_mr": "उद्या, जेव्हा स्मार्ट सिटीच्या ऑटोमेटेड वॉटर सप्लाय ग्रिडमध्ये विषारी घटक मिसळल्याचे डिटेक्ट होते...",
+      "teaser_en": "Tomorrow, when smart city sensors detect a toxic contamination spike in the automated water supply grid..."
     },
     "10": {
-      "q_mr": "लाईव्ह ओटीटी प्रिमियम स्ट्रिमिंग दरम्यान अचानक मिलियन्स युजर्ससाठी व्हिडिओ बफरिंग होऊ लागतो. टेक्निकल हेड म्हणून काय कराल?",
-      "q_en": "During a massive live OTT premier event, video buffering spikes for millions of users. What is your fix?",
+      "q_mr": "एका मोठ्या एडटेक प्लॅटफॉर्मवर लाइव्ह परीक्षा सुरू असताना लाखो विद्यार्थ्यांचे लॉगीन एकाच वेळी फेल झाले आणि विद्यार्थी संतापले आहेत. सोशल मीडियावर निगेटिव्ह ट्रेंड सुरू झाला आहे, तुम्ही काय कराल?",
+      "q_en": "During a live high-stakes exam on a major EdTech platform, millions of student logins fail simultaneously, sparking online outrage. What is your crisis management step?",
       "opt_mr": [
-        "स्ट्रिम बंद करावा",
-        "अ‍ॅडॉप्टिव्ह बिटरेट डायनॅमिकली डाउनग्रेड करून एज CDN लोड री-डिस्टर्ब करावा",
-        "युजर्सना ब्लॉक करावे",
-        "इंटरनेट प्रोव्हायडर बदलावे"
+        "परीक्षा पूर्णपणे रद्द करून टाका",
+        "तात्काळ सर्वर स्केल अप करून बॅकअप पोर्टलवर ट्रॅफिक वळवा आणि विद्यार्थ्यांना अतिरिक्त वेळ द्या",
+        "सोशल मीडिया कमेंट्स डिलीट करा",
+        "फोन बंद करून झोपी जा"
       ],
       "opt_en": [
-        "Stop the broadcast",
-        "Dynamically downgrade adaptive bitrate and re-route edge CDN traffic",
-        "Block users",
-        "Restart the camera"
+        "Cancel the exam completely",
+        "Instantly scale cloud servers, redirect traffic to a backup portal, and grant grace time",
+        "Delete social media comments",
+        "Turn off your phone and ignore it"
       ],
-      "ans": 2,
-      "hack_mr": "ओटीटी स्ट्रीमिंगमध्ये एज CDN आणि अ‍ॅडॉप्टिव्ह बिटरेट स्ट्रीमिंग युझर एक्सपिरियन्स वाचवते.",
-      "hack_en": "Edge CDN distribution and adaptive bitrate scaling prevent massive streaming crashes during peak events.",
-      "teaser_mr": "उद्या, एडटेक प्लॅटफॉर्मवर एकाच वेळी हजारो बोट्स लॉगिन करून सर्व्हर डाऊन करतात!",
-      "teaser_en": "Tomorrow, a massive botnet flood crashes the live edtech examination portal!"
+      "ans": 1,
+      "hack_mr": "एडटेक क्रायसिसमध्ये विद्यार्थ्यांचा विश्वास टिकवण्यासाठी पारदर्शक संवाद आणि तांत्रिक भरपाई (Grace Time) सर्वात महत्त्वाची असते.",
+      "hack_en": "In EdTech crises, transparent real-time communication and immediate grace time restore student trust instantly.",
+      "teaser_mr": "उद्या, जेव्हा एका लोकप्रिय ओटीटी प्लॅटफॉर्मवर बिग बजेट शोच्या प्रीमिअरच्या वेळी मुख्य व्हिडिओ स्ट्रीम हॅक होतो...",
+      "teaser_en": "Tomorrow, when a major OTT platform's live blockbuster premiere video stream gets hijacked mid-broadcast..."
     },
     "11": {
-      "q_mr": "महत्त्वाच्या ई-स्पोर्ट्स टुर्नामेंटच्या फायनल मॅचमध्ये खेळाडूच्या पीसीचा फ्रेम रेट (FPS) अचानक ड्रॉप होतो. तात्काळ काय कराल?",
-      "q_en": "During a high-stakes esports grand final, a pro player's PC suffers a drastic FPS drop. Immediate action?",
+      "q_mr": "नॅशनल ई-स्पोर्ट्स चॅम्पियनशिपच्या ग्रँड फिनालेमध्ये असताना मुख्य खेळाडूच्या गेमिंग पीसीमध्ये अचानक हार्डवेअर थर्मल थ्रॉटलिंग सुरू झाली आणि फ्रेम रेट ५ वर आला. तुम्ही टीम कोच म्हणून काय कराल?",
+      "q_en": "During the grand finals of a national e-sports championship, the star player's PC suffers severe thermal throttling, dropping frame rates to 5 FPS. As team coach, what do you do?",
       "opt_mr": [
-        "पीसी फेकून द्यावा",
-        "बॅकग्राउंड प्रोसेस किल करून शेडर कॅशे रिफ्रेश करावा",
-        "सामना रद्द करावा",
-        "गेम अनइन्स्टॉल करावा"
+        "खेळाडूला गेम हरू द्या",
+        "तात्काळ नियम वापरून टेक्निकल टाईमआउट मागवा आणि इमर्जन्सी लिक्विड कुलिंग पॅड किंवा स्पेअर पीसी वापर करा",
+        "मॅन्युअली कॉम्प्युटरवर फुंकर मारा",
+        "पंच शी वाद घाला"
       ],
       "opt_en": [
-        "Throw the PC away",
-        "Kill background resource hogs and clear shader cache instantly",
-        "Cancel the match",
-        "Uninstall the game"
+        "Let the player lose the match",
+        "Instantly call a technical timeout and swap to the backup rig or deploy emergency cooling",
+        "Blow air manually on the computer",
+        "Argue with the referees without action"
       ],
-      "ans": 2,
-      "hack_mr": "कॉम्पिटिटिव्ह गेमिंगमध्ये हार्डवेअर थ्रॉटलिंग टाळण्यासाठी बॅकग्राउंड थेड्स नेहमी ऑप्टिमाइझ ठेवावेत.",
-      "hack_en": "In competitive gaming setup management, purging background hooks resolves thermal throttling instantly.",
-      "teaser_mr": "उद्या, धावपटूच्या बायोमेकॅनिक सेन्सरमध्ये रिअल-टाइम डेटा ट्रान्सफर एरर येतो!",
-      "teaser_en": "Tomorrow, the biomechanics sensor glitches right before the Olympic 100m sprint finals!"
+      "ans": 1,
+      "hack_mr": "प्रोफेशनल ई-स्पोर्ट्समध्ये नेहमी रेडी-टू-स्वॅप हॉट-स्टँडबाय हार्डवेअर शेजारी तयार ठेवा.",
+      "hack_en": "In professional e-sports, always keep a hot-standby backup rig ready to swap instantly during hardware failures.",
+      "teaser_mr": "उद्या, जेव्हा ऑलिम्पिक खेळाडूच्या बायोमेकॅनिक्स सेन्सरमध्ये धावताना अचानक डेटा एरर येतो...",
+      "teaser_en": "Tomorrow, when an Olympic athlete's biometric sensor glitches mid-sprint, risking injury tracking..."
     },
     "12": {
-      "q_mr": "हाय-व्होल्टेज इंडस्ट्रियल सबस्टेशनमध्ये शॉर्ट सर्किटमुळे आग लागते. सुरक्षिततेसाठी पहिले पाऊल कोणते?",
-      "q_en": "An electrical fire breaks out in a high-voltage industrial substation due to a short circuit. First safety step?",
+      "q_mr": "एका आधुनिक ऑटोमोबाईल वर्कशॉपमध्ये लक्झरी कार दुरुस्त करत असताना हाय-व्होल्टेज हायब्रिड बॅटरी पॅक शॉर्ट सर्किट होऊन स्पार्क होऊ लागला आहे. आजूबाजूला पेट्रोलचे अवशेष आहेत, तुम्ही काय कराल?",
+      "q_en": "While servicing a luxury car in a modern auto workshop, a high-voltage hybrid battery short-circuits and starts sparking near fuel residue. What is your immediate safety move?",
       "opt_mr": [
-        "पाणी मारावे",
-        "मेन आयसोलेटर ट्रिप करून CO2 किंवा गॅस-बेस्ड अग्निशामक यंत्र वापरणे",
-        "पळत सुटावे",
-        "लाईट चालू ठेवावी"
+        "कारवर पाणी मारा",
+        "मास्टर सर्व्हिस डिस्कनेक्ट स्विच (MSD) तात्काळ पुल करा आणि क्लास डी फायर एक्सटिंग्विशर वापरा",
+        "कार वर्कशॉपच्या बाहेर ढकलत बसा",
+        "अग्निशामक दलाची वाट पहात बसा"
       ],
       "opt_en": [
-        "Throw water",
-        "Trip the master circuit breaker and use CO2/clean-agent extinguishers",
-        "Run away",
-        "Check switches manually"
+        "Spray water on the car",
+        "Instantly pull the Master Service Disconnect (MSD) switch and use a Class D fire extinguisher",
+        "Push the car out of the workshop manually",
+        "Wait for the fire brigade to arrive before acting"
       ],
-      "ans": 2,
-      "hack_mr": "इलेक्ट्रिकल रिपेअर आणि पॉवर सिस्टममध्ये कधीही पाण्याचा वापर करू नका, नेहमी क्लास-सी गॅस सिस्टम वापरा.",
-      "hack_en": "Never use water on electrical fires; always trip power first and deploy CO2 or clean-agent extinguishers.",
-      "teaser_mr": "उद्या, ईव्ही फास्ट चार्जिंग स्टेशनच्या ट्रान्सफॉर्मरवर ओव्हरलोडिंगचा अलार्म वाजतो!",
-      "teaser_en": "Tomorrow, an EV fast-charging hub transformer triggers severe thermal overload alerts!"
+      "ans": 1,
+      "hack_mr": "हायब्रिड आणि EV रिपेअर करताना MSD (Master Service Disconnect) स्विचची लोकेशन माहीत असणे जीव वाचवते.",
+      "hack_en": "Always locate and know how to pull the Master Service Disconnect (MSD) instantly during hybrid EV electrical emergencies.",
+      "teaser_mr": "उद्या, जेव्हा हाय-टेक पॉवर ग्रिड सबस्टेशनवर एकाच वेळी अनेक ट्रान्सफॉर्मर ओव्हरलोड होऊन ट्रिप होतात...",
+      "teaser_en": "Tomorrow, when multiple transformers overload and trip simultaneously at a high-tech smart power substation..."
     },
     "13": {
-      "q_mr": "बचाव मोहिमेदरम्यान अरुंद इमारतीत अडकलेल्या टीमशी संपर्क तुटतो आणि धूर वाढतो. कमांडर म्हणून तुम्ही काय कराल?",
-      "q_en": "During a rescue operation in a smoke-filled complex, communication with the frontline team drops. As commander?",
+      "q_mr": "एका शहरात अचानक मोठी गॅस गळती होऊन स्फोट झाला आहे आणि नियंत्रण कक्षाला समजले की बाजूच्या इमारतीत शेकडो नागरिक अडकले आहेत. रेस्क्यू टीम प्रमुख म्हणून तुमचा पहिला निर्णय काय असेल?",
+      "q_en": "A major gas pipeline explosion rocks the city, and the control room learns hundreds of civilians are trapped in an adjacent building. As rescue team lead, what is your first decision?",
       "opt_mr": [
-        "माघार घ्यावी",
-        "स्टॅटर्ड इमर्जन्सी फ्रिक्वेन्सी व थर्मल इमेजिंग ड्रोन तैनात करावे",
-        "वाट पाहावी",
-        "इमारत पाडून टाकावी"
+        "केवळ आगीवर पाणी मारत राहा",
+        "झोनचा पॉवर आणि गॅस पुरवठा तात्काळ खंडित करून रेस्क्यू टीमला थर्मल इमर्जन्सी गिअरसह आत पाठवा",
+        "पोलीस येण्याची वाट पहा",
+        "इमारत सील करून बाजूला व्हा"
       ],
       "opt_en": [
-        "Retreat completely",
-        "Deploy backup radio relay frequencies and thermal imaging search drones",
-        "Wait casually",
-        "Demolish the building"
+        "Keep pouring water only on the fire",
+        "Instantly cut power and gas supply to the zone and deploy rescue teams with thermal gear",
+        "Wait for police reinforcements",
+        "Seal the building and step back"
       ],
-      "ans": 2,
-      "hack_mr": "आपत्कालीन ऑपरेशन्समध्ये रिडंडंट कम्युनिकेशन आणि थर्मल ड्रोन जीव वाचवण्याची शक्यता दुप्पट करतात.",
-      "hack_en": "In tactical disaster response, backup radio repeaters and thermal drones pierce through smoke for rescue.",
-      "teaser_mr": "उद्या, पोलीस कंट्रोल रूमला शहरात एकाच वेळी तीन वेगवेगळ्या ठिकाणांहून बॉम्बची खोटी धमकी मिळते!",
-      "teaser_en": "Tomorrow, police control receives three simultaneous bomb threat alerts across the city!"
+      "ans": 1,
+      "hack_mr": "आपत्कालीन परिस्थितीत (Disaster Management) युटिलिटी शटडाऊन (Power/Gas Cut) केल्याशिवाय रेस्क्यू ऑपरेशन सुरू करू नका.",
+      "hack_en": "In disaster response, never initiate structural rescue without executing an immediate utility shutdown (power and gas).",
+      "teaser_mr": "उद्या, बॉर्डर सेक्युरिटी ऑपरेशन्सदरम्यान जेव्हा ड्रोन रडारवर अचानक अनन्यसाधारण हालचाल आढळते...",
+      "teaser_en": "Tomorrow, during border security operations, when tactical radar suddenly detects an unidentified drone swarm..."
     },
     "14": {
-      "q_mr": "हायड्रोपोनिक्स फार्ममधील न्यूट्रिएंट सोल्युशनचे पीएच (pH) लेव्हल अचानक ढासळते आणि पिके सुकू लागतात. काय कराल?",
-      "q_en": "In an automated hydroponics farm, the nutrient solution pH crashes, threatening the crop. Your fix?",
+      "q_mr": "एका मोठ्या हायड्रोपोनिक फार्ममध्ये ऑटोमेटेड न्यूट्रिएंट (पोषणद्रव्य) डोसिंग सिस्टीम बिघडल्यामुळे पिकांच्या पानात विषारी घटक निर्माण होऊ लागले आहेत. पिके नष्ट होण्याची वेळ आली आहे, तुम्ही काय कराल?",
+      "q_en": "In a large commercial hydroponic farm, a dosing system failure causes toxic nutrient imbalances, threatening the entire crop. What is your rapid response?",
       "opt_mr": [
-        "सर्व झाडे फेकून द्यावीत",
-        "ऑटो-डोजिंग पंप्स रीकॅलिब्रेट करून बफर सोल्युशन मिसळावे",
-        "काहीच करू नये",
-        "जास्त पाणी टाकावे"
+        "सर्व पिके नष्ट करून टाका",
+        "तात्काळ फ्लश सायकल रन करून शुद्ध आरो वॉटरने सिस्टीम फ्लश करा आणि मॅन्युअल टेस्ट करा",
+        "औषध मारणे बंद करा आणि सूर्यप्रकाशात ठेवा",
+        "काहीही न करता एक दिवस थांबा"
       ],
       "opt_en": [
-        "Discard all crops",
-        "Recalibrate auto-dosing pumps and flush with pH buffer solution",
-        "Ignore it",
-        "Add extra salt"
+        "Destroy all crops immediately",
+        "Instantly execute an emergency flush cycle with pure RO water and perform manual nutrient reset",
+        "Stop all lights and wait in sunlight",
+        "Wait for a day without taking action"
       ],
-      "ans": 2,
-      "hack_mr": "स्मार्ट शेतीमध्ये (AgriTech) पीएच आणि ईसी (EC) सेन्सर्सचे नियमित रीकॅलिब्रेशन पीक वाचवते.",
-      "hack_en": "In precision farming, automated sensor calibration prevents rapid nutrient lockouts in hydroponic setups.",
-      "teaser_mr": "उद्या, ड्रोन फार्मिंग करताना उपग्रहाशी संपर्क तुटल्याने ड्रोन शेतातच रस्ता विसरतात!",
-      "teaser_en": "Tomorrow, an agricultural drone swarm loses GPS lock mid-flight over crop fields!"
+      "ans": 1,
+      "hack_mr": "हायड्रोपोनिक्समध्ये पिकांच्या बचावासाठी 'इमर्जन्सी फ्लशिंग' आणि वॉटर कंडक्टिव्हिटी (EC) रीसेट करणे सर्वात महत्त्वाचे असते.",
+      "hack_en": "In hydroponics, immediate emergency system flushing and electrical conductivity (EC) resetting saves dying crops.",
+      "teaser_mr": "उद्या, जेव्हा ड्रोन शेती प्रकल्पात कीटकनाशक फवारणी करणारे ड्रोन दिशा भटकून मानवी वस्तीकडे झेपावतात...",
+      "teaser_en": "Tomorrow, when agricultural spray drones malfunction and drift off-course toward a populated residential area..."
     },
     "15": {
-      "q_mr": " फॅशन शोच्या अगदी ५ मिनिटे आधी मुख्य मॉडेलच्या ड्रेसची चेन अडकते आणि ती तुटते. लीड डिझायनर म्हणून काय कराल?",
-      "q_en": "Minutes before a major runway show, a top model's designer outfit zipper jams and snaps. Your emergency fix?",
+      "q_mr": "लॅक्मे फॅशन वीकच्या मुख्य रनवेवर शो सुरू होण्याच्या बरोबर ५ मिनिटे आधी शो-स्टॉपर मॉडेलचा मुख्य डिझायनर ड्रेस मागच्या बाजूने पूर्णपणे फाटला आहे. मॉडेल रडत आहे, तुम्ही मुख्य हेड स्टायलिस्ट म्हणून काय कराल?",
+      "q_en": "Just 5 minutes before a major fashion week runway show, the star model's designer dress rips down the back seam. The model is panicking, as head stylist what do you do?",
       "opt_mr": [
-        "शो रद्द करावा",
-        "फॅब्रिक ग्लू, इन्स्टंट स्टीचिंग आणि सेफ्टी पिन जुगाड वापरून फिक्स करणे",
-        "दुसऱ्या मॉडेलला बोलवावे",
-        "रडत बसावे"
+        "शो रद्द करा आणि मॉडेलला पाठवून द्या",
+        "तात्काळ इन्व्हिजिबल पिन्स, फॅब्रिक ग्लू आणि ड्रेपिंग तंत्र वापरून ड्रेस स्टेजवर जाण्यापूर्वी रिपेअर करा",
+        "दुसऱ्या मॉडेलचे कपडे तिला घाला",
+        "ड्रेसशिवाय मॉडेलला स्टेजवर पाठवा"
       ],
       "opt_en": [
-        "Cancel the show",
-        "Quick-stitch with invisible thread and high-strength fabric tape",
-        "Send them home",
-        "Cry in the corner"
+        "Cancel the show and send the model home",
+        "Instantly use structural pinning, fabric bonding glue, and creative draping to fix it backstage",
+        "Force another model to swap clothes",
+        "Send the model on stage without fixing the dress"
       ],
-      "ans": 2,
-      "hack_mr": "फॅशन इंडस्ट्रीत बॅकस्टेज 'इमर्जन्सी किट' (सेफ्टी पिन, फेविक्विक, स्ट्रॉन्ग थ्रेड) नेहमी जीव वाचवते.",
-      "hack_en": "Backstage fashion emergencies are always solved with secret quick-stitch kits and structural fashion tape.",
-      "teaser_mr": "उद्या, मेगा मेकओव्हर स्टुडिओमध्ये क्लायंटच्या केसांवर चुकीचे केमिकल रिएक्शन होते!",
-      "teaser_en": "Tomorrow, a chemical hair treatment goes completely wrong right before a celebrity photoshoot!"
+      "ans": 1,
+      "hack_mr": "फॅशन बॅकस्टेज संकट प्रसंगी 'क्विक-फिक्स फॅब्रिक टेप आणि इन्व्हिजिबल पिन्स' तुमचा संपूर्ण शो वाचवू शकतात.",
+      "hack_en": "In high-pressure fashion emergencies, emergency fashion tape and creative pin-draping save the entire collection's debut.",
+      "teaser_mr": "उद्या, जेव्हा एका सेलिब्रिटी फिटनेस ट्रेनरच्या लाइव्ह वर्कआऊट सत्रामध्ये क्लायंटला अचानक चक्कर येते...",
+      "teaser_en": "Tomorrow, when a celebrity client suddenly collapses mid-workout during a high-profile fitness broadcast..."
     },
     "16": {
-      "q_mr": "क्लाउड किचनच्या पिक-अप अवरमध्ये एकाच वेळी ५० ऑर्डर्सची सिस्टीम हँग होते आणि शेफ गोंधळतात. तुम्ही काय कराल?",
-      "q_en": "During peak rush hour, a cloud kitchen order management terminal crashes completely. What is your intervention?",
+      "q_mr": "एका मोठ्या क्लाउड किचनच्या पीक ऑर्डर वेळेत (Dinner Peak) मुख्य फ्रीझर सिस्टीम फेल झाली आणि सर्व ताजे सी-फूड खराब होण्याचा धोका निर्माण झाला आहे. फूड सेफ्टी इन्स्पेक्टर कधीही येऊ शकतात, तुम्ही काय कराल?",
+      "q_en": "During dinner peak hours at a high-volume cloud kitchen, the main walk-in freezer fails, risking expensive seafood spoilage. A food safety inspection is due, what is your move?",
       "opt_mr": [
-        "किचन बंद करावे",
-        "पॅनिक्स बटण वापरून मॅन्युअल KOT (किचन ऑर्डर तिकीट) प्रिंट्सवर शिफ्ट व्हावे",
-        "ग्राहकांना शिव्या द्याव्यात",
-        "झोपी जावे"
+        "सर्व सी-फूड कचऱ्याच्या डब्यात फेकून द्या",
+        "तात्काळ मोबाईल रिफ्रिजरेटेड व्हॅन बोलवून स्टॉक शिफ्ट करा आणि सेफ आयल डब्यांचा वापर करा",
+        "खराब झालेले अन्न ग्राहकांना विकून टाका",
+        "किचनचे कुलूप बंद करा आणि पळून जा"
       ],
       "opt_en": [
-        "Close the kitchen",
-        "Pivot immediately to manual paper KOT fallback and prioritize tickets",
-        "Ignore the orders",
-        "Turn off lights"
+        "Throw all seafood in the garbage",
+        "Instantly shift stock to an emergency mobile refrigerated van and use blast chilling containers",
+        "Sell the food quickly to unsuspecting customers",
+        "Lock up the kitchen and leave"
       ],
-      "ans": 2,
-      "hack_mr": "क्लाउड किचन ऑपरेशन्समध्ये डिजिटल सिस्टीम फेल झाल्यास मॅन्युअल KOT बॅकअप नेहमी रेडी असावा.",
-      "hack_en": "In cloud kitchen management, a robust manual paper fallback system prevents chaotic delivery delays.",
-      "teaser_mr": "उद्या, फूड टेक रेस्टॉरंटमध्ये मुख्य रेफ्रिजरेटरचा कॉम्प्रेसर रात्रीच्या वेळी फेल होतो!",
-      "teaser_en": "Tomorrow, the master walk-in freezer compressor fails right in the middle of summer!"
+      "ans": 1,
+      "hack_mr": "क्लाउड किचनमध्ये कोल्ड-चेन आपत्तीच्या वेळी नेहमी मोबाईल रेफ्रिजरेटेड पार्टनर किंवा इमर्जन्सी ब्लास्ट चिलर वापरणे गरजेचे असते.",
+      "hack_en": "During cold-chain failures in cloud kitchens, instantly utilizing mobile refrigeration units prevents massive financial and safety losses.",
+      "teaser_mr": "उद्या, सिनेमाच्या प्री-मिअर शोच्या रात्री जेव्हा प्रोजेक्शन सर्व्हर क्रॅश होतो आणि हजारो प्रेक्षक थेटरमध्ये आरडाओरडा करतात...",
+      "teaser_en": "Tomorrow, on a massive cinema movie premiere night, when the projection server crashes with a packed audience waiting..."
     }
   }
 }
